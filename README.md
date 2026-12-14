@@ -2,89 +2,59 @@
 
 **환경 변화 반영 컨셉그래프 생성 정확도 검증용 데이터셋** (CoTaP 공개 DB, 정량 평가 100 시나리오)
 
-Real-world RGB-D recordings of kitchen tasks in which the environment changes while the task is
-under way. The dataset measures whether a scene graph follows the change (change detection)
-and whether task replanning from that scene graph succeeds (replanning success).
-Code that replays and scores it: [rirolab/sg-llm-replanning](https://github.com/rirolab/sg-llm-replanning).
+주방 작업 도중 환경이 바뀌는 실세계 RGB-D 녹화입니다. 장면 그래프가 변화를 제대로 반영하는지(변화 감지)와 그 그래프로 재계획이 성공하는지(재계획 성공)를 평가합니다.
+재생·채점 코드: [rirolab/sg-llm-replanning](https://github.com/rirolab/sg-llm-replanning)
 
-## Contents
+## 구성
 
-- 10 tasks × 10 change scenarios = **100 recordings** (ROS 2 bags, 97 minutes, 393 GB).
-- Each recording starts from the task's initial state, runs the task actions up to
-  `after_action`, then makes one environment change:
+- 작업 10개 × 변화 10개 = **녹화 100개** (ROS 2 bag, 합계 97분, 393 GB)
+- 녹화마다 작업 초기 상태에서 `after_action`번째 행동까지 진행한 뒤, 환경 변화를 하나 줍니다.
 
-  | Category | Change | Scenarios |
-  | --- | --- | --- |
-  | `object_addition` | a new object appears | 12 |
-  | `object_deletion` | an object is taken away | 14 |
-  | `thin_object_deletion` | a thin object (cloth, coaster card, cutting board) is taken away | 19 |
-  | `object_movement` | an object is moved to another place or container | 34 |
-  | `occlusion_persistence` | an object is hidden but stays (must be kept) | 21 |
-
-- Sensor: one OAK-D RGB-D camera with a fixed transform to the robot base (`/tf_static`), 30 Hz
-  RGB (raw and rectified, JPEG), depth and camera info. Task actions and changes are marked on
-  `/eval2/events`.
-
-| Task | 한국어 | English |
+| 범주 | 변화 | 시나리오 수 |
 | --- | --- | --- |
-| T01 | 과일 쟁반 및 컵 세팅 | arrangeFruitTrayAndCup |
-| T02 | 과일 도마 배치 및 컵 정리 | arrangeFruitsAndStoreCup |
-| T03 | 컵받침별 컵 배치 | placeCupsOnCoasters |
-| T04 | 컵받침별 식기 배치 | placeUtensilsOnCoasters |
-| T05 | 컵받침에 컵과 숟가락 배치 | placeCupsAndSpoonOnCoasters |
-| T06 | 채소 냉장 보관 | storeVegetablesInFridge |
-| T07 | 과일 쟁반 및 식기 준비 | prepareFruitTrayAndTableware |
-| T08 | 식기 정리 및 채소 보관·배치 | organizeTablewareAndPlaceVegetables |
-| T09 | 수프 재료 및 식기 준비 | prepareSoupAndTableware |
-| T10 | 냄비 재료 및 컵 세팅 | preparePotIngredientsAndCup |
+| `object_addition` | 새 물체가 나타남 | 12 |
+| `object_deletion` | 물체를 제거함 | 14 |
+| `thin_object_deletion` | 얇은 물체(천, 코스터 카드, 도마)를 제거함 | 19 |
+| `object_movement` | 물체를 다른 곳이나 container로 옮김 | 34 |
+| `occlusion_persistence` | 물체가 가려지지만 그대로 있음(유지해야 함) | 21 |
 
-T06–T10 use a refrigerator (open, store or take out, close).
+- 센서: 로봇 base에 고정된 OAK-D RGB-D 카메라 1대(30 Hz RGB·depth, camera info, `/tf_static`). 행동과 변화의 시작·끝은 `/eval2/events`에 기록되어 있습니다.
 
-## Layout
+| 작업 | 이름 | 작업 | 이름 |
+| --- | --- | --- | --- |
+| T01 | 과일 쟁반 및 컵 세팅 | T06 | 채소 냉장 보관 |
+| T02 | 과일 도마 배치 및 컵 정리 | T07 | 과일 쟁반 및 식기 준비 |
+| T03 | 컵받침별 컵 배치 | T08 | 식기 정리 및 채소 보관·배치 |
+| T04 | 컵받침별 식기 배치 | T09 | 수프 재료 및 식기 준비 |
+| T05 | 컵받침에 컵과 숟가락 배치 | T10 | 냄비 재료 및 컵 세팅 |
+
+T06–T10은 냉장고를 엽니다. 영어 이름은 `tasks/task_names.json`에 있습니다.
+
+## 파일
 
 ```text
-recordings/index.json                 100 recordings: scenario, bag, recording run (paths relative to this folder)
-recordings/<take>/events.json         task actions and the change, with start/end time stamps (ns)
-recordings/<take>/gt.json             ground-truth scene graph at every evaluation point
-recordings/<take>/timeline.json       recording bounds used to place the evaluation points
-recordings/<take>/bag_metadata.yaml   rosbag2 metadata (topics, message counts, duration)
-recording_runs/<run>/                 configuration the scene graph ran with during recording
-tasks/scenarios/T##_C##.json          task definition per scenario (objects, containers, initial graph, steps)
-tasks/kitchen_replanning_scenarios.json  source definition of the 10 tasks and 100 changes
-tasks/scenes/, tasks/planning/        detector vocabulary and planning domain settings per task
-tasks/llm_task_instructions.yaml      natural-language task instructions given to the LLM replanner
-tasks/label_aliases.json              renamed labels (older recordings use the earlier names)
-scenarios.csv                         one row per scenario (category, change, expected graph change, GT plan)
-bags.csv                              bag size, duration and message count per recording
-bags/<take>/                          rosbag2 (sqlite3) folders, downloaded separately (not in Git)
+recordings/index.json          녹화 100개 목록(시나리오, bag, 녹화 설정 경로; 이 폴더 기준 상대 경로)
+recordings/<take>/events.json  행동·변화와 시작/끝 시각(ns)
+recordings/<take>/gt.json      평가 시점마다의 정답 장면 그래프(노드, on/in 관계, 냉장고 문 상태)
+recordings/<take>/timeline.json, bag_metadata.yaml   녹화 구간, bag 정보
+recording_runs/<run>/          녹화 때 장면 그래프가 쓴 설정
+tasks/                         시나리오별 작업 정의, 검출 어휘, PDDL 설정, LLM 작업 지시
+scenarios.csv, bags.csv        시나리오 표, bag 크기·길이
+bags/<take>/                   rosbag2 폴더(별도 다운로드, Git에 없음)
 ```
 
-A take name is `T<task>_C<change>_<MMDD>_<HHMMSS>` (recording time, KST).
-Scenario T08_C10 was redefined after recording: the change is "close the refrigerator door"
-(the carrot stayed on the board).
+- take 이름은 `T<작업>_C<변화>_<월일>_<시분초>`(녹화 시각, KST)입니다.
+- 평가 시점은 첫 행동 0.5초 전과, 행동이 끝날 때마다입니다. 같은 구간 안의 행동과 변화는 둘 다 끝난 뒤 한 번 평가합니다.
+- T08_C10은 녹화 후 정의를 '냉장고 문 닫기'로 바꿨습니다(당근은 도마에 남음).
 
-## Ground truth and evaluation points
+## bag 받기
 
-`gt.json` holds one snapshot per evaluation point: object and container nodes, `on` / `in`
-relations, and container states (refrigerator open/closed). Evaluation points are 0.5 s before
-the first action and at the end of every action window (an action and a change made in the same
-window are evaluated once, after both).
+bag 100개(393 GB)는 따로 배포합니다. 다운로드 링크는 여기에 추가할 예정입니다. 받은 bag은 `recordings/` 옆 `bags/<take>/`에 둡니다(`bags.csv`에서 크기 확인).
 
-- **Change detection:** the method's scene graph at the final evaluation point equals `gt.json`.
-- **Replanning success:** at every evaluation point, the plan made from the method's scene graph
-  is executable in the ground-truth state and reaches the task goals.
-
-## Rosbags
-
-The 100 bag folders (393 GB) are distributed separately; download links will be added here.
-Place them as `bags/<take>/` next to `recordings/`. `bags.csv` lists the expected sizes.
-
-## Use with the code
+## 코드와 함께 쓰기
 
 ```bash
 ln -s /path/to/sg-llm-replanning-dataset/recordings /path/to/sg-llm-replanning/outputs/evaluation2/recordings
 ```
 
-Then follow "Reproducing the evaluation" in the code repository.
-
-Recorded by RIRO Lab, KAIST.
+이후 코드 저장소 README의 평가 절차를 따릅니다. RIRO Lab, KAIST.
