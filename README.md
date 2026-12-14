@@ -57,11 +57,11 @@ bags/<take>/                   rosbag2 폴더(별도 다운로드, Git에 없음
 
 ## bag 받기
 
-bag 100개(393 GB)는 Hugging Face [eopu/existence-aware-sg-replanning-dataset](https://huggingface.co/datasets/eopu/existence-aware-sg-replanning-dataset)에 정답 파일과 함께 있습니다(`bags.csv`에서 크기 확인).
+bag 100개(393 GB)는 Hugging Face [rirolab/existence-aware-sg-replanning-dataset](https://huggingface.co/datasets/rirolab/existence-aware-sg-replanning-dataset)에 정답 파일과 함께 있습니다(`bags.csv`에서 크기 확인).
 
 ```bash
 # 녹화 하나만
-hf download eopu/existence-aware-sg-replanning-dataset --repo-type dataset --local-dir existence-aware-sg-replanning-dataset --include "dataset/bags/T02_C10_1105_183137/*"
+hf download rirolab/existence-aware-sg-replanning-dataset --repo-type dataset --local-dir existence-aware-sg-replanning-dataset --include "dataset/bags/T02_C10_1105_183137/*"
 ```
 
 ## 코드와 함께 쓰기
