@@ -1,17 +1,17 @@
 <div align="center">
 
-# SG-LLM Replanning Dataset
+# Existence-Aware SG Replanning Dataset
 
 ### 환경 변화가 있는 실세계 주방 작업의 장면 그래프 갱신·재계획 평가 데이터셋
 
 **RIRO Lab, KAIST**
 
-[![Code](https://img.shields.io/badge/Code-sg--llm--replanning-blue)](https://github.com/rirolab/sg-llm-replanning)
+[![Code](https://img.shields.io/badge/Code-existence--aware--sg--replanning--code-blue)](https://github.com/rirolab/existence-aware-sg-replanning-code)
 ![Recordings](https://img.shields.io/badge/Recordings-100-2ea44f)
 
 </div>
 
-로봇이 주방 작업을 하는 도중 사람이 물체를 놓고, 제거하고, 옮기고, 가리는 실세계 RGB-D 녹화입니다. 장면 그래프가 변화를 제대로 반영하는지(변화 감지)와, 그 그래프로 세운 계획이 실제 장면에서 성공하는지(재계획 성공)를 평가합니다. 재생·채점 코드는 [sg-llm-replanning](https://github.com/rirolab/sg-llm-replanning)에 있습니다.
+로봇이 주방 작업을 하는 도중 사람이 물체를 놓고, 제거하고, 옮기고, 가리는 실세계 RGB-D 녹화입니다. 장면 그래프가 변화를 제대로 반영하는지(변화 감지)와, 그 그래프로 세운 계획이 실제 장면에서 성공하는지(재계획 성공)를 평가합니다. 녹화를 재생해 장면 그래프를 만들고 작업을 재계획하는 코드는 [existence-aware-sg-replanning-code](https://github.com/rirolab/existence-aware-sg-replanning-code)에 있습니다.
 
 ## 구성
 
@@ -57,12 +57,21 @@ bags/<take>/                   rosbag2 폴더(별도 다운로드, Git에 없음
 
 ## bag 받기
 
-bag 100개(393 GB)는 따로 배포합니다. 다운로드 링크는 여기에 추가할 예정입니다. 받은 bag은 `recordings/` 옆 `bags/<take>/`에 둡니다(`bags.csv`에서 크기 확인).
+bag 100개(393 GB)는 Hugging Face [eopu/existence-aware-sg-replanning-dataset](https://huggingface.co/datasets/eopu/existence-aware-sg-replanning-dataset)에 정답 파일과 함께 있습니다(`bags.csv`에서 크기 확인).
+
+```bash
+# 녹화 하나만
+hf download eopu/existence-aware-sg-replanning-dataset --repo-type dataset --local-dir existence-aware-sg-replanning-dataset --include "dataset/bags/T02_C10_1105_183137/*"
+```
 
 ## 코드와 함께 쓰기
 
+받은 bag 폴더를 코드 저장소의 재생 스크립트에 넘깁니다.
+
 ```bash
-ln -s /path/to/sg-llm-replanning-dataset/recordings /path/to/sg-llm-replanning/outputs/evaluation2/recordings
+./scripts/play_rosbag_input.sh --profile workstation --input-config live_oak_rectified /path/to/bags/T02_C10_1105_183137
 ```
 
-이후 코드 저장소 README의 평가 절차를 따릅니다. RIRO Lab, KAIST.
+자세한 실행 순서는 코드 저장소 README를 따릅니다.
+
+RIRO Lab, KAIST.
