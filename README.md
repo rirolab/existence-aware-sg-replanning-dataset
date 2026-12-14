@@ -1,9 +1,17 @@
+<div align="center">
+
 # SG-LLM Replanning Dataset
 
-**환경 변화 반영 컨셉그래프 생성 정확도 검증용 데이터셋** (CoTaP 공개 DB, 정량 평가 100 시나리오)
+### 환경 변화가 있는 실세계 주방 작업의 장면 그래프 갱신·재계획 평가 데이터셋
 
-주방 작업 도중 환경이 바뀌는 실세계 RGB-D 녹화입니다. 장면 그래프가 변화를 제대로 반영하는지(변화 감지)와 그 그래프로 재계획이 성공하는지(재계획 성공)를 평가합니다.
-재생·채점 코드: [rirolab/sg-llm-replanning](https://github.com/rirolab/sg-llm-replanning)
+**RIRO Lab, KAIST**
+
+[![Code](https://img.shields.io/badge/Code-sg--llm--replanning-blue)](https://github.com/rirolab/sg-llm-replanning)
+![Recordings](https://img.shields.io/badge/Recordings-100-2ea44f)
+
+</div>
+
+로봇이 주방 작업을 하는 도중 사람이 물체를 놓고, 제거하고, 옮기고, 가리는 실세계 RGB-D 녹화입니다. 장면 그래프가 변화를 제대로 반영하는지(변화 감지)와, 그 그래프로 세운 계획이 실제 장면에서 성공하는지(재계획 성공)를 평가합니다. 재생·채점 코드는 [sg-llm-replanning](https://github.com/rirolab/sg-llm-replanning)에 있습니다.
 
 ## 구성
 
