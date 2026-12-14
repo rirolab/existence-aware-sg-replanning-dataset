@@ -1,0 +1,133 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T04_C01",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1794209878.8986826,
+      "nodes": [
+        "pink coaster card",
+        "white coaster card",
+        "purple fork",
+        "orange spoon",
+        "countertop",
+        "black shelf",
+        "wood board shelf"
+      ],
+      "relations": [
+        [
+          "pink coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "black shelf"
+        ],
+        [
+          "purple fork",
+          "on",
+          "black shelf"
+        ],
+        [
+          "orange spoon",
+          "on",
+          "black shelf"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 1,
+      "time": 1794209886.8265488,
+      "nodes": [
+        "pink coaster card",
+        "white coaster card",
+        "purple fork",
+        "orange spoon",
+        "countertop",
+        "black shelf",
+        "wood board shelf"
+      ],
+      "relations": [
+        [
+          "pink coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "black shelf"
+        ],
+        [
+          "orange spoon",
+          "on",
+          "black shelf"
+        ],
+        [
+          "purple fork",
+          "on",
+          "pink coaster card"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 2,
+      "time": 1794209906.885474,
+      "nodes": [
+        "pink coaster card",
+        "white coaster card",
+        "purple fork",
+        "orange spoon",
+        "countertop",
+        "black shelf",
+        "wood board shelf",
+        "olive green coaster card",
+        "green knife"
+      ],
+      "relations": [
+        [
+          "pink coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "orange spoon",
+          "on",
+          "black shelf"
+        ],
+        [
+          "purple fork",
+          "on",
+          "pink coaster card"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "olive green coaster card",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "green knife",
+          "on",
+          "wood board shelf"
+        ]
+      ],
+      "states": {}
+    }
+  ]
+}

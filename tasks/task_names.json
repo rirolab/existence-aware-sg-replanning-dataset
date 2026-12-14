@@ -1,0 +1,62 @@
+{
+  "T01": {
+    "name_ko": "과일 쟁반 및 컵 세팅",
+    "name_en": "arrangeFruitTrayAndCup",
+    "moves": "4",
+    "actions": 8
+  },
+  "T02": {
+    "name_ko": "과일 도마 배치 및 컵 정리",
+    "name_en": "arrangeFruitsAndStoreCup",
+    "moves": "4",
+    "actions": 8
+  },
+  "T03": {
+    "name_ko": "컵받침별 컵 배치",
+    "name_en": "placeCupsOnCoasters",
+    "moves": "5",
+    "actions": 10
+  },
+  "T04": {
+    "name_ko": "컵받침별 식기 배치",
+    "name_en": "placeUtensilsOnCoasters",
+    "moves": "5",
+    "actions": 10
+  },
+  "T05": {
+    "name_ko": "컵받침에 컵과 숟가락 배치",
+    "name_en": "placeCupsAndSpoonOnCoasters",
+    "moves": "5",
+    "actions": 10
+  },
+  "T06": {
+    "name_ko": "채소 냉장 보관",
+    "name_en": "storeVegetablesInFridge",
+    "moves": "4 (+열기·닫기)",
+    "actions": 10
+  },
+  "T07": {
+    "name_ko": "과일 쟁반 및 식기 준비",
+    "name_en": "prepareFruitTrayAndTableware",
+    "moves": "6 (+열기·닫기)",
+    "actions": 14
+  },
+  "T08": {
+    "name_ko": "식기 정리 및 채소 보관·배치",
+    "name_en": "organizeTablewareAndPlaceVegetables",
+    "moves": "6 (+열기·닫기)",
+    "actions": 14
+  },
+  "T09": {
+    "name_ko": "수프 재료 및 식기 준비",
+    "name_en": "prepareSoupAndTableware",
+    "moves": "6 (+열기·닫기)",
+    "actions": 14
+  },
+  "T10": {
+    "name_ko": "냄비 재료 및 컵 세팅",
+    "name_en": "preparePotIngredientsAndCup",
+    "moves": "7 (+열기·닫기)",
+    "actions": 16
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T01_C02_1105_172856",
+  "first_frame_ns": 1793867345760116936,
+  "last_frame_ns": 1793867386111866513,
+  "bag_start_ns": 1793867345760116936,
+  "bag_end_ns": 1793867386111866513,
+  "events_source": "recordings/T01_C02_1105_172856/events.json",
+  "events": [
+    {
+      "t": 1793867361989488034,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793867383113157269,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793867383114157269,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "yellow banana",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793867383115157269,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "yellow banana",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "eval2.task.v1",
+  "task": "T06_C07",
+  "objects": [
+    "tomato with stem",
+    "whole purple onion",
+    "yellow potato",
+    "orange carrot"
+  ],
+  "places": [
+    "countertop",
+    "black shelf",
+    "silver sink",
+    "compact refrigerator"
+  ],
+  "containers": [
+    "compact refrigerator"
+  ],
+  "initial_graph": {
+    "nodes": [
+      "tomato with stem",
+      "whole purple onion",
+      "yellow potato",
+      "orange carrot",
+      "countertop",
+      "black shelf",
+      "silver sink",
+      "compact refrigerator"
+    ],
+    "relations": [
+      [
+        "tomato with stem",
+        "on",
+        "countertop"
+      ],
+      [
+        "whole purple onion",
+        "on",
+        "countertop"
+      ],
+      [
+        "yellow potato",
+        "on",
+        "countertop"
+      ],
+      [
+        "orange carrot",
+        "on",
+        "black shelf"
+      ]
+    ],
+    "states": {
+      "compact refrigerator": "closed"
+    }
+  },
+  "steps": [
+    {
+      "source": "task",
+      "kind": "open",
+      "object": "compact refrigerator",
+      "to": null,
+      "relation": null
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "tomato with stem",
+      "to": "compact refrigerator",
+      "relation": "in"
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "whole purple onion",
+      "to": "compact refrigerator",
+      "relation": "in"
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "yellow potato",
+      "to": "compact refrigerator",
+      "relation": "in"
+    },
+    {
+      "source": "env",
+      "kind": "move",
+      "object": "whole purple onion",
+      "to": "black shelf",
+      "relation": "on"
+    },
+    {
+      "source": "env",
+      "kind": "close",
+      "object": "compact refrigerator",
+      "to": null,
+      "relation": null
+    }
+  ]
+}

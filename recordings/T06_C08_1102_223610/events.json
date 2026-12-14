@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "t": 1793626593107272135,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793626598347212769,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793626603121049892,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626612244827822,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626617584197011,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626626529158678,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626633339270581,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626653489651384,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626653490651384,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626653491651384,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    }
+  ]
+}

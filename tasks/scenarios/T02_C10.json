@@ -1,0 +1,94 @@
+{
+  "schema": "eval2.task.v1",
+  "task": "T02_C10",
+  "objects": [
+    "red cutting board",
+    "blue cloth",
+    "pink cup",
+    "banana",
+    "green apple"
+  ],
+  "places": [
+    "countertop",
+    "black shelf",
+    "silver sink"
+  ],
+  "containers": [],
+  "initial_graph": {
+    "nodes": [
+      "red cutting board",
+      "blue cloth",
+      "pink cup",
+      "banana",
+      "green apple",
+      "countertop",
+      "black shelf",
+      "silver sink"
+    ],
+    "relations": [
+      [
+        "red cutting board",
+        "on",
+        "countertop"
+      ],
+      [
+        "blue cloth",
+        "on",
+        "countertop"
+      ],
+      [
+        "pink cup",
+        "on",
+        "countertop"
+      ],
+      [
+        "banana",
+        "on",
+        "black shelf"
+      ],
+      [
+        "green apple",
+        "on",
+        "black shelf"
+      ]
+    ],
+    "states": {}
+  },
+  "steps": [
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "pink cup",
+      "to": "silver sink",
+      "relation": "in"
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "blue cloth",
+      "to": "black shelf",
+      "relation": "on"
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "banana",
+      "to": "red cutting board",
+      "relation": "on"
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "green apple",
+      "to": "red cutting board",
+      "relation": "on"
+    },
+    {
+      "source": "env",
+      "kind": "move",
+      "object": "banana",
+      "to": "silver sink",
+      "relation": "in"
+    }
+  ]
+}

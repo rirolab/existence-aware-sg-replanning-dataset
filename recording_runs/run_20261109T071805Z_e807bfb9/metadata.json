@@ -1,0 +1,65 @@
+{
+  "startup_observation_buffer": {
+    "enabled": true,
+    "max_frames": 16,
+    "max_memory_mb": 128.0
+  },
+  "startup_rgbd_buffer": {
+    "enabled": false,
+    "max_frames": 128,
+    "max_memory_mb": 256.0
+  },
+  "appearance_mode": "off",
+  "appearance_files": {
+    "appearance_measurement.json": "appearance_measurement.json"
+  },
+  "schema_version": 2,
+  "started_at_utc": "2026-11-10T19:02:16.503099+00:00",
+  "scene_config": "eval2_t05.json",
+  "registration_config": "candidate_policy.yaml",
+  "workspace_config": "workspace_calibration.yaml",
+  "spatial_relation_config": "spatial_relations.yaml",
+  "instance_depth_config": "instance_depth_component.yaml",
+  "robot_body_config": "robot_body_occlusion.yaml",
+  "foreground_occlusion_config": "foreground_occlusion.yaml",
+  "empirical_ism_shadow_table": "dino_mask_gaussian_common.json",
+  "unassociated_likelihood_source": "dino_mask_gaussian_common.json",
+  "empirical_ism_shadow_file": "empirical_ism_shadow.jsonl",
+  "empirical_ism_apply_label": null,
+  "empirical_ism_apply_labels": [],
+  "empirical_ism_voxel_audit_dir": null,
+  "status_file": "status.jsonl",
+  "logging_policy": "OFF: minimal status and events, no images; ON: full status, CSV and detailed artifacts",
+  "event_file": "events.jsonl",
+  "object_timeseries_file": "objects.csv",
+  "git": {
+    "commit": "0af55fecdaa538cb486d3b4088c38015691a4cc4",
+    "branch": "gj/scene_graph",
+    "dirty": true,
+    "diff_stat": "configs/evaluation2/scenario_overrides.json | 103 +++++++++++++++++++++++++++-\n 1 file changed, 100 insertions(+), 3 deletions(-)"
+  },
+  "environment": {
+    "PVSG_ABSENCE_MODEL": "object-depth",
+    "PVSG_CAMERA_FRAME": "oak_rgb_camera_optical_frame",
+    "PVSG_CAMERA_INFO_TOPIC": "/oak/rgb/camera_info_rect",
+    "PVSG_DEBUG_IMAGES": "0",
+    "PVSG_DEPTH_TOPIC": "/oak/stereo/image_raw",
+    "PVSG_FIXED_FRAME": "base_link",
+    "PVSG_FRIDGE_STATE_PORT": "26993",
+    "PVSG_INPUT_CONFIG": "live_oak_rectified",
+    "PVSG_MASA_PORT": "26992",
+    "PVSG_OBJECT_APPEARANCE_MODE": "off",
+    "PVSG_OBJECT_RGBD_MODEL": "dino-gaussian-common",
+    "PVSG_PERCEPTION_PORT": "26991",
+    "PVSG_PLAN_OBSERVATION_POLICY": "post_action",
+    "PVSG_RGB_INPUT_GEOMETRY": "rect",
+    "PVSG_RGB_TOPIC": "/oak/rgb/image_rect/compressed",
+    "PVSG_ROS_DISTRO": "humble",
+    "PVSG_ROS_DOMAIN_ID": "61",
+    "PVSG_ROS_RUNTIME": "host",
+    "PVSG_STARTUP_OBJECT_CALIBRATION": "off",
+    "PVSG_STARTUP_OBJECT_STATIC_CONFIRMED": "1",
+    "PVSG_USE_SIM_TIME": "false",
+    "PVSG_WEB_CAMERA_INFO_TOPIC": "/oak/rgb/camera_info_rect"
+  }
+}

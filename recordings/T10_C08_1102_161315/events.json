@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "t": 1793603621260537054,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603629780338392,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603635159476481,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793603642924568377,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793603647885711457,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793603659203357042,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793603664290501145,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793603675925192392,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793603680548133028,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603688512840087,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603693659508783,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603713384840456,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603713385840456,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "pink cup",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793603713386840456,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "pink cup",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

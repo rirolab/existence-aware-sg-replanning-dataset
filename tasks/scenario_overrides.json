@@ -1,0 +1,315 @@
+{
+  "6": {
+    "objects": {
+      "tomato with stem": "tomato with stem",
+      "whole purple onion": "whole purple onion",
+      "yellow potato": "yellow potato",
+      "orange carrot": "orange carrot"
+    },
+    "places": {
+      "Countertop": "countertop",
+      "Shelf": "black shelf",
+      "Sink": "silver sink",
+      "Stove": "black tabletop gas stove",
+      "Fridge": "compact refrigerator"
+    },
+    "initial_state": {
+      "Countertop": [
+        "tomato with stem",
+        "whole purple onion",
+        "yellow potato"
+      ],
+      "Shelf": [
+        "orange carrot"
+      ]
+    }
+  },
+  "7": {
+    "objects": {
+      "white square tray": "white square tray",
+      "green apple": "green apple",
+      "banana": "banana",
+      "orange plate": "orange plate",
+      "pink cloth": "pink cloth",
+      "blue cup": "blue cup",
+      "purple bowl": "purple bowl"
+    },
+    "places": {
+      "Countertop": "countertop",
+      "Shelf": "black shelf",
+      "Sink": "silver sink",
+      "Stove": "black tabletop gas stove",
+      "Fridge": "compact refrigerator"
+    },
+    "initial_state": {
+      "Countertop": [
+        "white square tray"
+      ],
+      "Fridge": [
+        "green apple",
+        "banana"
+      ],
+      "Shelf": [
+        "orange plate",
+        "pink cloth",
+        "blue cup"
+      ],
+      "Sink": [
+        "purple bowl"
+      ]
+    }
+  },
+  "8": {
+    "objects": {
+      "red cutting board": "red cutting board",
+      "pink plate": "pink plate",
+      "whole purple onion": "whole purple onion",
+      "tomato with stem": "tomato with stem",
+      "blue bowl": "blue bowl",
+      "orange carrot": "orange carrot",
+      "yellow potato": "yellow potato"
+    },
+    "places": {
+      "Countertop": "countertop",
+      "Shelf": "black shelf",
+      "Wooden shelf": "wood board shelf",
+      "Sink": "silver sink",
+      "Stove": "black tabletop gas stove",
+      "Fridge": "compact refrigerator"
+    },
+    "initial_state": {
+      "Countertop": [
+        "red cutting board",
+        "pink plate"
+      ],
+      "Shelf": [
+        "whole purple onion",
+        "tomato with stem",
+        "blue bowl"
+      ],
+      "Fridge": [
+        "orange carrot",
+        "yellow potato"
+      ]
+    }
+  },
+  "9": {
+    "objects": {
+      "big aluminum pot": "big aluminum pot",
+      "tomato with stem": "tomato with stem",
+      "whole purple onion": "whole purple onion",
+      "yellow potato": "yellow potato",
+      "pink bowl": "pink bowl",
+      "green cup": "green cup"
+    },
+    "places": {
+      "Countertop": "countertop",
+      "Shelf": "black shelf",
+      "Sink": "silver sink",
+      "Stove": "black tabletop gas stove",
+      "Fridge": "compact refrigerator"
+    },
+    "initial_state": {
+      "Countertop": [
+        "big aluminum pot"
+      ],
+      "Fridge": [
+        "tomato with stem",
+        "whole purple onion"
+      ],
+      "Shelf": [
+        "pink bowl",
+        "yellow potato",
+        "green cup"
+      ]
+    }
+  },
+  "10": {
+    "objects": {
+      "big aluminum pot": "big aluminum pot",
+      "white square tray": "white square tray",
+      "pink cup": "pink cup",
+      "orange carrot": "orange carrot",
+      "yellow potato": "yellow potato",
+      "green apple": "green apple",
+      "blue cloth": "blue cloth",
+      "purple bowl": "purple bowl"
+    },
+    "places": {
+      "Countertop": "countertop",
+      "Shelf": "black shelf",
+      "Sink": "silver sink",
+      "Stove": "black tabletop gas stove",
+      "Fridge": "compact refrigerator"
+    },
+    "initial_state": {
+      "Countertop": [
+        "big aluminum pot",
+        "white square tray"
+      ],
+      "Fridge": [
+        "orange carrot",
+        "yellow potato",
+        "green apple"
+      ],
+      "Shelf": [
+        "blue cloth",
+        "pink cup"
+      ],
+      "Sink": [
+        "purple bowl"
+      ]
+    }
+  },
+  "1": {
+    "objects": {
+      "white square tray": "white square tray",
+      "banana": "banana",
+      "blue cup": "blue cup",
+      "green apple": "green apple",
+      "pink cloth": "pink cloth"
+    },
+    "places": {
+      "Stove": "black tabletop gas stove",
+      "Fridge": "compact refrigerator",
+      "Countertop": "countertop",
+      "Shelf": "black shelf",
+      "Sink": "silver sink"
+    },
+    "initial_state": {
+      "Countertop": [
+        "white square tray",
+        "banana",
+        "blue cup"
+      ],
+      "Shelf": [
+        "green apple",
+        "pink cloth"
+      ]
+    }
+  },
+  "2": {
+    "objects": {
+      "red cutting board": "red cutting board",
+      "blue cloth": "blue cloth",
+      "pink cup": "pink cup",
+      "banana": "banana",
+      "green apple": "green apple"
+    },
+    "places": {
+      "Countertop": "countertop",
+      "Shelf": "black shelf",
+      "Wooden shelf": "wood board shelf",
+      "Sink": "silver sink",
+      "Stove": "black tabletop gas stove",
+      "Fridge": "compact refrigerator"
+    },
+    "initial_state": {
+      "Countertop": [
+        "red cutting board",
+        "blue cloth",
+        "pink cup"
+      ],
+      "Shelf": [
+        "banana",
+        "green apple"
+      ]
+    }
+  },
+  "3": {
+    "objects": {
+      "olive green coaster card": "olive green coaster card",
+      "red coaster card": "red coaster card",
+      "pink cup": "pink cup",
+      "white coaster card": "white coaster card",
+      "dark green cup": "dark green cup",
+      "light blue cup": "light blue cup"
+    },
+    "places": {
+      "Countertop": "countertop",
+      "Shelf": "black shelf",
+      "Wooden shelf": "wood board shelf",
+      "Sink": "silver sink",
+      "Stove": "black tabletop gas stove",
+      "Fridge": "compact refrigerator"
+    },
+    "initial_state": {
+      "Countertop": [
+        "olive green coaster card"
+      ],
+      "Shelf": [
+        "red coaster card",
+        "pink cup"
+      ],
+      "Wooden shelf": [
+        "white coaster card",
+        "dark green cup",
+        "light blue cup"
+      ]
+    }
+  },
+  "5": {
+    "objects": {
+      "olive green coaster card": "olive green coaster card",
+      "blue coaster card": "blue coaster card",
+      "purple spoon": "purple spoon",
+      "pink cup": "pink cup",
+      "red coaster card": "red coaster card",
+      "dark green cup": "dark green cup"
+    },
+    "places": {
+      "Countertop": "countertop",
+      "Shelf": "black shelf",
+      "Wooden shelf": "wood board shelf",
+      "Sink": "silver sink",
+      "Stove": "black tabletop gas stove",
+      "Fridge": "compact refrigerator"
+    },
+    "initial_state": {
+      "Countertop": [
+        "olive green coaster card"
+      ],
+      "Shelf": [
+        "blue coaster card",
+        "purple spoon",
+        "pink cup"
+      ],
+      "Wooden shelf": [
+        "red coaster card",
+        "dark green cup"
+      ]
+    }
+  },
+  "4": {
+    "objects": {
+      "pink coaster card": "pink coaster card",
+      "white coaster card": "white coaster card",
+      "purple fork": "purple fork",
+      "orange spoon": "orange spoon",
+      "olive green coaster card": "olive green coaster card",
+      "green knife": "green knife"
+    },
+    "places": {
+      "Countertop": "countertop",
+      "Shelf": "black shelf",
+      "Wooden shelf": "wood board shelf",
+      "Sink": "silver sink",
+      "Stove": "black tabletop gas stove",
+      "Fridge": "compact refrigerator"
+    },
+    "initial_state": {
+      "Countertop": [
+        "pink coaster card"
+      ],
+      "Shelf": [
+        "white coaster card",
+        "purple fork",
+        "orange spoon"
+      ],
+      "Wooden shelf": [
+        "olive green coaster card",
+        "green knife"
+      ]
+    }
+  }
+}

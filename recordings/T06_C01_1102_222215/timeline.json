@@ -1,0 +1,51 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T06_C01_1102_222215",
+  "first_frame_ns": 1793625744682095655,
+  "last_frame_ns": 1793625770823521192,
+  "bag_start_ns": 1793625744682095655,
+  "bag_end_ns": 1793625770823521192,
+  "events_source": "recordings/T06_C01_1102_222215/events.json",
+  "events": [
+    {
+      "t": 1793625759332714300,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793625767847876998,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793625767848876998,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "purple onion",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793625767849876998,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "purple onion",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

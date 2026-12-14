@@ -1,0 +1,267 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T09_C03",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1793630556.6149437,
+      "nodes": [
+        "pot",
+        "tomato with stem",
+        "purple onion",
+        "pink bowl",
+        "yellow potato",
+        "green cup",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "black tabletop gas stove",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "pot",
+          "on",
+          "countertop"
+        ],
+        [
+          "tomato with stem",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "purple onion",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "pink bowl",
+          "on",
+          "black shelf"
+        ],
+        [
+          "yellow potato",
+          "on",
+          "black shelf"
+        ],
+        [
+          "green cup",
+          "on",
+          "black shelf"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "closed"
+      }
+    },
+    {
+      "step": 1,
+      "time": 1793630562.9131677,
+      "nodes": [
+        "pot",
+        "tomato with stem",
+        "purple onion",
+        "pink bowl",
+        "yellow potato",
+        "green cup",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "black tabletop gas stove",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "tomato with stem",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "purple onion",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "pink bowl",
+          "on",
+          "black shelf"
+        ],
+        [
+          "yellow potato",
+          "on",
+          "black shelf"
+        ],
+        [
+          "green cup",
+          "on",
+          "black shelf"
+        ],
+        [
+          "pot",
+          "on",
+          "black tabletop gas stove"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "closed"
+      }
+    },
+    {
+      "step": 2,
+      "time": 1793630577.5773368,
+      "nodes": [
+        "pot",
+        "tomato with stem",
+        "purple onion",
+        "pink bowl",
+        "yellow potato",
+        "green cup",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "black tabletop gas stove",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "tomato with stem",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "purple onion",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "pink bowl",
+          "on",
+          "black shelf"
+        ],
+        [
+          "yellow potato",
+          "on",
+          "black shelf"
+        ],
+        [
+          "green cup",
+          "on",
+          "black shelf"
+        ],
+        [
+          "pot",
+          "on",
+          "black tabletop gas stove"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "open"
+      }
+    },
+    {
+      "step": 3,
+      "time": 1793630599.3798218,
+      "nodes": [
+        "pot",
+        "tomato with stem",
+        "purple onion",
+        "pink bowl",
+        "yellow potato",
+        "green cup",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "black tabletop gas stove",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "purple onion",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "pink bowl",
+          "on",
+          "black shelf"
+        ],
+        [
+          "yellow potato",
+          "on",
+          "black shelf"
+        ],
+        [
+          "green cup",
+          "on",
+          "black shelf"
+        ],
+        [
+          "pot",
+          "on",
+          "black tabletop gas stove"
+        ],
+        [
+          "tomato with stem",
+          "in",
+          "pot"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "open"
+      }
+    },
+    {
+      "step": 4,
+      "time": 1793630623.2508287,
+      "nodes": [
+        "pot",
+        "tomato with stem",
+        "purple onion",
+        "yellow potato",
+        "green cup",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "black tabletop gas stove",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "yellow potato",
+          "on",
+          "black shelf"
+        ],
+        [
+          "green cup",
+          "on",
+          "black shelf"
+        ],
+        [
+          "pot",
+          "on",
+          "black tabletop gas stove"
+        ],
+        [
+          "tomato with stem",
+          "in",
+          "pot"
+        ],
+        [
+          "purple onion",
+          "in",
+          "pot"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "open"
+      }
+    }
+  ]
+}

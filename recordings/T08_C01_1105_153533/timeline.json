@@ -1,0 +1,51 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T08_C01_1105_153533",
+  "first_frame_ns": 1793860545812571795,
+  "last_frame_ns": 1793860572403955291,
+  "bag_start_ns": 1793860545812571795,
+  "bag_end_ns": 1793860572403955291,
+  "events_source": "recordings/T08_C01_1105_153533/events.json",
+  "events": [
+    {
+      "t": 1793860559261892560,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860569410207773,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860569411207773,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "red cutting board",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793860569412207773,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "red cutting board",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T01_C07",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1793868131.2785802,
+      "nodes": [
+        "white square tray",
+        "banana",
+        "blue cup",
+        "green apple",
+        "pink cloth",
+        "countertop",
+        "black shelf",
+        "silver sink"
+      ],
+      "relations": [
+        [
+          "white square tray",
+          "on",
+          "countertop"
+        ],
+        [
+          "banana",
+          "on",
+          "countertop"
+        ],
+        [
+          "blue cup",
+          "on",
+          "countertop"
+        ],
+        [
+          "green apple",
+          "on",
+          "black shelf"
+        ],
+        [
+          "pink cloth",
+          "on",
+          "black shelf"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 1,
+      "time": 1793868137.6563787,
+      "nodes": [
+        "white square tray",
+        "banana",
+        "blue cup",
+        "green apple",
+        "pink cloth",
+        "countertop",
+        "black shelf",
+        "silver sink"
+      ],
+      "relations": [
+        [
+          "white square tray",
+          "on",
+          "countertop"
+        ],
+        [
+          "banana",
+          "on",
+          "countertop"
+        ],
+        [
+          "blue cup",
+          "on",
+          "countertop"
+        ],
+        [
+          "pink cloth",
+          "on",
+          "black shelf"
+        ],
+        [
+          "green apple",
+          "on",
+          "white square tray"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 2,
+      "time": 1793868147.363977,
+      "nodes": [
+        "white square tray",
+        "banana",
+        "blue cup",
+        "green apple",
+        "pink cloth",
+        "countertop",
+        "black shelf",
+        "silver sink"
+      ],
+      "relations": [
+        [
+          "white square tray",
+          "on",
+          "countertop"
+        ],
+        [
+          "blue cup",
+          "on",
+          "countertop"
+        ],
+        [
+          "pink cloth",
+          "on",
+          "black shelf"
+        ],
+        [
+          "green apple",
+          "on",
+          "white square tray"
+        ],
+        [
+          "banana",
+          "on",
+          "white square tray"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 3,
+      "time": 1793868162.678265,
+      "nodes": [
+        "white square tray",
+        "banana",
+        "blue cup",
+        "green apple",
+        "pink cloth",
+        "countertop",
+        "black shelf",
+        "silver sink"
+      ],
+      "relations": [
+        [
+          "white square tray",
+          "on",
+          "countertop"
+        ],
+        [
+          "blue cup",
+          "on",
+          "countertop"
+        ],
+        [
+          "green apple",
+          "on",
+          "white square tray"
+        ],
+        [
+          "pink cloth",
+          "on",
+          "countertop"
+        ],
+        [
+          "banana",
+          "in",
+          "silver sink"
+        ]
+      ],
+      "states": {}
+    }
+  ]
+}

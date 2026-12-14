@@ -1,0 +1,82 @@
+{
+  "schema": "eval2.task.v1",
+  "task": "T04_C01",
+  "objects": [
+    "pink coaster card",
+    "white coaster card",
+    "purple fork",
+    "orange spoon",
+    "olive green coaster card",
+    "green knife"
+  ],
+  "places": [
+    "countertop",
+    "black shelf",
+    "wood board shelf"
+  ],
+  "containers": [],
+  "initial_graph": {
+    "nodes": [
+      "pink coaster card",
+      "white coaster card",
+      "purple fork",
+      "orange spoon",
+      "countertop",
+      "black shelf",
+      "wood board shelf"
+    ],
+    "relations": [
+      [
+        "pink coaster card",
+        "on",
+        "countertop"
+      ],
+      [
+        "white coaster card",
+        "on",
+        "black shelf"
+      ],
+      [
+        "purple fork",
+        "on",
+        "black shelf"
+      ],
+      [
+        "orange spoon",
+        "on",
+        "black shelf"
+      ]
+    ],
+    "states": {}
+  },
+  "steps": [
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "purple fork",
+      "to": "pink coaster card",
+      "relation": "on"
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "white coaster card",
+      "to": "countertop",
+      "relation": "on"
+    },
+    {
+      "source": "env",
+      "kind": "add",
+      "object": "olive green coaster card",
+      "to": "wood board shelf",
+      "relation": "on"
+    },
+    {
+      "source": "env",
+      "kind": "add",
+      "object": "green knife",
+      "to": "wood board shelf",
+      "relation": "on"
+    }
+  ]
+}

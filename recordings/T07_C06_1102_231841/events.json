@@ -1,0 +1,84 @@
+{
+  "events": [
+    {
+      "t": 1793629147175809631,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629156857131814,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629160932108745,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629178684394199,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629184202532473,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629197850636299,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629197851636299,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "pink cloth",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629197852636299,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "pink cloth",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

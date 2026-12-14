@@ -1,0 +1,91 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T02_C07_1105_182107",
+  "first_frame_ns": 1793870481331020956,
+  "last_frame_ns": 1793870537054575265,
+  "bag_start_ns": 1793870481331020956,
+  "bag_end_ns": 1793870537054575265,
+  "events_source": "recordings/T02_C07_1105_182107/events.json",
+  "events": [
+    {
+      "t": 1793870498582791388,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793870505242823094,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793870509715565593,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870517807253484,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870523987729650,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "red cutting board",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870534062626340,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "red cutting board",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870534063626340,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "red cutting board",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870534064626340,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "red cutting board",
+        "relation": "on"
+      }
+    }
+  ]
+}

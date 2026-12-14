@@ -1,0 +1,84 @@
+{
+  "events": [
+    {
+      "t": 1793860778841616436,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860785215131851,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860789837820063,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue bowl",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860797553523648,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue bowl",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860802655451500,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793860823482927674,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793860823483927674,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "yellow potato",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793860823484927674,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "yellow potato",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

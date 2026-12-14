@@ -1,0 +1,199 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T03_C07",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1794207342.561503,
+      "nodes": [
+        "olive green coaster card",
+        "red coaster card",
+        "pink cup",
+        "white coaster card",
+        "dark green cup",
+        "light blue cup",
+        "countertop",
+        "black shelf",
+        "wood board shelf"
+      ],
+      "relations": [
+        [
+          "olive green coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "red coaster card",
+          "on",
+          "black shelf"
+        ],
+        [
+          "pink cup",
+          "on",
+          "black shelf"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "dark green cup",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "light blue cup",
+          "on",
+          "wood board shelf"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 1,
+      "time": 1794207350.0521333,
+      "nodes": [
+        "olive green coaster card",
+        "red coaster card",
+        "pink cup",
+        "white coaster card",
+        "dark green cup",
+        "light blue cup",
+        "countertop",
+        "black shelf",
+        "wood board shelf"
+      ],
+      "relations": [
+        [
+          "olive green coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "red coaster card",
+          "on",
+          "black shelf"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "dark green cup",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "light blue cup",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "pink cup",
+          "on",
+          "olive green coaster card"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 2,
+      "time": 1794207361.2988837,
+      "nodes": [
+        "olive green coaster card",
+        "red coaster card",
+        "pink cup",
+        "white coaster card",
+        "dark green cup",
+        "light blue cup",
+        "countertop",
+        "black shelf",
+        "wood board shelf"
+      ],
+      "relations": [
+        [
+          "olive green coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "dark green cup",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "light blue cup",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "pink cup",
+          "on",
+          "olive green coaster card"
+        ],
+        [
+          "red coaster card",
+          "on",
+          "countertop"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 3,
+      "time": 1794207375.2869864,
+      "nodes": [
+        "olive green coaster card",
+        "red coaster card",
+        "pink cup",
+        "dark green cup",
+        "light blue cup",
+        "countertop",
+        "black shelf",
+        "wood board shelf"
+      ],
+      "relations": [
+        [
+          "olive green coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "light blue cup",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "pink cup",
+          "on",
+          "olive green coaster card"
+        ],
+        [
+          "red coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "dark green cup",
+          "on",
+          "red coaster card"
+        ]
+      ],
+      "states": {}
+    }
+  ]
+}

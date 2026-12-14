@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "t": 1794209952097173945,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209965012286234,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209965013286234,
+      "type": "action_start",
+      "action": {
+        "kind": "add",
+        "object": "white coaster card",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209965014286234,
+      "type": "action_end",
+      "action": {
+        "kind": "add",
+        "object": "white coaster card",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209965015286234,
+      "type": "action_start",
+      "action": {
+        "kind": "add",
+        "object": "orange spoon",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209965016286234,
+      "type": "action_end",
+      "action": {
+        "kind": "add",
+        "object": "orange spoon",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}

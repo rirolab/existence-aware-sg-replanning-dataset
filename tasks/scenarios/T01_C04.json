@@ -1,0 +1,80 @@
+{
+  "schema": "eval2.task.v1",
+  "task": "T01_C04",
+  "objects": [
+    "white square tray",
+    "banana",
+    "blue cup",
+    "green apple",
+    "pink cloth"
+  ],
+  "places": [
+    "countertop",
+    "black shelf",
+    "silver sink"
+  ],
+  "containers": [],
+  "initial_graph": {
+    "nodes": [
+      "white square tray",
+      "banana",
+      "blue cup",
+      "green apple",
+      "pink cloth",
+      "countertop",
+      "black shelf",
+      "silver sink"
+    ],
+    "relations": [
+      [
+        "white square tray",
+        "on",
+        "countertop"
+      ],
+      [
+        "banana",
+        "on",
+        "countertop"
+      ],
+      [
+        "blue cup",
+        "on",
+        "countertop"
+      ],
+      [
+        "green apple",
+        "on",
+        "black shelf"
+      ],
+      [
+        "pink cloth",
+        "on",
+        "black shelf"
+      ]
+    ],
+    "states": {}
+  },
+  "steps": [
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "green apple",
+      "to": "white square tray",
+      "relation": "on"
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "banana",
+      "to": "white square tray",
+      "relation": "on"
+    },
+    {
+      "source": "env",
+      "kind": "remove",
+      "object": "pink cloth",
+      "to": null,
+      "relation": null
+    }
+  ]
+}

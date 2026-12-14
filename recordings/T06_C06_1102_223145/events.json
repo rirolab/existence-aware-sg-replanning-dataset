@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "t": 1793626325196209681,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793626331441661954,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793626335804537680,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626343699343364,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626352298625975,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626369314783016,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626369315783016,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626369316783016,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626369317783016,
+      "type": "action_start",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793626369318783016,
+      "type": "action_end",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

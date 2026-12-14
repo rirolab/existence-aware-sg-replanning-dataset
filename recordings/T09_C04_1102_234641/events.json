@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "t": 1793630823099711161,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "big aluminum pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630828359928346,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "big aluminum pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630832254824512,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793630837552266685,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793630841390256069,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "big aluminum pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793630848841272163,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "big aluminum pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793630853325173812,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "big aluminum pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793630861336780635,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "big aluminum pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793630866373773356,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "big aluminum pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793630878683470404,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "big aluminum pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793630878684470404,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630878685470404,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}

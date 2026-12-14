@@ -1,0 +1,44 @@
+{
+  "events": [
+    {
+      "t": 1793625806698911216,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793625815943723013,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793625815944723013,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "yellow potato",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793625815945723013,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "yellow potato",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

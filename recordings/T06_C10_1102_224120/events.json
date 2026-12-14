@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "t": 1793626901977495470,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793626907055502476,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793626911771881152,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626920916051408,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626925583935399,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626932648476102,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626937146481764,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626945584821755,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626952202479636,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626969331452021,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793626969332452021,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793626969333452021,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793626969334452021,
+      "type": "action_start",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793626969335452021,
+      "type": "action_end",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

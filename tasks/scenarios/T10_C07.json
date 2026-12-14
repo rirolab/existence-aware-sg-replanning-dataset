@@ -1,0 +1,137 @@
+{
+  "schema": "eval2.task.v1",
+  "task": "T10_C07",
+  "objects": [
+    "big aluminum pot",
+    "white square tray",
+    "orange carrot",
+    "yellow potato",
+    "green apple",
+    "blue cloth",
+    "pink cup",
+    "purple bowl"
+  ],
+  "places": [
+    "countertop",
+    "black shelf",
+    "silver sink",
+    "black tabletop gas stove",
+    "compact refrigerator"
+  ],
+  "containers": [
+    "compact refrigerator"
+  ],
+  "initial_graph": {
+    "nodes": [
+      "big aluminum pot",
+      "white square tray",
+      "orange carrot",
+      "yellow potato",
+      "green apple",
+      "blue cloth",
+      "pink cup",
+      "purple bowl",
+      "countertop",
+      "black shelf",
+      "silver sink",
+      "black tabletop gas stove",
+      "compact refrigerator"
+    ],
+    "relations": [
+      [
+        "big aluminum pot",
+        "on",
+        "countertop"
+      ],
+      [
+        "white square tray",
+        "on",
+        "countertop"
+      ],
+      [
+        "orange carrot",
+        "in",
+        "compact refrigerator"
+      ],
+      [
+        "yellow potato",
+        "in",
+        "compact refrigerator"
+      ],
+      [
+        "green apple",
+        "in",
+        "compact refrigerator"
+      ],
+      [
+        "blue cloth",
+        "on",
+        "black shelf"
+      ],
+      [
+        "pink cup",
+        "on",
+        "black shelf"
+      ],
+      [
+        "purple bowl",
+        "in",
+        "silver sink"
+      ]
+    ],
+    "states": {
+      "compact refrigerator": "closed"
+    }
+  },
+  "steps": [
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "big aluminum pot",
+      "to": "black tabletop gas stove",
+      "relation": "on"
+    },
+    {
+      "source": "task",
+      "kind": "open",
+      "object": "compact refrigerator",
+      "to": null,
+      "relation": null
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "orange carrot",
+      "to": "big aluminum pot",
+      "relation": "in"
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "yellow potato",
+      "to": "big aluminum pot",
+      "relation": "in"
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "green apple",
+      "to": "white square tray",
+      "relation": "on"
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "blue cloth",
+      "to": "countertop",
+      "relation": "on"
+    },
+    {
+      "source": "env",
+      "kind": "move",
+      "object": "green apple",
+      "to": "black shelf",
+      "relation": "on"
+    }
+  ]
+}

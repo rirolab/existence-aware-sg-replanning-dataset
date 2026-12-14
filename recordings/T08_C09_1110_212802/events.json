@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "t": 1794313704525739163,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1794313711412400139,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1794313715850099702,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue bowl",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1794313723760818953,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue bowl",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1794313728581968985,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1794313739913850150,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1794313745643417725,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "whole purple onion",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1794313755605117316,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "whole purple onion",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1794313761123721363,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1794313772807327183,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1794313772808327183,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "orange carrot",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1794313772809327183,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "orange carrot",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

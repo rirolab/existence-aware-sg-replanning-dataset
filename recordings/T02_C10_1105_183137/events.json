@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "t": 1793871122972637072,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793871131142027579,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793871135217388080,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793871143858452555,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793871148180551221,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "red cutting board",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793871154483699638,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "red cutting board",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793871159675304625,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "red cutting board",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793871170708774919,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "red cutting board",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793871170709774919,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793871170710774919,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    }
+  ]
+}

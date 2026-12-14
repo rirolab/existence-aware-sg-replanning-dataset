@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "t": 1793630557114943652,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630562913167696,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630567101293416,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793630577577336556,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793630591022559334,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793630599379821558,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793630608364384921,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793630623248828421,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793630623249828421,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "pink bowl",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793630623250828421,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "pink bowl",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

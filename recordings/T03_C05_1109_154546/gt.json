@@ -1,0 +1,103 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T03_C05",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1794206773.2635674,
+      "nodes": [
+        "olive green coaster card",
+        "red coaster card",
+        "pink cup",
+        "white coaster card",
+        "dark green cup",
+        "light blue cup",
+        "countertop",
+        "black shelf",
+        "wood board shelf"
+      ],
+      "relations": [
+        [
+          "olive green coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "red coaster card",
+          "on",
+          "black shelf"
+        ],
+        [
+          "pink cup",
+          "on",
+          "black shelf"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "dark green cup",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "light blue cup",
+          "on",
+          "wood board shelf"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 1,
+      "time": 1794206782.7768304,
+      "nodes": [
+        "olive green coaster card",
+        "pink cup",
+        "white coaster card",
+        "dark green cup",
+        "light blue cup",
+        "countertop",
+        "black shelf",
+        "wood board shelf"
+      ],
+      "relations": [
+        [
+          "olive green coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "dark green cup",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "light blue cup",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "pink cup",
+          "on",
+          "olive green coaster card"
+        ]
+      ],
+      "states": {}
+    }
+  ]
+}

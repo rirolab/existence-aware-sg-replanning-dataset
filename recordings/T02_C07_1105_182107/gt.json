@@ -1,0 +1,181 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T02_C07",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1793870498.0827916,
+      "nodes": [
+        "red cutting board",
+        "blue cloth",
+        "pink cup",
+        "banana",
+        "green apple",
+        "countertop",
+        "black shelf",
+        "silver sink"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "blue cloth",
+          "on",
+          "countertop"
+        ],
+        [
+          "pink cup",
+          "on",
+          "countertop"
+        ],
+        [
+          "banana",
+          "on",
+          "black shelf"
+        ],
+        [
+          "green apple",
+          "on",
+          "black shelf"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 1,
+      "time": 1793870505.2428234,
+      "nodes": [
+        "red cutting board",
+        "blue cloth",
+        "pink cup",
+        "banana",
+        "green apple",
+        "countertop",
+        "black shelf",
+        "silver sink"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "blue cloth",
+          "on",
+          "countertop"
+        ],
+        [
+          "banana",
+          "on",
+          "black shelf"
+        ],
+        [
+          "green apple",
+          "on",
+          "black shelf"
+        ],
+        [
+          "pink cup",
+          "in",
+          "silver sink"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 2,
+      "time": 1793870517.8072536,
+      "nodes": [
+        "red cutting board",
+        "blue cloth",
+        "pink cup",
+        "banana",
+        "green apple",
+        "countertop",
+        "black shelf",
+        "silver sink"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "banana",
+          "on",
+          "black shelf"
+        ],
+        [
+          "green apple",
+          "on",
+          "black shelf"
+        ],
+        [
+          "pink cup",
+          "in",
+          "silver sink"
+        ],
+        [
+          "blue cloth",
+          "on",
+          "black shelf"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 3,
+      "time": 1793870534.0646265,
+      "nodes": [
+        "red cutting board",
+        "blue cloth",
+        "pink cup",
+        "banana",
+        "green apple",
+        "countertop",
+        "black shelf",
+        "silver sink"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "green apple",
+          "on",
+          "black shelf"
+        ],
+        [
+          "blue cloth",
+          "on",
+          "black shelf"
+        ],
+        [
+          "banana",
+          "on",
+          "red cutting board"
+        ],
+        [
+          "pink cup",
+          "on",
+          "red cutting board"
+        ]
+      ],
+      "states": {}
+    }
+  ]
+}

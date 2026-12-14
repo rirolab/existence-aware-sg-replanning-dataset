@@ -1,0 +1,145 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T04_C03",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1794210009.2898808,
+      "nodes": [
+        "pink coaster card",
+        "white coaster card",
+        "purple fork",
+        "olive green coaster card",
+        "green knife",
+        "countertop",
+        "black shelf",
+        "wood board shelf"
+      ],
+      "relations": [
+        [
+          "pink coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "black shelf"
+        ],
+        [
+          "purple fork",
+          "on",
+          "black shelf"
+        ],
+        [
+          "olive green coaster card",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "green knife",
+          "on",
+          "wood board shelf"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 1,
+      "time": 1794210016.195946,
+      "nodes": [
+        "pink coaster card",
+        "white coaster card",
+        "purple fork",
+        "olive green coaster card",
+        "green knife",
+        "countertop",
+        "black shelf",
+        "wood board shelf"
+      ],
+      "relations": [
+        [
+          "pink coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "black shelf"
+        ],
+        [
+          "olive green coaster card",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "green knife",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "purple fork",
+          "on",
+          "pink coaster card"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 2,
+      "time": 1794210030.0052288,
+      "nodes": [
+        "pink coaster card",
+        "white coaster card",
+        "purple fork",
+        "olive green coaster card",
+        "green knife",
+        "countertop",
+        "black shelf",
+        "wood board shelf",
+        "orange spoon"
+      ],
+      "relations": [
+        [
+          "pink coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "olive green coaster card",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "green knife",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "purple fork",
+          "on",
+          "pink coaster card"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "orange spoon",
+          "on",
+          "black shelf"
+        ]
+      ],
+      "states": {}
+    }
+  ]
+}

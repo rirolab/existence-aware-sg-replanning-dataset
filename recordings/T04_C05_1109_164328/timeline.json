@@ -1,0 +1,51 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T04_C05_1109_164328",
+  "first_frame_ns": 1794210220322681614,
+  "last_frame_ns": 1794210252093039396,
+  "bag_start_ns": 1794210220322681614,
+  "bag_end_ns": 1794210252093039396,
+  "events_source": "recordings/T04_C05_1109_164328/events.json",
+  "events": [
+    {
+      "t": 1794210239106489452,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210249102179294,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210249103179294,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "white coaster card",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1794210249104179294,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "white coaster card",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

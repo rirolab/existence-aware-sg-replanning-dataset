@@ -1,0 +1,71 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T01_C04_1105_173813",
+  "first_frame_ns": 1793867903485416668,
+  "last_frame_ns": 1793867937953312005,
+  "bag_start_ns": 1793867903485416668,
+  "bag_end_ns": 1793867937953312005,
+  "events_source": "recordings/T01_C04_1105_173813/events.json",
+  "events": [
+    {
+      "t": 1793867915213826220,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793867921772707091,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793867926233298139,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793867934967787520,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793867934968787520,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "pink cloth",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793867934969787520,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "pink cloth",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

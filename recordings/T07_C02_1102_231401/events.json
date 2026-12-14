@@ -1,0 +1,44 @@
+{
+  "events": [
+    {
+      "t": 1793628867634140881,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793628880150665480,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793628880151665480,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "orange plate",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793628880152665480,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "orange plate",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "events": [
+    {
+      "t": 1794210141660204472,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210147974233105,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210152375301203,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "white coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210158897216172,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "white coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210163675232785,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange spoon",
+        "to": "white coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210173820996221,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange spoon",
+        "to": "white coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210173821996221,
+      "type": "action_start",
+      "action": {
+        "kind": "add",
+        "object": "olive green coaster card",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210173822996221,
+      "type": "action_end",
+      "action": {
+        "kind": "add",
+        "object": "olive green coaster card",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}

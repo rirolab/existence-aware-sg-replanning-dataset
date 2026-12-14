@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "t": 1794313421791306305,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1794313429323578211,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1794313433807598823,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794313443744107587,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794313443745107587,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "red cutting board",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1794313443746107587,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "red cutting board",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

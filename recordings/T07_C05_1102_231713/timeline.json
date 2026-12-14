@@ -1,0 +1,111 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T07_C05_1102_231713",
+  "first_frame_ns": 1793629043650148315,
+  "last_frame_ns": 1793629100429124934,
+  "bag_start_ns": 1793629043650148315,
+  "bag_end_ns": 1793629100429124934,
+  "events_source": "recordings/T07_C05_1102_231713/events.json",
+  "events": [
+    {
+      "t": 1793629059747037995,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629066405758803,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629070721114312,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629077671160842,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629083372620147,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629097433171769,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629097434171769,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793629097435171769,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793629097436171769,
+      "type": "action_start",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629097437171769,
+      "type": "action_end",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

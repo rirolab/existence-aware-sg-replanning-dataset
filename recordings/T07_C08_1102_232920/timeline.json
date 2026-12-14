@@ -1,0 +1,111 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T07_C08_1102_232920",
+  "first_frame_ns": 1793629769741075585,
+  "last_frame_ns": 1793629832953141083,
+  "bag_start_ns": 1793629769741075585,
+  "bag_end_ns": 1793629832953141083,
+  "events_source": "recordings/T07_C08_1102_232920/events.json",
+  "events": [
+    {
+      "t": 1793629782742856978,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629788677995165,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629792581635522,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629799854171815,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629803457365613,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629811246279188,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629816521359189,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange plate",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629829971585041,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange plate",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629829972585041,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629829973585041,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    }
+  ]
+}

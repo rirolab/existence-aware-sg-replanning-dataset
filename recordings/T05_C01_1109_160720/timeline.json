@@ -1,0 +1,91 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T05_C01_1109_160720",
+  "first_frame_ns": 1794208053176061107,
+  "last_frame_ns": 1794208095578762061,
+  "bag_start_ns": 1794208053176061107,
+  "bag_end_ns": 1794208095578762061,
+  "events_source": "recordings/T05_C01_1109_160720/events.json",
+  "events": [
+    {
+      "t": 1794208069604432475,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208076368198923,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208081843192015,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208092602865003,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208092603865003,
+      "type": "action_start",
+      "action": {
+        "kind": "add",
+        "object": "red coaster card",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208092604865003,
+      "type": "action_end",
+      "action": {
+        "kind": "add",
+        "object": "red coaster card",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208092605865003,
+      "type": "action_start",
+      "action": {
+        "kind": "add",
+        "object": "dark green cup",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208092606865003,
+      "type": "action_end",
+      "action": {
+        "kind": "add",
+        "object": "dark green cup",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}

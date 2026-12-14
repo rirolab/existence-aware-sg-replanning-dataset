@@ -1,0 +1,91 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T03_C07_1109_155518",
+  "first_frame_ns": 1794207327847604796,
+  "last_frame_ns": 1794207378282344334,
+  "bag_start_ns": 1794207327847604796,
+  "bag_end_ns": 1794207378282344334,
+  "events_source": "recordings/T03_C07_1109_155518/events.json",
+  "events": [
+    {
+      "t": 1794207343061502812,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207350052133030,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207354379766506,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "red coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207361298883536,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "red coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207366009925523,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "dark green cup",
+        "to": "red coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207375284986234,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "dark green cup",
+        "to": "red coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207375285986234,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "white coaster card",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1794207375286986234,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "white coaster card",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

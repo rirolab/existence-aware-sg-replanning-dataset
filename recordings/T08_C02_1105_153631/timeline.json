@@ -1,0 +1,71 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T08_C02_1105_153631",
+  "first_frame_ns": 1793860601652427316,
+  "last_frame_ns": 1793860639337706507,
+  "bag_start_ns": 1793860601652427316,
+  "bag_end_ns": 1793860639337706507,
+  "events_source": "recordings/T08_C02_1105_153631/events.json",
+  "events": [
+    {
+      "t": 1793860613891263961,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860620814590325,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860626439300693,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue bowl",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860636354424588,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue bowl",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860636355424588,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793860636356424588,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "countertop",
+        "relation": "on"
+      }
+    }
+  ]
+}

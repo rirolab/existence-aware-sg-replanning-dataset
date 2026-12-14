@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "t": 1793629680442502533,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629687643190098,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629691699088086,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629699096684428,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629703648860139,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629711244742080,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629717578384440,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange plate",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629733048920810,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange plate",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629733049920810,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793629733050920810,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793629733051920810,
+      "type": "action_start",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629733052920810,
+      "type": "action_end",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

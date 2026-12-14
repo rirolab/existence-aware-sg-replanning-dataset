@@ -1,0 +1,171 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T09_C09_1102_235801",
+  "first_frame_ns": 1793631490001489411,
+  "last_frame_ns": 1793631586170320214,
+  "bag_start_ns": 1793631490001489411,
+  "bag_end_ns": 1793631586170320214,
+  "events_source": "recordings/T09_C09_1102_235801/events.json",
+  "events": [
+    {
+      "t": 1793631506374412912,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "big aluminum pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793631513213397198,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "big aluminum pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793631517079921290,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793631523053197969,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793631527383676401,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "big aluminum pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793631534575765279,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "big aluminum pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793631538747541805,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "big aluminum pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793631545853265179,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple onion",
+        "to": "big aluminum pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793631550125790626,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "big aluminum pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793631557395157935,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "big aluminum pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793631561331968406,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink bowl",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793631568215427326,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink bowl",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793631573129754459,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green cup",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793631583181331973,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green cup",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793631583182331973,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink bowl",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793631583183331973,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink bowl",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}

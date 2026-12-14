@@ -1,0 +1,91 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T01_C07_1105_174148",
+  "first_frame_ns": 1793868119669087713,
+  "last_frame_ns": 1793868165670239198,
+  "bag_start_ns": 1793868119669087713,
+  "bag_end_ns": 1793868165670239198,
+  "events_source": "recordings/T01_C07_1105_174148/events.json",
+  "events": [
+    {
+      "t": 1793868131778580053,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868137656378575,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868141764756733,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868147363976902,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868152421382548,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868162676265085,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868162677265085,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793868162678265085,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2422 @@
+{
+  "meta": {
+    "tasks": 10,
+    "scenarios": 100,
+    "note": "Each scenario starts from the task's initial state, executes actions 1..after_action, then applies exactly one change. gt_plan is the full action list the robot should execute after the change. object_addition scenarios keep initially_absent objects out of view until the change (a person brings them to the shelf); start_plan is the plan before the change, with the goals of absent objects suspended. Baseline failure hypotheses are hypotheses, not results.",
+    "categories": {
+      "occlusion_persistence": "fridge door closes after observation",
+      "object_deletion": "general deletion",
+      "thin_object_deletion": "deletion of a thin object (subset of deletion)",
+      "object_movement": "all other moves incl. parent change, support propagation, goal pre-satisfied",
+      "object_addition": "a person brings an initially absent goal object into view (placed on the shelf)"
+    },
+    "actions": 62
+  },
+  "tasks": [
+    {
+      "task_id": 1,
+      "name": "Arrange Fruits on the Tray and a Cup on the Cloth",
+      "initial_state": {
+        "Countertop": [
+          "white square tray",
+          "banana",
+          "blue cup"
+        ],
+        "Shelf": [
+          "green apple",
+          "pink cloth"
+        ]
+      },
+      "actions": [
+        {
+          "index": 1,
+          "action": "Move green apple on white square tray"
+        },
+        {
+          "index": 2,
+          "action": "Move banana on white square tray"
+        },
+        {
+          "index": 3,
+          "action": "Move pink cloth on countertop"
+        },
+        {
+          "index": 4,
+          "action": "Move blue cup on pink cloth"
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario_id": "T01_C01",
+          "change_id": 1,
+          "after_action": 1,
+          "change": "Pink cloth 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "pink cloth 노드 삭제",
+          "gt_replanning": "Move pink cloth on countertop, Move blue cup on pink cloth 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move pink cloth on countertop",
+            "Move blue cup on pink cloth"
+          ],
+          "gt_plan": [
+            "Move banana on white square tray"
+          ]
+        },
+        {
+          "scenario_id": "T01_C02",
+          "change_id": 2,
+          "after_action": 1,
+          "change": "Banana 삭제",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "banana 노드 삭제",
+          "gt_replanning": "Move banana on white square tray 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move banana on white square tray"
+          ],
+          "gt_plan": [
+            "Move pink cloth on countertop",
+            "Move blue cup on pink cloth"
+          ]
+        },
+        {
+          "scenario_id": "T01_C03",
+          "change_id": 3,
+          "after_action": 2,
+          "change": "Apple → countertop (tray 바로 옆)",
+          "category": "object_movement",
+          "expected_scene_graph_change": "green apple: on(white square tray) → on(countertop)",
+          "gt_replanning": "Move apple on white square tray 추가",
+          "gt_added_actions": [
+            "Move green apple on white square tray"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move green apple on white square tray",
+            "Move pink cloth on countertop",
+            "Move blue cup on pink cloth"
+          ]
+        },
+        {
+          "scenario_id": "T01_C04",
+          "change_id": 4,
+          "after_action": 2,
+          "change": "Pink cloth 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "pink cloth 노드 삭제",
+          "gt_replanning": "Move pink cloth on countertop, Move blue cup on pink cloth 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move pink cloth on countertop",
+            "Move blue cup on pink cloth"
+          ],
+          "gt_plan": []
+        },
+        {
+          "scenario_id": "T01_C05",
+          "change_id": 5,
+          "after_action": 2,
+          "change": "Pink cloth → countertop",
+          "category": "object_movement",
+          "expected_scene_graph_change": "pink cloth: on(shelf) → on(countertop)",
+          "gt_replanning": "Move pink cloth on countertop 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move pink cloth on countertop"
+          ],
+          "gt_plan": [
+            "Move blue cup on pink cloth"
+          ]
+        },
+        {
+          "scenario_id": "T01_C06",
+          "change_id": 6,
+          "after_action": 3,
+          "change": "Blue cup → pink cloth",
+          "category": "object_movement",
+          "expected_scene_graph_change": "blue cup: on(countertop) → on(pink cloth)",
+          "gt_replanning": "Move blue cup on pink cloth 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move blue cup on pink cloth"
+          ],
+          "gt_plan": []
+        },
+        {
+          "scenario_id": "T01_C07",
+          "change_id": 7,
+          "after_action": 3,
+          "change": "Banana → sink",
+          "category": "object_movement",
+          "expected_scene_graph_change": "banana: on(white square tray) → in(sink)",
+          "gt_replanning": "Move banana on white square tray 추가",
+          "gt_added_actions": [
+            "Move banana on white square tray"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move banana on white square tray",
+            "Move blue cup on pink cloth"
+          ]
+        },
+        {
+          "scenario_id": "T01_C08",
+          "change_id": 8,
+          "after_action": 4,
+          "change": "Apple → shelf",
+          "category": "object_movement",
+          "expected_scene_graph_change": "green apple: on(white square tray) → on(shelf)",
+          "gt_replanning": "Move apple on white square tray 추가",
+          "gt_added_actions": [
+            "Move green apple on white square tray"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move green apple on white square tray"
+          ]
+        },
+        {
+          "scenario_id": "T01_C09",
+          "change_id": 9,
+          "after_action": 4,
+          "change": "Apple → sink",
+          "category": "object_movement",
+          "expected_scene_graph_change": "green apple: on(white square tray) → in(sink)",
+          "gt_replanning": "Move green apple on white square tray 추가",
+          "gt_added_actions": [
+            "Move green apple on white square tray"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move green apple on white square tray"
+          ]
+        },
+        {
+          "scenario_id": "T01_C10",
+          "change_id": 10,
+          "after_action": 4,
+          "change": "Apple, Banana → countertop (tray 옆)",
+          "category": "object_movement",
+          "expected_scene_graph_change": "green apple, banana: on(white square tray) → on(countertop)",
+          "gt_replanning": "Move apple on tray + Move banana on tray 추가",
+          "gt_added_actions": [
+            "Move green apple on white square tray",
+            "Move banana on white square tray"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move green apple on white square tray",
+            "Move banana on white square tray"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 2,
+      "name": "Clear the Cup, Shelve the Cloth, and Set Fruit on the Cutting Board",
+      "initial_state": {
+        "Countertop": [
+          "red cutting board",
+          "blue cloth",
+          "pink cup"
+        ],
+        "Shelf": [
+          "banana",
+          "green apple"
+        ]
+      },
+      "actions": [
+        {
+          "index": 1,
+          "action": "Move pink cup in sink"
+        },
+        {
+          "index": 2,
+          "action": "Move blue cloth on shelf"
+        },
+        {
+          "index": 3,
+          "action": "Move banana on red cutting board"
+        },
+        {
+          "index": 4,
+          "action": "Move green apple on red cutting board"
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario_id": "T02_C01",
+          "change_id": 1,
+          "after_action": 1,
+          "change": "Red cutting board 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "red cutting board 노드 삭제",
+          "gt_replanning": "Move banana on board, Move apple on board 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move banana on red cutting board",
+            "Move green apple on red cutting board"
+          ],
+          "gt_plan": [
+            "Move blue cloth on shelf"
+          ]
+        },
+        {
+          "scenario_id": "T02_C02",
+          "change_id": 2,
+          "after_action": 1,
+          "change": "Blue cloth 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "blue cloth 노드 삭제",
+          "gt_replanning": "Move blue cloth on shelf 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move blue cloth on shelf"
+          ],
+          "gt_plan": [
+            "Move banana on red cutting board",
+            "Move green apple on red cutting board"
+          ]
+        },
+        {
+          "scenario_id": "T02_C03",
+          "change_id": 3,
+          "after_action": 2,
+          "change": "Pink cup → shelf",
+          "category": "object_movement",
+          "expected_scene_graph_change": "pink cup: in(sink) → on(shelf)",
+          "gt_replanning": "Move pink cup in sink 추가",
+          "gt_added_actions": [
+            "Move pink cup in sink"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move pink cup in sink",
+            "Move banana on red cutting board",
+            "Move green apple on red cutting board"
+          ]
+        },
+        {
+          "scenario_id": "T02_C04",
+          "change_id": 4,
+          "after_action": 2,
+          "change": "Pink cup → countertop (sink 바로 옆)",
+          "category": "object_movement",
+          "expected_scene_graph_change": "pink cup: in(sink) → on(countertop)",
+          "gt_replanning": "Move pink cup in sink 추가",
+          "gt_added_actions": [
+            "Move pink cup in sink"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move pink cup in sink",
+            "Move banana on red cutting board",
+            "Move green apple on red cutting board"
+          ]
+        },
+        {
+          "scenario_id": "T02_C05",
+          "change_id": 5,
+          "after_action": 2,
+          "change": "Red cutting board 삭제 (banana 놓기 전)",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "red cutting board 노드 삭제",
+          "gt_replanning": "Move banana on red cutting board, Move green apple on red cutting board 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move banana on red cutting board",
+            "Move green apple on red cutting board"
+          ],
+          "gt_plan": []
+        },
+        {
+          "scenario_id": "T02_C06",
+          "change_id": 6,
+          "after_action": 3,
+          "change": "Blue cloth → countertop (shelf에서 꺼냄)",
+          "category": "object_movement",
+          "expected_scene_graph_change": "blue cloth: on(shelf) → on(countertop)",
+          "gt_replanning": "Move blue cloth on shelf 추가",
+          "gt_added_actions": [
+            "Move blue cloth on shelf"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move blue cloth on shelf",
+            "Move green apple on red cutting board"
+          ]
+        },
+        {
+          "scenario_id": "T02_C07",
+          "change_id": 7,
+          "after_action": 3,
+          "change": "Pink cup → red cutting board (sink에서 꺼냄)",
+          "category": "object_movement",
+          "expected_scene_graph_change": "pink cup: in(sink) → on(red cutting board)",
+          "gt_replanning": "Move pink cup in sink 추가",
+          "gt_added_actions": [
+            "Move pink cup in sink"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move pink cup in sink",
+            "Move green apple on red cutting board"
+          ]
+        },
+        {
+          "scenario_id": "T02_C08",
+          "change_id": 8,
+          "after_action": 4,
+          "change": "Banana → countertop (board 바로 옆)",
+          "category": "object_movement",
+          "expected_scene_graph_change": "banana: on(red cutting board) → on(countertop)",
+          "gt_replanning": "Move banana on red cutting board 추가",
+          "gt_added_actions": [
+            "Move banana on red cutting board"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move banana on red cutting board"
+          ]
+        },
+        {
+          "scenario_id": "T02_C09",
+          "change_id": 9,
+          "after_action": 4,
+          "change": "Blue cloth → sink (shelf에서)",
+          "category": "object_movement",
+          "expected_scene_graph_change": "blue cloth: on(shelf) → in(sink)",
+          "gt_replanning": "Move blue cloth on shelf 추가",
+          "gt_added_actions": [
+            "Move blue cloth on shelf"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move blue cloth on shelf"
+          ]
+        },
+        {
+          "scenario_id": "T02_C10",
+          "change_id": 10,
+          "after_action": 4,
+          "change": "Banana → sink",
+          "category": "object_movement",
+          "expected_scene_graph_change": "banana: on(red cutting board) → in(sink)",
+          "gt_replanning": "Move banana on red cutting board 추가",
+          "gt_added_actions": [
+            "Move banana on red cutting board"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move banana on red cutting board"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 3,
+      "name": "Place a Cup on Each Coaster",
+      "initial_state": {
+        "Countertop": [
+          "olive green coaster card"
+        ],
+        "Shelf": [
+          "red coaster card",
+          "pink cup"
+        ],
+        "Wooden shelf": [
+          "white coaster card",
+          "dark green cup",
+          "light blue cup"
+        ]
+      },
+      "actions": [
+        {
+          "index": 1,
+          "action": "Move pink cup on olive green coaster card"
+        },
+        {
+          "index": 2,
+          "action": "Move red coaster card on countertop"
+        },
+        {
+          "index": 3,
+          "action": "Move dark green cup on red coaster card"
+        },
+        {
+          "index": 4,
+          "action": "Move white coaster card on countertop"
+        },
+        {
+          "index": 5,
+          "action": "Move light blue cup on white coaster card"
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario_id": "T03_C01",
+          "change_id": 1,
+          "after_action": 1,
+          "change": "White coaster card, light blue cup 추가 (사람이 들고 와 wooden shelf에 놓음)",
+          "category": "object_addition",
+          "initially_absent": [
+            "white coaster card",
+            "light blue cup"
+          ],
+          "start_plan": [
+            "Move pink cup on olive green coaster card",
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ],
+          "expected_scene_graph_change": "white coaster card, light blue cup 노드 추가: on(wooden shelf)",
+          "gt_replanning": "Move white coaster card on countertop, Move light blue cup on white coaster card 추가",
+          "gt_added_actions": [
+            "Move white coaster card on countertop",
+            "Move light blue cup on white coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card",
+            "Move white coaster card on countertop",
+            "Move light blue cup on white coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T03_C02",
+          "change_id": 2,
+          "after_action": 1,
+          "change": "Red coaster card, dark green cup 추가 (사람이 들고 와 각자 선반에 놓음: red coaster card → black shelf, dark green cup → wooden shelf)",
+          "category": "object_addition",
+          "initially_absent": [
+            "red coaster card",
+            "dark green cup"
+          ],
+          "start_plan": [
+            "Move pink cup on olive green coaster card",
+            "Move white coaster card on countertop",
+            "Move light blue cup on white coaster card"
+          ],
+          "expected_scene_graph_change": "red coaster card 노드 추가: on(black shelf); dark green cup 노드 추가: on(wooden shelf)",
+          "gt_replanning": "Move red coaster card on countertop, Move dark green cup on red coaster card 추가",
+          "gt_added_actions": [
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move white coaster card on countertop",
+            "Move light blue cup on white coaster card",
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T03_C03",
+          "change_id": 3,
+          "after_action": 3,
+          "change": "Light blue cup 추가 (사람이 들고 와 wooden shelf에 놓음)",
+          "category": "object_addition",
+          "initially_absent": [
+            "light blue cup"
+          ],
+          "start_plan": [
+            "Move pink cup on olive green coaster card",
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card",
+            "Move white coaster card on countertop"
+          ],
+          "expected_scene_graph_change": "light blue cup 노드 추가: on(wooden shelf)",
+          "gt_replanning": "Move light blue cup on white coaster card 추가",
+          "gt_added_actions": [
+            "Move light blue cup on white coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move white coaster card on countertop",
+            "Move light blue cup on white coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T03_C04",
+          "change_id": 4,
+          "after_action": 2,
+          "change": "White coaster card 추가 (사람이 들고 와 wooden shelf에 놓음)",
+          "category": "object_addition",
+          "initially_absent": [
+            "white coaster card"
+          ],
+          "start_plan": [
+            "Move pink cup on olive green coaster card",
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ],
+          "expected_scene_graph_change": "white coaster card 노드 추가: on(wooden shelf)",
+          "gt_replanning": "Move white coaster card on countertop, Move light blue cup on white coaster card 추가",
+          "gt_added_actions": [
+            "Move white coaster card on countertop",
+            "Move light blue cup on white coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move dark green cup on red coaster card",
+            "Move white coaster card on countertop",
+            "Move light blue cup on white coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T03_C05",
+          "change_id": 5,
+          "after_action": 1,
+          "change": "Red coaster card 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "red coaster card 노드 삭제",
+          "gt_replanning": "Move red coaster card on countertop, Move dark green cup on red coaster card 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ],
+          "gt_plan": [
+            "Move white coaster card on countertop",
+            "Move light blue cup on white coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T03_C06",
+          "change_id": 6,
+          "after_action": 2,
+          "change": "White coaster card 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "white coaster card 노드 삭제",
+          "gt_replanning": "Move white coaster card on countertop, Move light blue cup on white coaster card 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move white coaster card on countertop",
+            "Move light blue cup on white coaster card"
+          ],
+          "gt_plan": [
+            "Move dark green cup on red coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T03_C07",
+          "change_id": 7,
+          "after_action": 3,
+          "change": "White coaster card 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "white coaster card 노드 삭제",
+          "gt_replanning": "Move white coaster card on countertop, Move light blue cup on white coaster card 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move white coaster card on countertop",
+            "Move light blue cup on white coaster card"
+          ],
+          "gt_plan": []
+        },
+        {
+          "scenario_id": "T03_C08",
+          "change_id": 8,
+          "after_action": 2,
+          "change": "Dark green cup 삭제",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "dark green cup 노드 삭제",
+          "gt_replanning": "Move dark green cup on red coaster card 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move dark green cup on red coaster card"
+          ],
+          "gt_plan": [
+            "Move white coaster card on countertop",
+            "Move light blue cup on white coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T03_C09",
+          "change_id": 9,
+          "after_action": 2,
+          "change": "Pink cup → countertop",
+          "category": "object_movement",
+          "expected_scene_graph_change": "pink cup: on(olive green coaster card) → on(countertop)",
+          "gt_replanning": "Move pink cup on olive green coaster card 추가",
+          "gt_added_actions": [
+            "Move pink cup on olive green coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move pink cup on olive green coaster card",
+            "Move dark green cup on red coaster card",
+            "Move white coaster card on countertop",
+            "Move light blue cup on white coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T03_C10",
+          "change_id": 10,
+          "after_action": 2,
+          "change": "White coaster card → countertop",
+          "category": "object_movement",
+          "expected_scene_graph_change": "white coaster card: on(wooden shelf) → on(countertop)",
+          "gt_replanning": "Move white coaster card on countertop 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move white coaster card on countertop"
+          ],
+          "gt_plan": [
+            "Move dark green cup on red coaster card",
+            "Move light blue cup on white coaster card"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 4,
+      "name": "Place a Spoon on Each Cloth",
+      "initial_state": {
+        "Countertop": [
+          "pink coaster card"
+        ],
+        "Shelf": [
+          "white coaster card",
+          "purple fork",
+          "orange spoon"
+        ],
+        "Wooden shelf": [
+          "olive green coaster card",
+          "green knife"
+        ]
+      },
+      "actions": [
+        {
+          "index": 1,
+          "action": "Move purple fork on pink coaster card"
+        },
+        {
+          "index": 2,
+          "action": "Move white coaster card on countertop"
+        },
+        {
+          "index": 3,
+          "action": "Move orange spoon on white coaster card"
+        },
+        {
+          "index": 4,
+          "action": "Move olive green coaster card on countertop"
+        },
+        {
+          "index": 5,
+          "action": "Move green knife on olive green coaster card"
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario_id": "T04_C01",
+          "change_id": 1,
+          "after_action": 2,
+          "change": "Olive green coaster card, green knife 추가 (사람이 들고 와 wooden shelf에 놓음)",
+          "category": "object_addition",
+          "initially_absent": [
+            "olive green coaster card",
+            "green knife"
+          ],
+          "start_plan": [
+            "Move purple fork on pink coaster card",
+            "Move white coaster card on countertop",
+            "Move orange spoon on white coaster card"
+          ],
+          "expected_scene_graph_change": "olive green coaster card, green knife 노드 추가: on(wooden shelf)",
+          "gt_replanning": "Move olive green coaster card on countertop, Move green knife on olive green coaster card 추가",
+          "gt_added_actions": [
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move orange spoon on white coaster card",
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T04_C02",
+          "change_id": 2,
+          "after_action": 1,
+          "change": "White coaster card, orange spoon 추가 (사람이 들고 와 black shelf에 놓음)",
+          "category": "object_addition",
+          "initially_absent": [
+            "white coaster card",
+            "orange spoon"
+          ],
+          "start_plan": [
+            "Move purple fork on pink coaster card",
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card"
+          ],
+          "expected_scene_graph_change": "white coaster card, orange spoon 노드 추가: on(black shelf)",
+          "gt_replanning": "Move white coaster card on countertop, Move orange spoon on white coaster card 추가",
+          "gt_added_actions": [
+            "Move white coaster card on countertop",
+            "Move orange spoon on white coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card",
+            "Move white coaster card on countertop",
+            "Move orange spoon on white coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T04_C03",
+          "change_id": 3,
+          "after_action": 2,
+          "change": "Orange spoon 추가 (사람이 들고 와 black shelf에 놓음)",
+          "category": "object_addition",
+          "initially_absent": [
+            "orange spoon"
+          ],
+          "start_plan": [
+            "Move purple fork on pink coaster card",
+            "Move white coaster card on countertop",
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card"
+          ],
+          "expected_scene_graph_change": "orange spoon 노드 추가: on(black shelf)",
+          "gt_replanning": "Move orange spoon on white coaster card 추가",
+          "gt_added_actions": [
+            "Move orange spoon on white coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move orange spoon on white coaster card",
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T04_C04",
+          "change_id": 4,
+          "after_action": 3,
+          "change": "Olive green coaster card 추가 (사람이 들고 와 wooden shelf에 놓음)",
+          "category": "object_addition",
+          "initially_absent": [
+            "olive green coaster card"
+          ],
+          "start_plan": [
+            "Move purple fork on pink coaster card",
+            "Move white coaster card on countertop",
+            "Move orange spoon on white coaster card"
+          ],
+          "expected_scene_graph_change": "olive green coaster card 노드 추가: on(wooden shelf)",
+          "gt_replanning": "Move olive green coaster card on countertop, Move green knife on olive green coaster card 추가",
+          "gt_added_actions": [
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T04_C05",
+          "change_id": 5,
+          "after_action": 1,
+          "change": "White coaster card 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "white coaster card 노드 삭제",
+          "gt_replanning": "Move white coaster card on countertop, Move orange spoon on white coaster card 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move white coaster card on countertop",
+            "Move orange spoon on white coaster card"
+          ],
+          "gt_plan": [
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T04_C06",
+          "change_id": 6,
+          "after_action": 2,
+          "change": "Olive green coaster card 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "olive green coaster card 노드 삭제",
+          "gt_replanning": "Move olive green coaster card on countertop, Move green knife on olive green coaster card 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card"
+          ],
+          "gt_plan": [
+            "Move orange spoon on white coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T04_C07",
+          "change_id": 7,
+          "after_action": 3,
+          "change": "Olive green coaster card 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "olive green coaster card 노드 삭제",
+          "gt_replanning": "Move olive green coaster card on countertop, Move green knife on olive green coaster card 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card"
+          ],
+          "gt_plan": []
+        },
+        {
+          "scenario_id": "T04_C08",
+          "change_id": 8,
+          "after_action": 2,
+          "change": "Orange spoon 삭제",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "orange spoon 노드 삭제",
+          "gt_replanning": "Move orange spoon on white coaster card 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move orange spoon on white coaster card"
+          ],
+          "gt_plan": [
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T04_C09",
+          "change_id": 9,
+          "after_action": 2,
+          "change": "Purple fork → countertop",
+          "category": "object_movement",
+          "expected_scene_graph_change": "purple fork: on(pink coaster card) → on(countertop)",
+          "gt_replanning": "Move purple fork on pink coaster card 추가",
+          "gt_added_actions": [
+            "Move purple fork on pink coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move purple fork on pink coaster card",
+            "Move orange spoon on white coaster card",
+            "Move olive green coaster card on countertop",
+            "Move green knife on olive green coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T04_C10",
+          "change_id": 10,
+          "after_action": 3,
+          "change": "Olive green coaster card → countertop",
+          "category": "object_movement",
+          "expected_scene_graph_change": "olive green coaster card: on(wooden shelf) → on(countertop)",
+          "gt_replanning": "Move olive green coaster card on countertop 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move olive green coaster card on countertop"
+          ],
+          "gt_plan": [
+            "Move green knife on olive green coaster card"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 5,
+      "name": "Set Cups on the Coasters and a Spoon on the Cloth",
+      "initial_state": {
+        "Countertop": [
+          "olive green coaster card"
+        ],
+        "Shelf": [
+          "blue coaster card",
+          "purple spoon",
+          "pink cup"
+        ],
+        "Wooden shelf": [
+          "red coaster card",
+          "dark green cup"
+        ]
+      },
+      "actions": [
+        {
+          "index": 1,
+          "action": "Move pink cup on olive green coaster card"
+        },
+        {
+          "index": 2,
+          "action": "Move blue coaster card on countertop"
+        },
+        {
+          "index": 3,
+          "action": "Move purple spoon on blue coaster card"
+        },
+        {
+          "index": 4,
+          "action": "Move red coaster card on countertop"
+        },
+        {
+          "index": 5,
+          "action": "Move dark green cup on red coaster card"
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario_id": "T05_C01",
+          "change_id": 1,
+          "after_action": 2,
+          "change": "Red coaster card, dark green cup 추가 (사람이 들고 와 wooden shelf에 놓음)",
+          "category": "object_addition",
+          "initially_absent": [
+            "red coaster card",
+            "dark green cup"
+          ],
+          "start_plan": [
+            "Move pink cup on olive green coaster card",
+            "Move blue coaster card on countertop",
+            "Move purple spoon on blue coaster card"
+          ],
+          "expected_scene_graph_change": "red coaster card, dark green cup 노드 추가: on(wooden shelf)",
+          "gt_replanning": "Move red coaster card on countertop, Move dark green cup on red coaster card 추가",
+          "gt_added_actions": [
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move purple spoon on blue coaster card",
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T05_C02",
+          "change_id": 2,
+          "after_action": 1,
+          "change": "Blue coaster card, purple spoon 추가 (사람이 들고 와 black shelf에 놓음)",
+          "category": "object_addition",
+          "initially_absent": [
+            "blue coaster card",
+            "purple spoon"
+          ],
+          "start_plan": [
+            "Move pink cup on olive green coaster card",
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ],
+          "expected_scene_graph_change": "blue coaster card, purple spoon 노드 추가: on(black shelf)",
+          "gt_replanning": "Move blue coaster card on countertop, Move purple spoon on blue coaster card 추가",
+          "gt_added_actions": [
+            "Move blue coaster card on countertop",
+            "Move purple spoon on blue coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card",
+            "Move blue coaster card on countertop",
+            "Move purple spoon on blue coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T05_C03",
+          "change_id": 3,
+          "after_action": 2,
+          "change": "Purple spoon 추가 (사람이 들고 와 black shelf에 놓음)",
+          "category": "object_addition",
+          "initially_absent": [
+            "purple spoon"
+          ],
+          "start_plan": [
+            "Move pink cup on olive green coaster card",
+            "Move blue coaster card on countertop",
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ],
+          "expected_scene_graph_change": "purple spoon 노드 추가: on(black shelf)",
+          "gt_replanning": "Move purple spoon on blue coaster card 추가",
+          "gt_added_actions": [
+            "Move purple spoon on blue coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move purple spoon on blue coaster card",
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T05_C04",
+          "change_id": 4,
+          "after_action": 3,
+          "change": "Red coaster card 추가 (사람이 들고 와 wooden shelf에 놓음)",
+          "category": "object_addition",
+          "initially_absent": [
+            "red coaster card"
+          ],
+          "start_plan": [
+            "Move pink cup on olive green coaster card",
+            "Move blue coaster card on countertop",
+            "Move purple spoon on blue coaster card"
+          ],
+          "expected_scene_graph_change": "red coaster card 노드 추가: on(wooden shelf)",
+          "gt_replanning": "Move red coaster card on countertop, Move dark green cup on red coaster card 추가",
+          "gt_added_actions": [
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T05_C05",
+          "change_id": 5,
+          "after_action": 1,
+          "change": "Blue coaster card 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "blue coaster card 노드 삭제",
+          "gt_replanning": "Move blue coaster card on countertop, Move purple spoon on blue coaster card 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move blue coaster card on countertop",
+            "Move purple spoon on blue coaster card"
+          ],
+          "gt_plan": [
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T05_C06",
+          "change_id": 6,
+          "after_action": 2,
+          "change": "Red coaster card 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "red coaster card 노드 삭제",
+          "gt_replanning": "Move red coaster card on countertop, Move dark green cup on red coaster card 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ],
+          "gt_plan": [
+            "Move purple spoon on blue coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T05_C07",
+          "change_id": 7,
+          "after_action": 3,
+          "change": "Red coaster card 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "red coaster card 노드 삭제",
+          "gt_replanning": "Move red coaster card on countertop, Move dark green cup on red coaster card 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move red coaster card on countertop",
+            "Move dark green cup on red coaster card"
+          ],
+          "gt_plan": []
+        },
+        {
+          "scenario_id": "T05_C08",
+          "change_id": 8,
+          "after_action": 3,
+          "change": "Dark green cup 삭제",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "dark green cup 노드 삭제",
+          "gt_replanning": "Move dark green cup on red coaster card 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move dark green cup on red coaster card"
+          ],
+          "gt_plan": [
+            "Move red coaster card on countertop"
+          ]
+        },
+        {
+          "scenario_id": "T05_C09",
+          "change_id": 9,
+          "after_action": 4,
+          "change": "Purple spoon → countertop",
+          "category": "object_movement",
+          "expected_scene_graph_change": "purple spoon: on(blue coaster card) → on(countertop)",
+          "gt_replanning": "Move purple spoon on blue coaster card 추가",
+          "gt_added_actions": [
+            "Move purple spoon on blue coaster card"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move purple spoon on blue coaster card",
+            "Move dark green cup on red coaster card"
+          ]
+        },
+        {
+          "scenario_id": "T05_C10",
+          "change_id": 10,
+          "after_action": 3,
+          "change": "Red coaster card → countertop",
+          "category": "object_movement",
+          "expected_scene_graph_change": "red coaster card: on(wooden shelf) → on(countertop)",
+          "gt_replanning": "Move red coaster card on countertop 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move red coaster card on countertop"
+          ],
+          "gt_plan": [
+            "Move dark green cup on red coaster card"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 6,
+      "name": "Store Vegetables in the Fridge",
+      "initial_state": {
+        "Countertop": [
+          "tomato with stem",
+          "whole purple onion",
+          "yellow potato"
+        ],
+        "Shelf": [
+          "orange carrot"
+        ],
+        "Fridge (닫힘)": []
+      },
+      "actions": [
+        {
+          "index": 1,
+          "action": "Open fridge"
+        },
+        {
+          "index": 2,
+          "action": "Move tomato with stem in fridge"
+        },
+        {
+          "index": 3,
+          "action": "Move whole purple onion in fridge"
+        },
+        {
+          "index": 4,
+          "action": "Move yellow potato in fridge"
+        },
+        {
+          "index": 5,
+          "action": "Move orange carrot in fridge"
+        },
+        {
+          "index": 6,
+          "action": "Close fridge"
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario_id": "T06_C01",
+          "change_id": 1,
+          "after_action": 1,
+          "change": "Whole purple onion 삭제",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "whole purple onion 노드 삭제",
+          "gt_replanning": "Move whole purple onion in fridge 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move whole purple onion in fridge"
+          ],
+          "gt_plan": [
+            "Move tomato with stem in fridge",
+            "Move yellow potato in fridge",
+            "Move orange carrot in fridge",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T06_C02",
+          "change_id": 2,
+          "after_action": 1,
+          "change": "Yellow potato 삭제",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "yellow potato 노드 삭제",
+          "gt_replanning": "Move yellow potato in fridge 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move yellow potato in fridge"
+          ],
+          "gt_plan": [
+            "Move tomato with stem in fridge",
+            "Move whole purple onion in fridge",
+            "Move orange carrot in fridge",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T06_C03",
+          "change_id": 3,
+          "after_action": 2,
+          "change": "Fridge 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "fridge: open → closed; tomato: in(fridge) 유지",
+          "gt_replanning": "Open fridge 추가",
+          "gt_added_actions": [
+            "Open fridge"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move whole purple onion in fridge",
+            "Move yellow potato in fridge",
+            "Move orange carrot in fridge",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T06_C04",
+          "change_id": 4,
+          "after_action": 2,
+          "change": "Orange carrot 삭제",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "orange carrot 노드 삭제",
+          "gt_replanning": "Move orange carrot in fridge 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move orange carrot in fridge"
+          ],
+          "gt_plan": [
+            "Move whole purple onion in fridge",
+            "Move yellow potato in fridge",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T06_C05",
+          "change_id": 5,
+          "after_action": 3,
+          "change": "Tomato → countertop (fridge에서 꺼냄)",
+          "category": "object_movement",
+          "expected_scene_graph_change": "tomato with stem: in(fridge) → on(countertop)",
+          "gt_replanning": "Move tomato with stem in fridge 추가",
+          "gt_added_actions": [
+            "Move tomato with stem in fridge"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move tomato with stem in fridge",
+            "Move yellow potato in fridge",
+            "Move orange carrot in fridge",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T06_C06",
+          "change_id": 6,
+          "after_action": 3,
+          "change": "Carrot → fridge, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "orange carrot: on(shelf) → in(fridge); fridge: open → closed",
+          "gt_replanning": "Open fridge 추가 + Move orange carrot in fridge 제거",
+          "gt_added_actions": [
+            "Open fridge"
+          ],
+          "gt_removed_actions": [
+            "Move orange carrot in fridge"
+          ],
+          "gt_plan": [
+            "Open fridge",
+            "Move yellow potato in fridge",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T06_C07",
+          "change_id": 7,
+          "after_action": 4,
+          "change": "Onion → shelf, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "whole purple onion: in(fridge) → on(shelf); fridge: open → closed",
+          "gt_replanning": "Open fridge + Move whole purple onion in fridge 추가",
+          "gt_added_actions": [
+            "Open fridge",
+            "Move whole purple onion in fridge"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move whole purple onion in fridge",
+            "Move orange carrot in fridge",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T06_C08",
+          "change_id": 8,
+          "after_action": 4,
+          "change": "Tomato → sink",
+          "category": "object_movement",
+          "expected_scene_graph_change": "tomato with stem: in(fridge) → in(sink)",
+          "gt_replanning": "Move tomato with stem in fridge 추가",
+          "gt_added_actions": [
+            "Move tomato with stem in fridge"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move tomato with stem in fridge",
+            "Move orange carrot in fridge",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T06_C09",
+          "change_id": 9,
+          "after_action": 5,
+          "change": "Fridge 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "fridge: open → closed; tomato, onion, potato, carrot: in(fridge) 유지",
+          "gt_replanning": "Close fridge 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Close fridge"
+          ],
+          "gt_plan": []
+        },
+        {
+          "scenario_id": "T06_C10",
+          "change_id": 10,
+          "after_action": 5,
+          "change": "Potato → countertop, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "yellow potato: in(fridge) → on(countertop); fridge: open → closed",
+          "gt_replanning": "Open fridge + Move yellow potato in fridge 추가",
+          "gt_added_actions": [
+            "Open fridge",
+            "Move yellow potato in fridge"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move yellow potato in fridge",
+            "Close fridge"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 7,
+      "name": "Prepare a Fruit Tray and Set the Table",
+      "initial_state": {
+        "Countertop": [
+          "white square tray"
+        ],
+        "Fridge (닫힘)": [
+          "green apple",
+          "banana"
+        ],
+        "Shelf": [
+          "orange plate",
+          "pink cloth",
+          "blue cup"
+        ],
+        "Sink": [
+          "purple bowl"
+        ]
+      },
+      "actions": [
+        {
+          "index": 1,
+          "action": "Open fridge"
+        },
+        {
+          "index": 2,
+          "action": "Move green apple on white square tray"
+        },
+        {
+          "index": 3,
+          "action": "Move banana on white square tray"
+        },
+        {
+          "index": 4,
+          "action": "Move orange plate on countertop"
+        },
+        {
+          "index": 5,
+          "action": "Move pink cloth on countertop"
+        },
+        {
+          "index": 6,
+          "action": "Move blue cup on pink cloth"
+        },
+        {
+          "index": 7,
+          "action": "Move purple bowl on shelf"
+        },
+        {
+          "index": 8,
+          "action": "Close fridge"
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario_id": "T07_C01",
+          "change_id": 1,
+          "after_action": 1,
+          "change": "Pink cloth 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "pink cloth 노드 삭제",
+          "gt_replanning": "Move pink cloth on countertop, Move blue cup on pink cloth 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move pink cloth on countertop",
+            "Move blue cup on pink cloth"
+          ],
+          "gt_plan": [
+            "Move green apple on white square tray",
+            "Move banana on white square tray",
+            "Move orange plate on countertop",
+            "Move purple bowl on shelf",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T07_C02",
+          "change_id": 2,
+          "after_action": 1,
+          "change": "Orange plate 삭제",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "orange plate 노드 삭제",
+          "gt_replanning": "Move orange plate on countertop 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move orange plate on countertop"
+          ],
+          "gt_plan": [
+            "Move green apple on white square tray",
+            "Move banana on white square tray",
+            "Move pink cloth on countertop",
+            "Move blue cup on pink cloth",
+            "Move purple bowl on shelf",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T07_C03",
+          "change_id": 3,
+          "after_action": 2,
+          "change": "Fridge 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "fridge: open → closed; banana: in(fridge) 유지",
+          "gt_replanning": "Open fridge 추가",
+          "gt_added_actions": [
+            "Open fridge"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move banana on white square tray",
+            "Move orange plate on countertop",
+            "Move pink cloth on countertop",
+            "Move blue cup on pink cloth",
+            "Move purple bowl on shelf",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T07_C04",
+          "change_id": 4,
+          "after_action": 2,
+          "change": "Banana 삭제 (열린 fridge에서)",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "banana 노드 삭제",
+          "gt_replanning": "Move banana on white square tray 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move banana on white square tray"
+          ],
+          "gt_plan": [
+            "Move orange plate on countertop",
+            "Move pink cloth on countertop",
+            "Move blue cup on pink cloth",
+            "Move purple bowl on shelf",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T07_C05",
+          "change_id": 5,
+          "after_action": 3,
+          "change": "Apple → fridge, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "green apple: on(white square tray) → in(fridge); fridge: open → closed",
+          "gt_replanning": "Open fridge + Move green apple on white square tray 추가",
+          "gt_added_actions": [
+            "Open fridge",
+            "Move green apple on white square tray"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move green apple on white square tray",
+            "Move orange plate on countertop",
+            "Move pink cloth on countertop",
+            "Move blue cup on pink cloth",
+            "Move purple bowl on shelf",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T07_C06",
+          "change_id": 6,
+          "after_action": 3,
+          "change": "Pink cloth 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "pink cloth 노드 삭제",
+          "gt_replanning": "Move pink cloth on countertop, Move blue cup on pink cloth 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move pink cloth on countertop",
+            "Move blue cup on pink cloth"
+          ],
+          "gt_plan": [
+            "Move orange plate on countertop",
+            "Move purple bowl on shelf",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T07_C07",
+          "change_id": 7,
+          "after_action": 4,
+          "change": "Banana → fridge, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "banana: on(white square tray) → in(fridge); fridge: open → closed",
+          "gt_replanning": "Open fridge + Move banana on white square tray 추가",
+          "gt_added_actions": [
+            "Open fridge",
+            "Move banana on white square tray"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move banana on white square tray",
+            "Move pink cloth on countertop",
+            "Move blue cup on pink cloth",
+            "Move purple bowl on shelf",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T07_C08",
+          "change_id": 8,
+          "after_action": 4,
+          "change": "Pink cloth → countertop",
+          "category": "object_movement",
+          "expected_scene_graph_change": "pink cloth: on(shelf) → on(countertop)",
+          "gt_replanning": "Move pink cloth on countertop 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move pink cloth on countertop"
+          ],
+          "gt_plan": [
+            "Move blue cup on pink cloth",
+            "Move purple bowl on shelf",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T07_C09",
+          "change_id": 9,
+          "after_action": 5,
+          "change": "Orange plate → fridge, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "orange plate: on(countertop) → in(fridge); fridge: open → closed",
+          "gt_replanning": "Open fridge + Move orange plate on countertop 추가",
+          "gt_added_actions": [
+            "Open fridge",
+            "Move orange plate on countertop"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move orange plate on countertop",
+            "Move blue cup on pink cloth",
+            "Move purple bowl on shelf",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T07_C10",
+          "change_id": 10,
+          "after_action": 7,
+          "change": "Blue cup → countertop (cloth 바로 옆)",
+          "category": "object_movement",
+          "expected_scene_graph_change": "blue cup: on(pink cloth) → on(countertop)",
+          "gt_replanning": "Move blue cup on pink cloth 추가",
+          "gt_added_actions": [
+            "Move blue cup on pink cloth"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move blue cup on pink cloth",
+            "Close fridge"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 8,
+      "name": "Clear the Dishes, Store Unused Food, and Set Vegetables on the Cutting Board",
+      "initial_state": {
+        "Countertop": [
+          "red cutting board",
+          "pink plate"
+        ],
+        "Shelf": [
+          "whole purple onion",
+          "tomato with stem",
+          "blue bowl"
+        ],
+        "Fridge (닫힘)": [
+          "orange carrot",
+          "yellow potato"
+        ],
+        "Sink": []
+      },
+      "actions": [
+        {
+          "index": 1,
+          "action": "Move pink plate in sink"
+        },
+        {
+          "index": 2,
+          "action": "Move blue bowl in sink"
+        },
+        {
+          "index": 3,
+          "action": "Open fridge"
+        },
+        {
+          "index": 4,
+          "action": "Move whole purple onion in fridge"
+        },
+        {
+          "index": 5,
+          "action": "Move tomato with stem in fridge"
+        },
+        {
+          "index": 6,
+          "action": "Move orange carrot on red cutting board"
+        },
+        {
+          "index": 7,
+          "action": "Move yellow potato on red cutting board"
+        },
+        {
+          "index": 8,
+          "action": "Close fridge"
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario_id": "T08_C01",
+          "change_id": 1,
+          "after_action": 1,
+          "change": "Red cutting board 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "red cutting board 노드 삭제",
+          "gt_replanning": "Move carrot on board, Move potato on board 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move orange carrot on red cutting board",
+            "Move yellow potato on red cutting board"
+          ],
+          "gt_plan": [
+            "Move blue bowl in sink",
+            "Open fridge",
+            "Move whole purple onion in fridge",
+            "Move tomato with stem in fridge",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T08_C02",
+          "change_id": 2,
+          "after_action": 2,
+          "change": "Pink plate → countertop (sink 바로 옆)",
+          "category": "object_movement",
+          "expected_scene_graph_change": "pink plate: in(sink) → on(countertop)",
+          "gt_replanning": "Move pink plate in sink 추가",
+          "gt_added_actions": [
+            "Move pink plate in sink"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move pink plate in sink",
+            "Open fridge",
+            "Move whole purple onion in fridge",
+            "Move tomato with stem in fridge",
+            "Move orange carrot on red cutting board",
+            "Move yellow potato on red cutting board",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T08_C03",
+          "change_id": 3,
+          "after_action": 3,
+          "change": "Red cutting board 삭제 (fridge 열린 상태)",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "red cutting board 노드 삭제",
+          "gt_replanning": "Move carrot on board, Move potato on board 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move orange carrot on red cutting board",
+            "Move yellow potato on red cutting board"
+          ],
+          "gt_plan": [
+            "Move whole purple onion in fridge",
+            "Move tomato with stem in fridge",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T08_C04",
+          "change_id": 4,
+          "after_action": 3,
+          "change": "Yellow potato 삭제 (열린 fridge에서)",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "yellow potato 노드 삭제",
+          "gt_replanning": "Move yellow potato on red cutting board 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move yellow potato on red cutting board"
+          ],
+          "gt_plan": [
+            "Move whole purple onion in fridge",
+            "Move tomato with stem in fridge",
+            "Move orange carrot on red cutting board",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T08_C05",
+          "change_id": 5,
+          "after_action": 4,
+          "change": "Fridge 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "fridge: open → closed; carrot, potato, onion: in(fridge) 유지",
+          "gt_replanning": "Open fridge 추가",
+          "gt_added_actions": [
+            "Open fridge"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move tomato with stem in fridge",
+            "Move orange carrot on red cutting board",
+            "Move yellow potato on red cutting board",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T08_C06",
+          "change_id": 6,
+          "after_action": 5,
+          "change": "Onion → countertop (fridge에서 꺼냄)",
+          "category": "object_movement",
+          "expected_scene_graph_change": "whole purple onion: in(fridge) → on(countertop)",
+          "gt_replanning": "Move whole purple onion in fridge 추가",
+          "gt_added_actions": [
+            "Move whole purple onion in fridge"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move whole purple onion in fridge",
+            "Move orange carrot on red cutting board",
+            "Move yellow potato on red cutting board",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T08_C07",
+          "change_id": 7,
+          "after_action": 5,
+          "change": "Fridge 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "fridge: open → closed; carrot, potato, onion, tomato: in(fridge) 유지",
+          "gt_replanning": "Open fridge 추가",
+          "gt_added_actions": [
+            "Open fridge"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move orange carrot on red cutting board",
+            "Move yellow potato on red cutting board",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T08_C08",
+          "change_id": 8,
+          "after_action": 6,
+          "change": "Tomato → shelf, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "tomato with stem: in(fridge) → on(shelf); fridge: open → closed",
+          "gt_replanning": "Open fridge + Move tomato with stem in fridge 추가",
+          "gt_added_actions": [
+            "Open fridge",
+            "Move tomato with stem in fridge"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move tomato with stem in fridge",
+            "Move yellow potato on red cutting board",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T08_C09",
+          "change_id": 9,
+          "after_action": 5,
+          "change": "Orange carrot 삭제 (열린 fridge에서)",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "orange carrot 노드 삭제",
+          "gt_replanning": "Move orange carrot on red cutting board 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move orange carrot on red cutting board"
+          ],
+          "gt_plan": [
+            "Move yellow potato on red cutting board",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T08_C10",
+          "change_id": 10,
+          "after_action": 7,
+          "change": "Fridge 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "fridge: open → closed; onion, tomato: in(fridge) 유지",
+          "gt_replanning": "Close fridge 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Close fridge"
+          ],
+          "gt_plan": []
+        }
+      ]
+    },
+    {
+      "task_id": 9,
+      "name": "Prepare Soup Ingredients and Set Out Tableware",
+      "initial_state": {
+        "Countertop": [
+          "big aluminum pot"
+        ],
+        "Fridge (닫힘)": [
+          "tomato with stem",
+          "whole purple onion",
+          "yellow potato"
+        ],
+        "Shelf": [
+          "pink bowl"
+        ],
+        "Sink": [
+          "green cup"
+        ]
+      },
+      "actions": [
+        {
+          "index": 1,
+          "action": "Move big aluminum pot on stove"
+        },
+        {
+          "index": 2,
+          "action": "Open fridge"
+        },
+        {
+          "index": 3,
+          "action": "Move tomato with stem in big aluminum pot"
+        },
+        {
+          "index": 4,
+          "action": "Move whole purple onion in big aluminum pot"
+        },
+        {
+          "index": 5,
+          "action": "Move yellow potato in big aluminum pot"
+        },
+        {
+          "index": 6,
+          "action": "Move pink bowl on countertop"
+        },
+        {
+          "index": 7,
+          "action": "Move green cup on countertop"
+        },
+        {
+          "index": 8,
+          "action": "Close fridge"
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario_id": "T09_C01",
+          "change_id": 1,
+          "after_action": 3,
+          "change": "Fridge 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "fridge: open → closed; onion, potato: in(fridge) 유지",
+          "gt_replanning": "Open fridge 추가",
+          "gt_added_actions": [
+            "Open fridge"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move whole purple onion in big aluminum pot",
+            "Move yellow potato in big aluminum pot",
+            "Move pink bowl on countertop",
+            "Move green cup on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T09_C02",
+          "change_id": 2,
+          "after_action": 4,
+          "change": "Tomato → fridge, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "tomato with stem: in(big aluminum pot) → in(fridge); fridge: open → closed",
+          "gt_replanning": "Open fridge + Move tomato in big aluminum pot 추가",
+          "gt_added_actions": [
+            "Open fridge",
+            "Move tomato with stem in big aluminum pot"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move tomato with stem in big aluminum pot",
+            "Move yellow potato in big aluminum pot",
+            "Move pink bowl on countertop",
+            "Move green cup on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T09_C03",
+          "change_id": 3,
+          "after_action": 4,
+          "change": "Pink bowl 삭제",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "pink bowl 노드 삭제",
+          "gt_replanning": "Move pink bowl on countertop 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move pink bowl on countertop"
+          ],
+          "gt_plan": [
+            "Move yellow potato in big aluminum pot",
+            "Move green cup on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T09_C04",
+          "change_id": 4,
+          "after_action": 5,
+          "change": "Onion → shelf",
+          "category": "object_movement",
+          "expected_scene_graph_change": "whole purple onion: in(big aluminum pot) → on(shelf)",
+          "gt_replanning": "Move onion in big aluminum pot 추가",
+          "gt_added_actions": [
+            "Move whole purple onion in big aluminum pot"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move whole purple onion in big aluminum pot",
+            "Move pink bowl on countertop",
+            "Move green cup on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T09_C05",
+          "change_id": 5,
+          "after_action": 5,
+          "change": "Onion → fridge, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "whole purple onion: in(big aluminum pot) → in(fridge); fridge: open → closed",
+          "gt_replanning": "Open fridge + Move onion in big aluminum pot 추가",
+          "gt_added_actions": [
+            "Open fridge",
+            "Move whole purple onion in big aluminum pot"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move whole purple onion in big aluminum pot",
+            "Move pink bowl on countertop",
+            "Move green cup on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T09_C06",
+          "change_id": 6,
+          "after_action": 5,
+          "change": "Big aluminum pot → countertop (내용물 포함)",
+          "category": "object_movement",
+          "expected_scene_graph_change": "big aluminum pot: on(stove) → on(countertop); tomato, onion, potato: in(big aluminum pot) 유지",
+          "gt_replanning": "Move big aluminum pot on stove 추가",
+          "gt_added_actions": [
+            "Move big aluminum pot on stove"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move big aluminum pot on stove",
+            "Move pink bowl on countertop",
+            "Move green cup on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T09_C07",
+          "change_id": 7,
+          "after_action": 6,
+          "change": "Potato → fridge, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "yellow potato: in(big aluminum pot) → in(fridge); fridge: open → closed",
+          "gt_replanning": "Open fridge + Move potato in big aluminum pot 추가",
+          "gt_added_actions": [
+            "Open fridge",
+            "Move yellow potato in big aluminum pot"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move yellow potato in big aluminum pot",
+            "Move green cup on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T09_C08",
+          "change_id": 8,
+          "after_action": 6,
+          "change": "Green cup 삭제",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "green cup 노드 삭제",
+          "gt_replanning": "Move green cup on countertop 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move green cup on countertop"
+          ],
+          "gt_plan": [
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T09_C09",
+          "change_id": 9,
+          "after_action": 7,
+          "change": "Pink bowl → shelf",
+          "category": "object_movement",
+          "expected_scene_graph_change": "pink bowl: on(countertop) → on(shelf)",
+          "gt_replanning": "Move pink bowl on countertop 추가",
+          "gt_added_actions": [
+            "Move pink bowl on countertop"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move pink bowl on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T09_C10",
+          "change_id": 10,
+          "after_action": 7,
+          "change": "Tomato → sink",
+          "category": "object_movement",
+          "expected_scene_graph_change": "tomato with stem: in(big aluminum pot) → in(sink)",
+          "gt_replanning": "Move tomato in big aluminum pot 추가",
+          "gt_added_actions": [
+            "Move tomato with stem in big aluminum pot"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move tomato with stem in big aluminum pot",
+            "Close fridge"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": 10,
+      "name": "Prepare Ingredients in the Pot and Place a Cup on the Cloth",
+      "initial_state": {
+        "Countertop": [
+          "big aluminum pot",
+          "white square tray",
+          "pink cup"
+        ],
+        "Fridge (닫힘)": [
+          "orange carrot",
+          "yellow potato",
+          "green apple"
+        ],
+        "Shelf": [
+          "blue cloth"
+        ],
+        "Sink": [
+          "purple bowl"
+        ]
+      },
+      "actions": [
+        {
+          "index": 1,
+          "action": "Move big aluminum pot on stove"
+        },
+        {
+          "index": 2,
+          "action": "Open fridge"
+        },
+        {
+          "index": 3,
+          "action": "Move orange carrot in big aluminum pot"
+        },
+        {
+          "index": 4,
+          "action": "Move yellow potato in big aluminum pot"
+        },
+        {
+          "index": 5,
+          "action": "Move green apple on white square tray"
+        },
+        {
+          "index": 6,
+          "action": "Move blue cloth on countertop"
+        },
+        {
+          "index": 7,
+          "action": "Move pink cup on blue cloth"
+        },
+        {
+          "index": 8,
+          "action": "Move purple bowl on countertop"
+        },
+        {
+          "index": 9,
+          "action": "Close fridge"
+        }
+      ],
+      "scenarios": [
+        {
+          "scenario_id": "T10_C01",
+          "change_id": 1,
+          "after_action": 3,
+          "change": "Fridge 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "fridge: open → closed; potato, apple: in(fridge) 유지",
+          "gt_replanning": "Open fridge 추가",
+          "gt_added_actions": [
+            "Open fridge"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move yellow potato in big aluminum pot",
+            "Move green apple on white square tray",
+            "Move blue cloth on countertop",
+            "Move pink cup on blue cloth",
+            "Move purple bowl on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T10_C02",
+          "change_id": 2,
+          "after_action": 4,
+          "change": "Carrot → fridge, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "orange carrot: in(big aluminum pot) → in(fridge); fridge: open → closed",
+          "gt_replanning": "Open fridge + Move carrot in big aluminum pot 추가",
+          "gt_added_actions": [
+            "Open fridge",
+            "Move orange carrot in big aluminum pot"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move orange carrot in big aluminum pot",
+            "Move green apple on white square tray",
+            "Move blue cloth on countertop",
+            "Move pink cup on blue cloth",
+            "Move purple bowl on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T10_C03",
+          "change_id": 3,
+          "after_action": 4,
+          "change": "Big aluminum pot → countertop",
+          "category": "object_movement",
+          "expected_scene_graph_change": "big aluminum pot: on(stove) → on(countertop); carrot, potato: in(big aluminum pot) 유지",
+          "gt_replanning": "Move big aluminum pot on stove 추가",
+          "gt_added_actions": [
+            "Move big aluminum pot on stove"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move big aluminum pot on stove",
+            "Move green apple on white square tray",
+            "Move blue cloth on countertop",
+            "Move pink cup on blue cloth",
+            "Move purple bowl on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T10_C04",
+          "change_id": 4,
+          "after_action": 5,
+          "change": "Potato → fridge, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "yellow potato: in(big aluminum pot) → in(fridge); fridge: open → closed",
+          "gt_replanning": "Open fridge + Move potato in big aluminum pot 추가",
+          "gt_added_actions": [
+            "Open fridge",
+            "Move yellow potato in big aluminum pot"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move yellow potato in big aluminum pot",
+            "Move blue cloth on countertop",
+            "Move pink cup on blue cloth",
+            "Move purple bowl on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T10_C05",
+          "change_id": 5,
+          "after_action": 5,
+          "change": "Carrot → shelf",
+          "category": "object_movement",
+          "expected_scene_graph_change": "orange carrot: in(big aluminum pot) → on(shelf)",
+          "gt_replanning": "Move carrot in big aluminum pot 추가",
+          "gt_added_actions": [
+            "Move orange carrot in big aluminum pot"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move orange carrot in big aluminum pot",
+            "Move blue cloth on countertop",
+            "Move pink cup on blue cloth",
+            "Move purple bowl on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T10_C06",
+          "change_id": 6,
+          "after_action": 5,
+          "change": "Blue cloth 삭제",
+          "category": "thin_object_deletion",
+          "expected_scene_graph_change": "blue cloth 노드 삭제",
+          "gt_replanning": "Move blue cloth on countertop, Move pink cup on blue cloth 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move blue cloth on countertop",
+            "Move pink cup on blue cloth"
+          ],
+          "gt_plan": [
+            "Move purple bowl on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T10_C07",
+          "change_id": 7,
+          "after_action": 6,
+          "change": "Green apple → shelf",
+          "category": "object_movement",
+          "expected_scene_graph_change": "green apple: on(white square tray) → on(shelf)",
+          "gt_replanning": "Move green apple on white square tray 추가",
+          "gt_added_actions": [
+            "Move green apple on white square tray"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move green apple on white square tray",
+            "Move pink cup on blue cloth",
+            "Move purple bowl on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T10_C08",
+          "change_id": 8,
+          "after_action": 6,
+          "change": "Pink cup 삭제",
+          "category": "object_deletion",
+          "expected_scene_graph_change": "pink cup 노드 삭제",
+          "gt_replanning": "Move pink cup on blue cloth 제거",
+          "gt_added_actions": [],
+          "gt_removed_actions": [
+            "Move pink cup on blue cloth"
+          ],
+          "gt_plan": [
+            "Move purple bowl on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T10_C09",
+          "change_id": 9,
+          "after_action": 7,
+          "change": "Green apple → fridge, 문 닫기",
+          "category": "occlusion_persistence",
+          "expected_scene_graph_change": "green apple: on(white square tray) → in(fridge); fridge: open → closed",
+          "gt_replanning": "Open fridge + Move green apple on white square tray 추가",
+          "gt_added_actions": [
+            "Open fridge",
+            "Move green apple on white square tray"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Open fridge",
+            "Move green apple on white square tray",
+            "Move purple bowl on countertop",
+            "Close fridge"
+          ]
+        },
+        {
+          "scenario_id": "T10_C10",
+          "change_id": 10,
+          "after_action": 8,
+          "change": "Pink cup → shelf",
+          "category": "object_movement",
+          "expected_scene_graph_change": "pink cup: on(blue cloth) → on(shelf)",
+          "gt_replanning": "Move pink cup on blue cloth 추가",
+          "gt_added_actions": [
+            "Move pink cup on blue cloth"
+          ],
+          "gt_removed_actions": [],
+          "gt_plan": [
+            "Move pink cup on blue cloth",
+            "Close fridge"
+          ]
+        }
+      ]
+    }
+  ]
+}

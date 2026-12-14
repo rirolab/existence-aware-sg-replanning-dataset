@@ -1,0 +1,124 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T06_C04",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1793626161.5815113,
+      "nodes": [
+        "tomato with stem",
+        "purple onion",
+        "yellow potato",
+        "orange carrot",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "tomato with stem",
+          "on",
+          "countertop"
+        ],
+        [
+          "purple onion",
+          "on",
+          "countertop"
+        ],
+        [
+          "yellow potato",
+          "on",
+          "countertop"
+        ],
+        [
+          "orange carrot",
+          "on",
+          "black shelf"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "closed"
+      }
+    },
+    {
+      "step": 1,
+      "time": 1793626168.0977035,
+      "nodes": [
+        "tomato with stem",
+        "purple onion",
+        "yellow potato",
+        "orange carrot",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "tomato with stem",
+          "on",
+          "countertop"
+        ],
+        [
+          "purple onion",
+          "on",
+          "countertop"
+        ],
+        [
+          "yellow potato",
+          "on",
+          "countertop"
+        ],
+        [
+          "orange carrot",
+          "on",
+          "black shelf"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "open"
+      }
+    },
+    {
+      "step": 2,
+      "time": 1793626186.2703242,
+      "nodes": [
+        "tomato with stem",
+        "purple onion",
+        "yellow potato",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "purple onion",
+          "on",
+          "countertop"
+        ],
+        [
+          "yellow potato",
+          "on",
+          "countertop"
+        ],
+        [
+          "tomato with stem",
+          "in",
+          "compact refrigerator"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "open"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T06_C02_1102_222304",
+  "first_frame_ns": 1793625794104037117,
+  "last_frame_ns": 1793625818924636380,
+  "bag_start_ns": 1793625794104037117,
+  "bag_end_ns": 1793625818924636380,
+  "events_source": "recordings/T06_C02_1102_222304/events.json",
+  "events": [
+    {
+      "t": 1793625806698911216,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793625815943723013,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793625815944723013,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "yellow potato",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793625815945723013,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "yellow potato",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

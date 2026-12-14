@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "t": 1793867982349099035,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793867988499860729,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793867993323127832,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868002758319149,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868002759319149,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868002760319149,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    }
+  ]
+}

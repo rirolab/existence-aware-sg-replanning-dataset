@@ -1,0 +1,121 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T07_C02",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1793628867.134141,
+      "nodes": [
+        "white tray",
+        "green apple",
+        "yellow banana",
+        "orange plate",
+        "pink cloth",
+        "blue cup",
+        "purple bowl",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "white tray",
+          "on",
+          "countertop"
+        ],
+        [
+          "green apple",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "yellow banana",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "orange plate",
+          "on",
+          "black shelf"
+        ],
+        [
+          "pink cloth",
+          "on",
+          "black shelf"
+        ],
+        [
+          "blue cup",
+          "on",
+          "black shelf"
+        ],
+        [
+          "purple bowl",
+          "in",
+          "silver sink"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "closed"
+      }
+    },
+    {
+      "step": 1,
+      "time": 1793628880.1526656,
+      "nodes": [
+        "white tray",
+        "green apple",
+        "yellow banana",
+        "pink cloth",
+        "blue cup",
+        "purple bowl",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "white tray",
+          "on",
+          "countertop"
+        ],
+        [
+          "green apple",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "yellow banana",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "pink cloth",
+          "on",
+          "black shelf"
+        ],
+        [
+          "blue cup",
+          "on",
+          "black shelf"
+        ],
+        [
+          "purple bowl",
+          "in",
+          "silver sink"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "open"
+      }
+    }
+  ]
+}

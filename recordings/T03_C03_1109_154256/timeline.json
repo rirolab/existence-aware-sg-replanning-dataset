@@ -1,0 +1,91 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T03_C03_1109_154256",
+  "first_frame_ns": 1794206588187772823,
+  "last_frame_ns": 1794206640756817283,
+  "bag_start_ns": 1794206588187772823,
+  "bag_end_ns": 1794206640756817283,
+  "events_source": "recordings/T03_C03_1109_154256/events.json",
+  "events": [
+    {
+      "t": 1794206600986047053,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206608233388121,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206613724493282,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "red coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206620827632218,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "red coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206627573652633,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "dark green cup",
+        "to": "red coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206637781134176,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "dark green cup",
+        "to": "red coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206637782134176,
+      "type": "action_start",
+      "action": {
+        "kind": "add",
+        "object": "light blue cup",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206637783134176,
+      "type": "action_end",
+      "action": {
+        "kind": "add",
+        "object": "light blue cup",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "t": 1794207543797439123,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207550426601382,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207556006357374,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "red coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207565487417161,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "red coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207565488417161,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207565489417161,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "countertop",
+        "relation": "on"
+      }
+    }
+  ]
+}

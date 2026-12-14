@@ -1,0 +1,91 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T02_C06_1105_181848",
+  "first_frame_ns": 1793870338001278965,
+  "last_frame_ns": 1793870387883496308,
+  "bag_start_ns": 1793870338001278965,
+  "bag_end_ns": 1793870387883496308,
+  "events_source": "recordings/T02_C06_1105_181848/events.json",
+  "events": [
+    {
+      "t": 1793870351695748023,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793870358223207601,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793870362821483657,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870371654122524,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870376724171174,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "red cutting board",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870384883634312,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "red cutting board",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870384884634312,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870384885634312,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    }
+  ]
+}

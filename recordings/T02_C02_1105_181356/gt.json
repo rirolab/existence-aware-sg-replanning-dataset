@@ -1,0 +1,91 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T02_C02",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1793870058.0671992,
+      "nodes": [
+        "red cutting board",
+        "blue cloth",
+        "pink cup",
+        "banana",
+        "green apple",
+        "countertop",
+        "black shelf",
+        "silver sink"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "blue cloth",
+          "on",
+          "countertop"
+        ],
+        [
+          "pink cup",
+          "on",
+          "countertop"
+        ],
+        [
+          "banana",
+          "on",
+          "black shelf"
+        ],
+        [
+          "green apple",
+          "on",
+          "black shelf"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 1,
+      "time": 1793870067.0659153,
+      "nodes": [
+        "red cutting board",
+        "pink cup",
+        "banana",
+        "green apple",
+        "countertop",
+        "black shelf",
+        "silver sink"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "banana",
+          "on",
+          "black shelf"
+        ],
+        [
+          "green apple",
+          "on",
+          "black shelf"
+        ],
+        [
+          "pink cup",
+          "in",
+          "silver sink"
+        ]
+      ],
+      "states": {}
+    }
+  ]
+}

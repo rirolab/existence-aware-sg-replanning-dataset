@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "t": 1793629999447259893,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793630005256806684,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793630009731352545,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630015472633910,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630019514777911,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630026229592086,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630031077919511,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange plate",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630038238302292,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange plate",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630042874997997,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630049769294164,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630053904087134,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cup",
+        "to": "pink cloth",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630061864742183,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cup",
+        "to": "pink cloth",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630068684769503,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple bowl",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630080274550117,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple bowl",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630080275550117,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cup",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793630080276550117,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cup",
+        "to": "countertop",
+        "relation": "on"
+      }
+    }
+  ]
+}

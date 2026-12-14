@@ -1,0 +1,333 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T10_C02",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1793602101.4009879,
+      "nodes": [
+        "pot",
+        "white tray",
+        "orange carrot",
+        "yellow potato",
+        "green apple",
+        "blue cloth",
+        "pink cup",
+        "purple bowl",
+        "countertop",
+        "big wooden shelf",
+        "silver sink",
+        "black tabletop gas stove",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "pot",
+          "on",
+          "countertop"
+        ],
+        [
+          "white tray",
+          "on",
+          "countertop"
+        ],
+        [
+          "orange carrot",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "yellow potato",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "green apple",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "blue cloth",
+          "on",
+          "big wooden shelf"
+        ],
+        [
+          "pink cup",
+          "on",
+          "big wooden shelf"
+        ],
+        [
+          "purple bowl",
+          "in",
+          "silver sink"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "closed"
+      }
+    },
+    {
+      "step": 1,
+      "time": 1793602110.9807057,
+      "nodes": [
+        "pot",
+        "white tray",
+        "orange carrot",
+        "yellow potato",
+        "green apple",
+        "blue cloth",
+        "pink cup",
+        "purple bowl",
+        "countertop",
+        "big wooden shelf",
+        "silver sink",
+        "black tabletop gas stove",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "white tray",
+          "on",
+          "countertop"
+        ],
+        [
+          "orange carrot",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "yellow potato",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "green apple",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "blue cloth",
+          "on",
+          "big wooden shelf"
+        ],
+        [
+          "pink cup",
+          "on",
+          "big wooden shelf"
+        ],
+        [
+          "purple bowl",
+          "in",
+          "silver sink"
+        ],
+        [
+          "pot",
+          "on",
+          "black tabletop gas stove"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "closed"
+      }
+    },
+    {
+      "step": 2,
+      "time": 1793602125.8133047,
+      "nodes": [
+        "pot",
+        "white tray",
+        "orange carrot",
+        "yellow potato",
+        "green apple",
+        "blue cloth",
+        "pink cup",
+        "purple bowl",
+        "countertop",
+        "big wooden shelf",
+        "silver sink",
+        "black tabletop gas stove",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "white tray",
+          "on",
+          "countertop"
+        ],
+        [
+          "orange carrot",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "yellow potato",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "green apple",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "blue cloth",
+          "on",
+          "big wooden shelf"
+        ],
+        [
+          "pink cup",
+          "on",
+          "big wooden shelf"
+        ],
+        [
+          "purple bowl",
+          "in",
+          "silver sink"
+        ],
+        [
+          "pot",
+          "on",
+          "black tabletop gas stove"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "open"
+      }
+    },
+    {
+      "step": 3,
+      "time": 1793602141.9345064,
+      "nodes": [
+        "pot",
+        "white tray",
+        "orange carrot",
+        "yellow potato",
+        "green apple",
+        "blue cloth",
+        "pink cup",
+        "purple bowl",
+        "countertop",
+        "big wooden shelf",
+        "silver sink",
+        "black tabletop gas stove",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "white tray",
+          "on",
+          "countertop"
+        ],
+        [
+          "yellow potato",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "green apple",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "blue cloth",
+          "on",
+          "big wooden shelf"
+        ],
+        [
+          "pink cup",
+          "on",
+          "big wooden shelf"
+        ],
+        [
+          "purple bowl",
+          "in",
+          "silver sink"
+        ],
+        [
+          "pot",
+          "on",
+          "black tabletop gas stove"
+        ],
+        [
+          "orange carrot",
+          "in",
+          "pot"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "open"
+      }
+    },
+    {
+      "step": 4,
+      "time": 1793602167.4565434,
+      "nodes": [
+        "pot",
+        "white tray",
+        "orange carrot",
+        "yellow potato",
+        "green apple",
+        "blue cloth",
+        "pink cup",
+        "purple bowl",
+        "countertop",
+        "big wooden shelf",
+        "silver sink",
+        "black tabletop gas stove",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "white tray",
+          "on",
+          "countertop"
+        ],
+        [
+          "green apple",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "blue cloth",
+          "on",
+          "big wooden shelf"
+        ],
+        [
+          "pink cup",
+          "on",
+          "big wooden shelf"
+        ],
+        [
+          "purple bowl",
+          "in",
+          "silver sink"
+        ],
+        [
+          "pot",
+          "on",
+          "black tabletop gas stove"
+        ],
+        [
+          "yellow potato",
+          "in",
+          "pot"
+        ],
+        [
+          "orange carrot",
+          "in",
+          "compact refrigerator"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "closed"
+      }
+    }
+  ]
+}

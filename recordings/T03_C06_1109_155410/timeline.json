@@ -1,0 +1,71 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T03_C06_1109_155410",
+  "first_frame_ns": 1794207261814903563,
+  "last_frame_ns": 1794207299449803295,
+  "bag_start_ns": 1794207261814903563,
+  "bag_end_ns": 1794207299449803295,
+  "events_source": "recordings/T03_C06_1109_155410/events.json",
+  "events": [
+    {
+      "t": 1794207276572792211,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207283334345048,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207288434962481,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "red coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207296464173973,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "red coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794207296465173973,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "white coaster card",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1794207296466173973,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "white coaster card",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

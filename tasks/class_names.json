@@ -1,0 +1,18 @@
+{
+  "note": "Scenario names -> detector class names (edit, then rerun experiments.evaluation2.core.scenarios).",
+  "places": {
+    "Countertop": "countertop",
+    "Shelf": "black shelf",
+    "Wooden shelf": "wood board shelf",
+    "Sink": "silver sink",
+    "Stove": "black tabletop gas stove",
+    "Fridge": "compact refrigerator"
+  },
+  "objects": {
+    "red tomato": "tomato with stem",
+    "gray cloth": "gray towel",
+    "pot": "big aluminum pot",
+    "white tray": "white square tray",
+    "purple onion": "whole purple onion"
+  }
+}

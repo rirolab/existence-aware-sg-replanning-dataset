@@ -1,0 +1,104 @@
+{
+  "events": [
+    {
+      "t": 1793868221502333662,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868227704038925,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868231732527083,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868237889300903,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868241993433077,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868248139220101,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868252385596905,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cup",
+        "to": "pink cloth",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868259648019329,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cup",
+        "to": "pink cloth",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868259649019329,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868259650019329,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}

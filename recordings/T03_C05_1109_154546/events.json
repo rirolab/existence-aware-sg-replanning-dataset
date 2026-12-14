@@ -1,0 +1,44 @@
+{
+  "events": [
+    {
+      "t": 1794206773763567373,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206782774830081,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206782775830081,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "red coaster card",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1794206782776830081,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "red coaster card",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

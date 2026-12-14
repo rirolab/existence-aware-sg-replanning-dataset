@@ -1,0 +1,171 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T08_C08_1105_162344",
+  "first_frame_ns": 1793863433770092764,
+  "last_frame_ns": 1793863525413472769,
+  "bag_start_ns": 1793863433770092764,
+  "bag_end_ns": 1793863525413472769,
+  "events_source": "recordings/T08_C08_1105_162344/events.json",
+  "events": [
+    {
+      "t": 1793863447600581426,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793863453640259094,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793863457521286249,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue bowl",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793863464374371191,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue bowl",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793863468586111211,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793863474583996915,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793863478857312385,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "whole purple onion",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793863486305523398,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "whole purple onion",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793863490570737433,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793863498606021544,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793863504271272328,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "red cutting board",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793863522413411690,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "red cutting board",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793863522414411690,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793863522415411690,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "tomato with stem",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793863522416411690,
+      "type": "action_start",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793863522417411690,
+      "type": "action_end",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "events": [
+    {
+      "t": 1794210239106489452,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210249102179294,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210249103179294,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "white coaster card",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1794210249104179294,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "white coaster card",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

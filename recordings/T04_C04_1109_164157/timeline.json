@@ -1,0 +1,91 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T04_C04_1109_164157",
+  "first_frame_ns": 1794210127653226180,
+  "last_frame_ns": 1794210176792896323,
+  "bag_start_ns": 1794210127653226180,
+  "bag_end_ns": 1794210176792896323,
+  "events_source": "recordings/T04_C04_1109_164157/events.json",
+  "events": [
+    {
+      "t": 1794210141660204472,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210147974233105,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210152375301203,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "white coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210158897216172,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "white coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210163675232785,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange spoon",
+        "to": "white coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210173820996221,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange spoon",
+        "to": "white coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210173821996221,
+      "type": "action_start",
+      "action": {
+        "kind": "add",
+        "object": "olive green coaster card",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210173822996221,
+      "type": "action_end",
+      "action": {
+        "kind": "add",
+        "object": "olive green coaster card",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}

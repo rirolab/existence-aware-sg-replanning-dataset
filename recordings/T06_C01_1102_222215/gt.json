@@ -1,0 +1,85 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T06_C01",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1793625758.8327143,
+      "nodes": [
+        "red tomato",
+        "purple onion",
+        "yellow potato",
+        "orange carrot",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "red tomato",
+          "on",
+          "countertop"
+        ],
+        [
+          "purple onion",
+          "on",
+          "countertop"
+        ],
+        [
+          "yellow potato",
+          "on",
+          "countertop"
+        ],
+        [
+          "orange carrot",
+          "on",
+          "black shelf"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "closed"
+      }
+    },
+    {
+      "step": 1,
+      "time": 1793625767.849877,
+      "nodes": [
+        "red tomato",
+        "yellow potato",
+        "orange carrot",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "red tomato",
+          "on",
+          "countertop"
+        ],
+        [
+          "yellow potato",
+          "on",
+          "countertop"
+        ],
+        [
+          "orange carrot",
+          "on",
+          "black shelf"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "open"
+      }
+    }
+  ]
+}

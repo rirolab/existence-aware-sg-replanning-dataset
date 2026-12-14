@@ -1,0 +1,121 @@
+{
+  "schema": "eval2.task.v1",
+  "task": "T08_C06",
+  "objects": [
+    "red cutting board",
+    "pink plate",
+    "whole purple onion",
+    "tomato with stem",
+    "blue bowl",
+    "orange carrot",
+    "yellow potato"
+  ],
+  "places": [
+    "countertop",
+    "black shelf",
+    "silver sink",
+    "compact refrigerator"
+  ],
+  "containers": [
+    "compact refrigerator"
+  ],
+  "initial_graph": {
+    "nodes": [
+      "red cutting board",
+      "pink plate",
+      "whole purple onion",
+      "tomato with stem",
+      "blue bowl",
+      "orange carrot",
+      "yellow potato",
+      "countertop",
+      "black shelf",
+      "silver sink",
+      "compact refrigerator"
+    ],
+    "relations": [
+      [
+        "red cutting board",
+        "on",
+        "countertop"
+      ],
+      [
+        "pink plate",
+        "on",
+        "countertop"
+      ],
+      [
+        "whole purple onion",
+        "on",
+        "black shelf"
+      ],
+      [
+        "tomato with stem",
+        "on",
+        "black shelf"
+      ],
+      [
+        "blue bowl",
+        "on",
+        "black shelf"
+      ],
+      [
+        "orange carrot",
+        "in",
+        "compact refrigerator"
+      ],
+      [
+        "yellow potato",
+        "in",
+        "compact refrigerator"
+      ]
+    ],
+    "states": {
+      "compact refrigerator": "closed"
+    }
+  },
+  "steps": [
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "pink plate",
+      "to": "silver sink",
+      "relation": "in"
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "blue bowl",
+      "to": "silver sink",
+      "relation": "in"
+    },
+    {
+      "source": "task",
+      "kind": "open",
+      "object": "compact refrigerator",
+      "to": null,
+      "relation": null
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "whole purple onion",
+      "to": "compact refrigerator",
+      "relation": "in"
+    },
+    {
+      "source": "task",
+      "kind": "move",
+      "object": "tomato with stem",
+      "to": "compact refrigerator",
+      "relation": "in"
+    },
+    {
+      "source": "env",
+      "kind": "move",
+      "object": "whole purple onion",
+      "to": "countertop",
+      "relation": "on"
+    }
+  ]
+}

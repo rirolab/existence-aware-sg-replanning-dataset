@@ -1,0 +1,124 @@
+{
+  "events": [
+    {
+      "t": 1793603353646605531,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603361453989258,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603366218473620,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793603372999174290,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793603378617628794,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793603390051583205,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793603396135481933,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793603404807854789,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793603412062979055,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603431096791694,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603431097791694,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "blue cloth",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793603431098791694,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "blue cloth",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

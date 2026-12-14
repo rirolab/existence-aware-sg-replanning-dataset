@@ -1,0 +1,71 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T02_C05_1110_212317",
+  "first_frame_ns": 1794313406959121560,
+  "last_frame_ns": 1794313446735525866,
+  "bag_start_ns": 1794313406959121560,
+  "bag_end_ns": 1794313446735525866,
+  "events_source": "recordings/T02_C05_1110_212317/events.json",
+  "events": [
+    {
+      "t": 1794313421791306305,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1794313429323578211,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1794313433807598823,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794313443744107587,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794313443745107587,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "red cutting board",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1794313443746107587,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "red cutting board",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

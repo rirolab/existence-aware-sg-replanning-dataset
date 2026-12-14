@@ -1,0 +1,904 @@
+{
+  "takes": {
+    "T01_C01_1105_172757": {
+      "scenario": "T01_C01",
+      "state": "채택",
+      "bag": "bags/T01_C01_1105_172757",
+      "run_dir": "recording_runs/run_20261105T082810Z_3ad435b3",
+      "started_at": 1793867277.0581226,
+      "ended_at": 1793867317.755974,
+      "hold_seconds": 3.0
+    },
+    "T01_C02_1105_172856": {
+      "scenario": "T01_C02",
+      "state": "채택",
+      "bag": "bags/T01_C02_1105_172856",
+      "run_dir": "recording_runs/run_20261105T082906Z_635a68f9",
+      "started_at": 1793867336.550919,
+      "ended_at": 1793867386.970899,
+      "hold_seconds": 3.0
+    },
+    "T01_C03_1105_173711": {
+      "scenario": "T01_C03",
+      "state": "채택",
+      "bag": "bags/T01_C03_1105_173711",
+      "run_dir": "recording_runs/run_20261105T083722Z_4c561df3",
+      "started_at": 1793867831.0340273,
+      "ended_at": 1793867878.10601,
+      "hold_seconds": 3.0
+    },
+    "T01_C04_1105_173813": {
+      "scenario": "T01_C04",
+      "state": "채택",
+      "bag": "bags/T01_C04_1105_173813",
+      "run_dir": "recording_runs/run_20261105T083825Z_9c96e184",
+      "started_at": 1793867893.5064883,
+      "ended_at": 1793867938.6753352,
+      "hold_seconds": 3.0
+    },
+    "T01_C05_1105_173917": {
+      "scenario": "T01_C05",
+      "state": "채택",
+      "bag": "bags/T01_C05_1105_173917",
+      "run_dir": "recording_runs/run_20261105T083931Z_5c67a275",
+      "started_at": 1793867957.8818612,
+      "ended_at": 1793868006.5381007,
+      "hold_seconds": 3.0
+    },
+    "T01_C06_1105_174032": {
+      "scenario": "T01_C06",
+      "state": "채택",
+      "bag": "bags/T01_C06_1105_174032",
+      "run_dir": "recording_runs/run_20261105T084046Z_bff2bc34",
+      "started_at": 1793868032.256637,
+      "ended_at": 1793868093.009019,
+      "hold_seconds": 3.0
+    },
+    "T01_C07_1105_174148": {
+      "scenario": "T01_C07",
+      "state": "채택",
+      "bag": "bags/T01_C07_1105_174148",
+      "run_dir": "recording_runs/run_20261105T084200Z_78295491",
+      "started_at": 1793868108.153662,
+      "ended_at": 1793868166.4291632,
+      "hold_seconds": 3.0
+    },
+    "T01_C08_1105_174315": {
+      "scenario": "T01_C08",
+      "state": "채택",
+      "bag": "bags/T01_C08_1105_174315",
+      "run_dir": "recording_runs/run_20261105T084328Z_20843ef4",
+      "started_at": 1793868195.7834098,
+      "ended_at": 1793868263.4915164,
+      "hold_seconds": 3.0
+    },
+    "T01_C09_1105_175206": {
+      "scenario": "T01_C09",
+      "state": "채택",
+      "bag": "bags/T01_C09_1105_175206",
+      "run_dir": "recording_runs/run_20261105T085217Z_46274ddb",
+      "started_at": 1793868726.7954297,
+      "ended_at": 1793868791.3419528,
+      "hold_seconds": 3.0
+    },
+    "T01_C10_1105_175329": {
+      "scenario": "T01_C10",
+      "state": "채택",
+      "bag": "bags/T01_C10_1105_175329",
+      "run_dir": "recording_runs/run_20261105T085341Z_88461bc8",
+      "started_at": 1793868809.7152505,
+      "ended_at": 1793868882.09096,
+      "hold_seconds": 3.0
+    },
+    "T02_C01_1105_181302": {
+      "scenario": "T02_C01",
+      "state": "채택",
+      "bag": "bags/T02_C01_1105_181302",
+      "run_dir": "recording_runs/run_20261105T091316Z_eaaebb9d",
+      "started_at": 1793869982.4904041,
+      "ended_at": 1793870023.010079,
+      "hold_seconds": 3.0
+    },
+    "T02_C02_1105_181356": {
+      "scenario": "T02_C02",
+      "state": "채택",
+      "bag": "bags/T02_C02_1105_181356",
+      "run_dir": "recording_runs/run_20261105T091406Z_f10c2784",
+      "started_at": 1793870036.002304,
+      "ended_at": 1793870070.8322358,
+      "hold_seconds": 3.0
+    },
+    "T02_C03_1105_181452": {
+      "scenario": "T02_C03",
+      "state": "채택",
+      "bag": "bags/T02_C03_1105_181452",
+      "run_dir": "recording_runs/run_20261105T091502Z_fb125918",
+      "started_at": 1793870092.0919025,
+      "ended_at": 1793870145.8843272,
+      "hold_seconds": 3.0
+    },
+    "T02_C04_1105_181603": {
+      "scenario": "T02_C04",
+      "state": "채택",
+      "bag": "bags/T02_C04_1105_181603",
+      "run_dir": "recording_runs/run_20261105T091616Z_9ea27a0d",
+      "started_at": 1793870163.31532,
+      "ended_at": 1793870223.5209541,
+      "hold_seconds": 3.0
+    },
+    "T02_C05_1110_212317": {
+      "scenario": "T02_C05",
+      "state": "채택",
+      "bag": "bags/T02_C05_1110_212317",
+      "run_dir": "recording_runs/run_20261110T122328Z_e8882ba5",
+      "started_at": 1794313397.3839376,
+      "ended_at": 1794313447.5666738,
+      "hold_seconds": 3.0
+    },
+    "T02_C06_1105_181848": {
+      "scenario": "T02_C06",
+      "state": "채택",
+      "bag": "bags/T02_C06_1105_181848",
+      "run_dir": "recording_runs/run_20261105T091859Z_a34db72a",
+      "started_at": 1793870328.8004806,
+      "ended_at": 1793870388.724335,
+      "hold_seconds": 3.0
+    },
+    "T02_C07_1105_182107": {
+      "scenario": "T02_C07",
+      "state": "채택",
+      "bag": "bags/T02_C07_1105_182107",
+      "run_dir": "recording_runs/run_20261105T092122Z_09c083f2",
+      "started_at": 1793870467.6718206,
+      "ended_at": 1793870537.843948,
+      "hold_seconds": 3.0
+    },
+    "T02_C08_1105_182233": {
+      "scenario": "T02_C08",
+      "state": "채택",
+      "bag": "bags/T02_C08_1105_182233",
+      "run_dir": "recording_runs/run_20261105T092246Z_92f71419",
+      "started_at": 1793870553.8627875,
+      "ended_at": 1793870631.7433562,
+      "hold_seconds": 3.0
+    },
+    "T02_C09_1105_183004": {
+      "scenario": "T02_C09",
+      "state": "채택",
+      "bag": "bags/T02_C09_1105_183004",
+      "run_dir": "recording_runs/run_20261105T093019Z_389132b8",
+      "started_at": 1793871004.7878883,
+      "ended_at": 1793871080.2294018,
+      "hold_seconds": 3.0
+    },
+    "T02_C10_1105_183137": {
+      "scenario": "T02_C10",
+      "state": "채택",
+      "bag": "bags/T02_C10_1105_183137",
+      "run_dir": "recording_runs/run_20261105T093152Z_22e621a2",
+      "started_at": 1793871097.266873,
+      "ended_at": 1793871174.481351,
+      "hold_seconds": 3.0
+    },
+    "T03_C01_1109_153932": {
+      "scenario": "T03_C01",
+      "state": "채택",
+      "bag": "bags/T03_C01_1109_153932",
+      "run_dir": "recording_runs/run_20261109T063943Z_c7936ce9",
+      "started_at": 1794206372.5476055,
+      "ended_at": 1794206415.8363385,
+      "hold_seconds": 3.0
+    },
+    "T03_C02_1109_154133": {
+      "scenario": "T03_C02",
+      "state": "채택",
+      "bag": "bags/T03_C02_1109_154133",
+      "run_dir": "recording_runs/run_20261109T064145Z_c15685ed",
+      "started_at": 1794206493.5790381,
+      "ended_at": 1794206538.460777,
+      "hold_seconds": 3.0
+    },
+    "T03_C03_1109_154256": {
+      "scenario": "T03_C03",
+      "state": "채택",
+      "bag": "bags/T03_C03_1109_154256",
+      "run_dir": "recording_runs/run_20261109T064309Z_d972c14a",
+      "started_at": 1794206576.6987453,
+      "ended_at": 1794206641.6679316,
+      "hold_seconds": 3.0
+    },
+    "T03_C04_1109_154425": {
+      "scenario": "T03_C04",
+      "state": "채택",
+      "bag": "bags/T03_C04_1109_154425",
+      "run_dir": "recording_runs/run_20261109T064438Z_1305c86a",
+      "started_at": 1794206665.6414378,
+      "ended_at": 1794206721.235733,
+      "hold_seconds": 3.0
+    },
+    "T03_C05_1109_154546": {
+      "scenario": "T03_C05",
+      "state": "채택",
+      "bag": "bags/T03_C05_1109_154546",
+      "run_dir": "recording_runs/run_20261109T064556Z_904494fb",
+      "started_at": 1794206746.1939301,
+      "ended_at": 1794206786.5988927,
+      "hold_seconds": 3.0
+    },
+    "T03_C06_1109_155410": {
+      "scenario": "T03_C06",
+      "state": "채택",
+      "bag": "bags/T03_C06_1109_155410",
+      "run_dir": "recording_runs/run_20261109T065421Z_7465f320",
+      "started_at": 1794207250.5567532,
+      "ended_at": 1794207300.2341752,
+      "hold_seconds": 3.0
+    },
+    "T03_C07_1109_155518": {
+      "scenario": "T03_C07",
+      "state": "채택",
+      "bag": "bags/T03_C07_1109_155518",
+      "run_dir": "recording_runs/run_20261109T065528Z_bb6bc3b9",
+      "started_at": 1794207318.49423,
+      "ended_at": 1794207379.251207,
+      "hold_seconds": 3.0
+    },
+    "T03_C08_1109_155644": {
+      "scenario": "T03_C08",
+      "state": "채택",
+      "bag": "bags/T03_C08_1109_155644",
+      "run_dir": "recording_runs/run_20261109T065657Z_7a7276ba",
+      "started_at": 1794207404.9882596,
+      "ended_at": 1794207457.530648,
+      "hold_seconds": 3.0
+    },
+    "T03_C09_1109_155834": {
+      "scenario": "T03_C09",
+      "state": "채택",
+      "bag": "bags/T03_C09_1109_155834",
+      "run_dir": "recording_runs/run_20261109T065848Z_8adfe9bf",
+      "started_at": 1794207514.7498245,
+      "ended_at": 1794207569.4243286,
+      "hold_seconds": 3.0
+    },
+    "T03_C10_1109_160014": {
+      "scenario": "T03_C10",
+      "state": "채택",
+      "bag": "bags/T03_C10_1109_160014",
+      "run_dir": "recording_runs/run_20261109T070027Z_b0c8b97f",
+      "started_at": 1794207614.2905886,
+      "ended_at": 1794207671.838483,
+      "hold_seconds": 3.0
+    },
+    "T04_C01_1109_163735": {
+      "scenario": "T04_C01",
+      "state": "채택",
+      "bag": "bags/T04_C01_1109_163735",
+      "run_dir": "recording_runs/run_20261109T073746Z_e5d8f5f8",
+      "started_at": 1794209855.4341753,
+      "ended_at": 1794209910.6804883,
+      "hold_seconds": 3.0
+    },
+    "T04_C02_1109_163849": {
+      "scenario": "T04_C02",
+      "state": "채택",
+      "bag": "bags/T04_C02_1109_163849",
+      "run_dir": "recording_runs/run_20261109T073900Z_3a09b09a",
+      "started_at": 1794209929.98604,
+      "ended_at": 1794209968.9282677,
+      "hold_seconds": 3.0
+    },
+    "T04_C03_1109_163945": {
+      "scenario": "T04_C03",
+      "state": "채택",
+      "bag": "bags/T04_C03_1109_163945",
+      "run_dir": "recording_runs/run_20261109T073956Z_4b6e062a",
+      "started_at": 1794209985.352378,
+      "ended_at": 1794210033.8699975,
+      "hold_seconds": 3.0
+    },
+    "T04_C04_1109_164157": {
+      "scenario": "T04_C04",
+      "state": "채택",
+      "bag": "bags/T04_C04_1109_164157",
+      "run_dir": "recording_runs/run_20261109T074209Z_9bedcee4",
+      "started_at": 1794210117.8713424,
+      "ended_at": 1794210177.6760287,
+      "hold_seconds": 3.0
+    },
+    "T04_C05_1109_164328": {
+      "scenario": "T04_C05",
+      "state": "채택",
+      "bag": "bags/T04_C05_1109_164328",
+      "run_dir": "recording_runs/run_20261109T074341Z_5d786f55",
+      "started_at": 1794210208.1671693,
+      "ended_at": 1794210252.9778295,
+      "hold_seconds": 3.0
+    },
+    "T04_C06_1109_164430": {
+      "scenario": "T04_C06",
+      "state": "채택",
+      "bag": "bags/T04_C06_1109_164430",
+      "run_dir": "recording_runs/run_20261109T074441Z_568c4dbd",
+      "started_at": 1794210270.8246064,
+      "ended_at": 1794210322.1483557,
+      "hold_seconds": 3.0
+    },
+    "T04_C07_1109_164545": {
+      "scenario": "T04_C07",
+      "state": "채택",
+      "bag": "bags/T04_C07_1109_164545",
+      "run_dir": "recording_runs/run_20261109T074557Z_e885f482",
+      "started_at": 1794210345.6548605,
+      "ended_at": 1794210407.3434753,
+      "hold_seconds": 3.0
+    },
+    "T04_C08_1109_164705": {
+      "scenario": "T04_C08",
+      "state": "채택",
+      "bag": "bags/T04_C08_1109_164705",
+      "run_dir": "recording_runs/run_20261109T074716Z_cc3f335b",
+      "started_at": 1794210425.5343275,
+      "ended_at": 1794210475.1754465,
+      "hold_seconds": 3.0
+    },
+    "T04_C09_1109_164811": {
+      "scenario": "T04_C09",
+      "state": "채택",
+      "bag": "bags/T04_C09_1109_164811",
+      "run_dir": "recording_runs/run_20261109T074822Z_8fdc7562",
+      "started_at": 1794210491.5895193,
+      "ended_at": 1794210540.2656295,
+      "hold_seconds": 3.0
+    },
+    "T04_C10_1109_164918": {
+      "scenario": "T04_C10",
+      "state": "채택",
+      "bag": "bags/T04_C10_1109_164918",
+      "run_dir": "recording_runs/run_20261109T074929Z_58dbd2b3",
+      "started_at": 1794210558.9643693,
+      "ended_at": 1794210618.300909,
+      "hold_seconds": 3.0
+    },
+    "T05_C01_1109_160720": {
+      "scenario": "T05_C01",
+      "state": "채택",
+      "bag": "bags/T05_C01_1109_160720",
+      "run_dir": "recording_runs/run_20261109T070734Z_9db9bda3",
+      "started_at": 1794208040.8400414,
+      "ended_at": 1794208096.4308999,
+      "hold_seconds": 3.0
+    },
+    "T05_C02_1109_160837": {
+      "scenario": "T05_C02",
+      "state": "채택",
+      "bag": "bags/T05_C02_1109_160837",
+      "run_dir": "recording_runs/run_20261109T070850Z_f062194d",
+      "started_at": 1794208117.3345487,
+      "ended_at": 1794208159.7330542,
+      "hold_seconds": 3.0
+    },
+    "T05_C03_1109_160944": {
+      "scenario": "T05_C03",
+      "state": "채택",
+      "bag": "bags/T05_C03_1109_160944",
+      "run_dir": "recording_runs/run_20261109T070959Z_917874ee",
+      "started_at": 1794208184.4504206,
+      "ended_at": 1794208241.3754048,
+      "hold_seconds": 3.0
+    },
+    "T05_C04_1109_161057": {
+      "scenario": "T05_C04",
+      "state": "채택",
+      "bag": "bags/T05_C04_1109_161057",
+      "run_dir": "recording_runs/run_20261109T071111Z_4808b9eb",
+      "started_at": 1794208257.7904704,
+      "ended_at": 1794208320.7542367,
+      "hold_seconds": 3.0
+    },
+    "T05_C05_1109_161229": {
+      "scenario": "T05_C05",
+      "state": "채택",
+      "bag": "bags/T05_C05_1109_161229",
+      "run_dir": "recording_runs/run_20261109T071242Z_04b0e460",
+      "started_at": 1794208349.5014725,
+      "ended_at": 1794208388.7344556,
+      "hold_seconds": 3.0
+    },
+    "T05_C06_1109_161327": {
+      "scenario": "T05_C06",
+      "state": "채택",
+      "bag": "bags/T05_C06_1109_161327",
+      "run_dir": "recording_runs/run_20261109T071341Z_c74bf8e8",
+      "started_at": 1794208407.9448876,
+      "ended_at": 1794208460.85735,
+      "hold_seconds": 3.0
+    },
+    "T05_C07_1109_161452": {
+      "scenario": "T05_C07",
+      "state": "채택",
+      "bag": "bags/T05_C07_1109_161452",
+      "run_dir": "recording_runs/run_20261109T071509Z_3748e0d4",
+      "started_at": 1794208492.2839267,
+      "ended_at": 1794208560.0831692,
+      "hold_seconds": 3.0
+    },
+    "T05_C08_1109_161623": {
+      "scenario": "T05_C08",
+      "state": "채택",
+      "bag": "bags/T05_C08_1109_161623",
+      "run_dir": "recording_runs/run_20261109T071637Z_31609d44",
+      "started_at": 1794208583.8677921,
+      "ended_at": 1794208648.2499151,
+      "hold_seconds": 3.0
+    },
+    "T05_C09_1109_161753": {
+      "scenario": "T05_C09",
+      "state": "채택",
+      "bag": "bags/T05_C09_1109_161753",
+      "run_dir": "recording_runs/run_20261109T071805Z_e807bfb9",
+      "started_at": 1794208673.4585412,
+      "ended_at": 1794208760.6390715,
+      "hold_seconds": 3.0
+    },
+    "T05_C10_1109_161948": {
+      "scenario": "T05_C10",
+      "state": "채택",
+      "bag": "bags/T05_C10_1109_161948",
+      "run_dir": "recording_runs/run_20261109T072002Z_3c88bbb7",
+      "started_at": 1794208788.9613678,
+      "ended_at": 1794208854.0925565,
+      "hold_seconds": 3.0
+    },
+    "T06_C01_1102_222215": {
+      "scenario": "T06_C01",
+      "state": "채택",
+      "bag": "bags/T06_C01_1102_222215",
+      "run_dir": "recording_runs/run_20261102T132226Z_dcc9f54e",
+      "started_at": 1793625735.541877,
+      "ended_at": 1793625771.5476954,
+      "hold_seconds": 3.0
+    },
+    "T06_C02_1102_222304": {
+      "scenario": "T06_C02",
+      "state": "채택",
+      "bag": "bags/T06_C02_1102_222304",
+      "run_dir": "recording_runs/run_20261102T132315Z_82014af3",
+      "started_at": 1793625784.9493303,
+      "ended_at": 1793625819.7351108,
+      "hold_seconds": 3.0
+    },
+    "T06_C03_1102_222738": {
+      "scenario": "T06_C03",
+      "state": "채택",
+      "bag": "bags/T06_C03_1102_222738",
+      "run_dir": "recording_runs/run_20261102T132748Z_45d3bf62",
+      "started_at": 1793626058.4762764,
+      "ended_at": 1793626107.687903,
+      "hold_seconds": 3.0
+    },
+    "T06_C04_1102_222851": {
+      "scenario": "T06_C04",
+      "state": "채택",
+      "bag": "bags/T06_C04_1102_222851",
+      "run_dir": "recording_runs/run_20261102T132901Z_2828d805",
+      "started_at": 1793626131.2352316,
+      "ended_at": 1793626190.0803719,
+      "hold_seconds": 3.0
+    },
+    "T06_C05_1102_223017": {
+      "scenario": "T06_C05",
+      "state": "채택",
+      "bag": "bags/T06_C05_1102_223017",
+      "run_dir": "recording_runs/run_20261102T133027Z_0eb4f1d0",
+      "started_at": 1793626217.2741299,
+      "ended_at": 1793626285.6114807,
+      "hold_seconds": 3.0
+    },
+    "T06_C06_1102_223145": {
+      "scenario": "T06_C06",
+      "state": "채택",
+      "bag": "bags/T06_C06_1102_223145",
+      "run_dir": "recording_runs/run_20261102T133155Z_1b83780b",
+      "started_at": 1793626305.8896813,
+      "ended_at": 1793626373.081213,
+      "hold_seconds": 3.0
+    },
+    "T06_C07_1102_223428": {
+      "scenario": "T06_C07",
+      "state": "채택",
+      "bag": "bags/T06_C07_1102_223428",
+      "run_dir": "recording_runs/run_20261102T133438Z_70cd92ca",
+      "started_at": 1793626468.7136846,
+      "ended_at": 1793626547.8872337,
+      "hold_seconds": 3.0
+    },
+    "T06_C08_1102_223610": {
+      "scenario": "T06_C08",
+      "state": "채택",
+      "bag": "bags/T06_C08_1102_223610",
+      "run_dir": "recording_runs/run_20261102T133621Z_3dc7815a",
+      "started_at": 1793626570.9857516,
+      "ended_at": 1793626657.2060137,
+      "hold_seconds": 3.0
+    },
+    "T06_C09_1102_223939": {
+      "scenario": "T06_C09",
+      "state": "채택",
+      "bag": "bags/T06_C09_1102_223939",
+      "run_dir": "recording_runs/run_20261102T133949Z_52849890",
+      "started_at": 1793626779.0771477,
+      "ended_at": 1793626861.934527,
+      "hold_seconds": 3.0
+    },
+    "T06_C10_1102_224120": {
+      "scenario": "T06_C10",
+      "state": "채택",
+      "bag": "bags/T06_C10_1102_224120",
+      "run_dir": "recording_runs/run_20261102T134131Z_ef9c40fc",
+      "started_at": 1793626880.7337487,
+      "ended_at": 1793626973.172925,
+      "hold_seconds": 3.0
+    },
+    "T07_C01_1102_231308": {
+      "scenario": "T07_C01",
+      "state": "채택",
+      "bag": "bags/T07_C01_1102_231308",
+      "run_dir": "recording_runs/run_20261102T141318Z_bc2cd511",
+      "started_at": 1793628788.4802341,
+      "ended_at": 1793628826.5403836,
+      "hold_seconds": 3.0
+    },
+    "T07_C02_1102_231401": {
+      "scenario": "T07_C02",
+      "state": "채택",
+      "bag": "bags/T07_C02_1102_231401",
+      "run_dir": "recording_runs/run_20261102T141411Z_bedce41b",
+      "started_at": 1793628841.3378463,
+      "ended_at": 1793628883.916686,
+      "hold_seconds": 3.0
+    },
+    "T07_C03_1102_231500": {
+      "scenario": "T07_C03",
+      "state": "채택",
+      "bag": "bags/T07_C03_1102_231500",
+      "run_dir": "recording_runs/run_20261102T141513Z_94ed72f1",
+      "started_at": 1793628900.8642025,
+      "ended_at": 1793628950.9539082,
+      "hold_seconds": 3.0
+    },
+    "T07_C04_1102_231605": {
+      "scenario": "T07_C04",
+      "state": "채택",
+      "bag": "bags/T07_C04_1102_231605",
+      "run_dir": "recording_runs/run_20261102T141615Z_58836aa6",
+      "started_at": 1793628965.7553422,
+      "ended_at": 1793629015.1944463,
+      "hold_seconds": 3.0
+    },
+    "T07_C05_1102_231713": {
+      "scenario": "T07_C05",
+      "state": "채택",
+      "bag": "bags/T07_C05_1102_231713",
+      "run_dir": "recording_runs/run_20261102T141725Z_89fe1558",
+      "started_at": 1793629033.0707192,
+      "ended_at": 1793629101.2210364,
+      "hold_seconds": 3.0
+    },
+    "T07_C06_1102_231841": {
+      "scenario": "T07_C06",
+      "state": "채택",
+      "bag": "bags/T07_C06_1102_231841",
+      "run_dir": "recording_runs/run_20261102T141851Z_77fb4833",
+      "started_at": 1793629121.4295933,
+      "ended_at": 1793629201.5923903,
+      "hold_seconds": 3.0
+    },
+    "T07_C07_1102_232736": {
+      "scenario": "T07_C07",
+      "state": "채택",
+      "bag": "bags/T07_C07_1102_232736",
+      "run_dir": "recording_runs/run_20261102T142747Z_fb9454b1",
+      "started_at": 1793629656.7332141,
+      "ended_at": 1793629736.875284,
+      "hold_seconds": 3.0
+    },
+    "T07_C08_1102_232920": {
+      "scenario": "T07_C08",
+      "state": "채택",
+      "bag": "bags/T07_C08_1102_232920",
+      "run_dir": "recording_runs/run_20261102T142931Z_ed83610a",
+      "started_at": 1793629760.1358411,
+      "ended_at": 1793629833.7441208,
+      "hold_seconds": 3.0
+    },
+    "T07_C09_1102_233053": {
+      "scenario": "T07_C09",
+      "state": "채택",
+      "bag": "bags/T07_C09_1102_233053",
+      "run_dir": "recording_runs/run_20261102T143105Z_5a464e95",
+      "started_at": 1793629853.7761784,
+      "ended_at": 1793629941.94691,
+      "hold_seconds": 3.0
+    },
+    "T07_C10_1102_233258": {
+      "scenario": "T07_C10",
+      "state": "채택",
+      "bag": "bags/T07_C10_1102_233258",
+      "run_dir": "recording_runs/run_20261102T143308Z_e3eb2896",
+      "started_at": 1793629978.1677544,
+      "ended_at": 1793630084.0838623,
+      "hold_seconds": 3.0
+    },
+    "T08_C01_1105_153533": {
+      "scenario": "T08_C01",
+      "state": "채택",
+      "bag": "bags/T08_C01_1105_153533",
+      "run_dir": "recording_runs/run_20261105T063545Z_098f51ba",
+      "started_at": 1793860533.9457984,
+      "ended_at": 1793860573.1435416,
+      "hold_seconds": 3.0
+    },
+    "T08_C02_1105_153631": {
+      "scenario": "T08_C02",
+      "state": "채택",
+      "bag": "bags/T08_C02_1105_153631",
+      "run_dir": "recording_runs/run_20261105T063643Z_befca263",
+      "started_at": 1793860591.433973,
+      "ended_at": 1793860640.1232026,
+      "hold_seconds": 3.0
+    },
+    "T08_C03_1105_153737": {
+      "scenario": "T08_C03",
+      "state": "채택",
+      "bag": "bags/T08_C03_1105_153737",
+      "run_dir": "recording_runs/run_20261105T063749Z_1cc1cd50",
+      "started_at": 1793860657.8344162,
+      "ended_at": 1793860717.008786,
+      "hold_seconds": 3.0
+    },
+    "T08_C04_1105_153915": {
+      "scenario": "T08_C04",
+      "state": "채택",
+      "bag": "bags/T08_C04_1105_153915",
+      "run_dir": "recording_runs/run_20261105T063925Z_d7faad2f",
+      "started_at": 1793860755.5847466,
+      "ended_at": 1793860827.2945304,
+      "hold_seconds": 3.0
+    },
+    "T08_C05_1105_160523": {
+      "scenario": "T08_C05",
+      "state": "채택",
+      "bag": "bags/T08_C05_1105_160523",
+      "run_dir": "recording_runs/run_20261105T070535Z_a2f430ed",
+      "started_at": 1793862323.364747,
+      "ended_at": 1793862399.1907198,
+      "hold_seconds": 3.0
+    },
+    "T08_C06_1105_161833": {
+      "scenario": "T08_C06",
+      "state": "채택",
+      "bag": "bags/T08_C06_1105_161833",
+      "run_dir": "recording_runs/run_20261105T071843Z_7641955e",
+      "started_at": 1793863113.03223,
+      "ended_at": 1793863208.9797344,
+      "hold_seconds": 3.0
+    },
+    "T08_C07_1105_162030": {
+      "scenario": "T08_C07",
+      "state": "채택",
+      "bag": "bags/T08_C07_1105_162030",
+      "run_dir": "recording_runs/run_20261105T072042Z_94322817",
+      "started_at": 1793863230.1516464,
+      "ended_at": 1793863320.025609,
+      "hold_seconds": 3.0
+    },
+    "T08_C08_1105_162344": {
+      "scenario": "T08_C08",
+      "state": "채택",
+      "bag": "bags/T08_C08_1105_162344",
+      "run_dir": "recording_runs/run_20261105T072354Z_f326ca79",
+      "started_at": 1793863424.8695118,
+      "ended_at": 1793863526.209965,
+      "hold_seconds": 3.0
+    },
+    "T08_C09_1110_212802": {
+      "scenario": "T08_C09",
+      "state": "채택",
+      "bag": "bags/T08_C09_1110_212802",
+      "run_dir": "recording_runs/run_20261110T122812Z_f50f5026",
+      "started_at": 1794313682.5976532,
+      "ended_at": 1794313776.7354462,
+      "hold_seconds": 3.0
+    },
+    "T08_C10_1105_162758": {
+      "scenario": "T08_C10",
+      "state": "채택",
+      "bag": "bags/T08_C10_1105_162758",
+      "run_dir": "recording_runs/run_20261105T072808Z_35d4cb27",
+      "started_at": 1793863678.3532937,
+      "ended_at": 1793863789.752608,
+      "hold_seconds": 3.0
+    },
+    "T09_C01_1102_233919": {
+      "scenario": "T09_C01",
+      "state": "채택",
+      "bag": "bags/T09_C01_1102_233919",
+      "run_dir": "recording_runs/run_20261102T143929Z_b0dadbba",
+      "started_at": 1793630359.3804789,
+      "ended_at": 1793630424.542409,
+      "hold_seconds": 3.0
+    },
+    "T09_C02_1102_234039": {
+      "scenario": "T09_C02",
+      "state": "채택",
+      "bag": "bags/T09_C02_1102_234039",
+      "run_dir": "recording_runs/run_20261102T144049Z_3847e8fc",
+      "started_at": 1793630439.3082602,
+      "ended_at": 1793630517.380882,
+      "hold_seconds": 3.0
+    },
+    "T09_C03_1102_234213": {
+      "scenario": "T09_C03",
+      "state": "채택",
+      "bag": "bags/T09_C03_1102_234213",
+      "run_dir": "recording_runs/run_20261102T144224Z_49289691",
+      "started_at": 1793630533.7715824,
+      "ended_at": 1793630627.0153713,
+      "hold_seconds": 3.0
+    },
+    "T09_C04_1102_234641": {
+      "scenario": "T09_C04",
+      "state": "채택",
+      "bag": "bags/T09_C04_1102_234641",
+      "run_dir": "recording_runs/run_20261102T144651Z_89c7cab2",
+      "started_at": 1793630801.3052554,
+      "ended_at": 1793630882.4750025,
+      "hold_seconds": 3.0
+    },
+    "T09_C05_1102_234818": {
+      "scenario": "T09_C05",
+      "state": "채택",
+      "bag": "bags/T09_C05_1102_234818",
+      "run_dir": "recording_runs/run_20261102T144828Z_1fca277e",
+      "started_at": 1793630898.3358436,
+      "ended_at": 1793630987.627105,
+      "hold_seconds": 3.0
+    },
+    "T09_C06_1102_235023": {
+      "scenario": "T09_C06",
+      "state": "채택",
+      "bag": "bags/T09_C06_1102_235023",
+      "run_dir": "recording_runs/run_20261102T145033Z_ef7992eb",
+      "started_at": 1793631023.688416,
+      "ended_at": 1793631111.6100488,
+      "hold_seconds": 3.0
+    },
+    "T09_C07_1102_235409": {
+      "scenario": "T09_C07",
+      "state": "채택",
+      "bag": "bags/T09_C07_1102_235409",
+      "run_dir": "recording_runs/run_20261102T145420Z_3a156dfe",
+      "started_at": 1793631249.7865121,
+      "ended_at": 1793631348.621008,
+      "hold_seconds": 3.0
+    },
+    "T09_C08_1102_235607": {
+      "scenario": "T09_C08",
+      "state": "채택",
+      "bag": "bags/T09_C08_1102_235607",
+      "run_dir": "recording_runs/run_20261102T145617Z_c2b2c1c7",
+      "started_at": 1793631367.1326687,
+      "ended_at": 1793631461.7055767,
+      "hold_seconds": 3.0
+    },
+    "T09_C09_1102_235801": {
+      "scenario": "T09_C09",
+      "state": "채택",
+      "bag": "bags/T09_C09_1102_235801",
+      "run_dir": "recording_runs/run_20261102T145810Z_a7cff59a",
+      "started_at": 1793631481.1806314,
+      "ended_at": 1793631587.0104325,
+      "hold_seconds": 3.0
+    },
+    "T09_C10_1103_000004": {
+      "scenario": "T09_C10",
+      "state": "채택",
+      "bag": "bags/T09_C10_1103_000004",
+      "run_dir": "recording_runs/run_20261102T150015Z_00d87d4b",
+      "started_at": 1793631604.7948134,
+      "ended_at": 1793631717.688153,
+      "hold_seconds": 3.0
+    },
+    "T10_C01_1102_153221": {
+      "scenario": "T10_C01",
+      "state": "채택",
+      "bag": "bags/T10_C01_1102_153221",
+      "run_dir": "recording_runs/run_20261102T063232Z_09906597",
+      "started_at": 1793601141.5832722,
+      "ended_at": 1793601304.2378416,
+      "hold_seconds": 3.0
+    },
+    "T10_C02_1102_154756": {
+      "scenario": "T10_C02",
+      "state": "채택",
+      "bag": "bags/T10_C02_1102_154756",
+      "run_dir": "recording_runs/run_20261102T064807Z_46d520e0",
+      "started_at": 1793602076.4745896,
+      "ended_at": 1793602171.1872954,
+      "hold_seconds": 3.0
+    },
+    "T10_C03_1102_155309": {
+      "scenario": "T10_C03",
+      "state": "채택",
+      "bag": "bags/T10_C03_1102_155309",
+      "run_dir": "recording_runs/run_20261102T065319Z_ddcf9299",
+      "started_at": 1793602389.224642,
+      "ended_at": 1793602479.9723296,
+      "hold_seconds": 3.0
+    },
+    "T10_C04_1102_160138": {
+      "scenario": "T10_C04",
+      "state": "채택",
+      "bag": "bags/T10_C04_1102_160138",
+      "run_dir": "recording_runs/run_20261102T070150Z_5c16777b",
+      "started_at": 1793602898.165753,
+      "ended_at": 1793603012.127603,
+      "hold_seconds": 3.0
+    },
+    "T10_C05_1102_160616": {
+      "scenario": "T10_C05",
+      "state": "채택",
+      "bag": "bags/T10_C05_1102_160616",
+      "run_dir": "recording_runs/run_20261102T070627Z_3064cc78",
+      "started_at": 1793603176.9222379,
+      "ended_at": 1793603290.087229,
+      "hold_seconds": 3.0
+    },
+    "T10_C06_1102_160840": {
+      "scenario": "T10_C06",
+      "state": "채택",
+      "bag": "bags/T10_C06_1102_160840",
+      "run_dir": "recording_runs/run_20261102T070852Z_f778d9c2",
+      "started_at": 1793603320.2622724,
+      "ended_at": 1793603434.9406748,
+      "hold_seconds": 3.0
+    },
+    "T10_C07_1102_161053": {
+      "scenario": "T10_C07",
+      "state": "채택",
+      "bag": "bags/T10_C07_1102_161053",
+      "run_dir": "recording_runs/run_20261102T071104Z_969e3036",
+      "started_at": 1793603453.9619644,
+      "ended_at": 1793603577.9962702,
+      "hold_seconds": 3.0
+    },
+    "T10_C08_1102_161315": {
+      "scenario": "T10_C08",
+      "state": "채택",
+      "bag": "bags/T10_C08_1102_161315",
+      "run_dir": "recording_runs/run_20261102T071325Z_dab9fc1d",
+      "started_at": 1793603595.0075424,
+      "ended_at": 1793603717.1341593,
+      "hold_seconds": 3.0
+    },
+    "T10_C09_1102_161535": {
+      "scenario": "T10_C09",
+      "state": "채택",
+      "bag": "bags/T10_C09_1102_161535",
+      "run_dir": "recording_runs/run_20261102T071548Z_e7777bc0",
+      "started_at": 1793603735.469051,
+      "ended_at": 1793603884.4438496,
+      "hold_seconds": 3.0
+    },
+    "T10_C10_1102_161830": {
+      "scenario": "T10_C10",
+      "state": "채택",
+      "bag": "bags/T10_C10_1102_161830",
+      "run_dir": "recording_runs/run_20261102T071843Z_546a3f7e",
+      "started_at": 1793603910.2054605,
+      "ended_at": 1793604054.6985798,
+      "hold_seconds": 3.0
+    }
+  }
+}

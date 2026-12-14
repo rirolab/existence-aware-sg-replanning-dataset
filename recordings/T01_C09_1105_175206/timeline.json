@@ -1,0 +1,111 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T01_C09_1105_175206",
+  "first_frame_ns": 1793868735916396986,
+  "last_frame_ns": 1793868790535880221,
+  "bag_start_ns": 1793868735916396986,
+  "bag_end_ns": 1793868790535880221,
+  "events_source": "recordings/T01_C09_1105_175206/events.json",
+  "events": [
+    {
+      "t": 1793868747112791587,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868753070565338,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868757223376603,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868762905957531,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "banana",
+        "to": "white square tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868767115233079,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868772955853872,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868777346557661,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cup",
+        "to": "pink cloth",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868787558420993,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cup",
+        "to": "pink cloth",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793868787559420993,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793868787560420993,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    }
+  ]
+}

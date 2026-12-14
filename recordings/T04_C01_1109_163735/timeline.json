@@ -1,0 +1,91 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T04_C01_1109_163735",
+  "first_frame_ns": 1794209865825827193,
+  "last_frame_ns": 1794209909862533261,
+  "bag_start_ns": 1794209865825827193,
+  "bag_end_ns": 1794209909862533261,
+  "events_source": "recordings/T04_C01_1109_163735/events.json",
+  "events": [
+    {
+      "t": 1794209879398682295,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209886826548631,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209893355353132,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "white coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209906881473900,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "white coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209906882473900,
+      "type": "action_start",
+      "action": {
+        "kind": "add",
+        "object": "olive green coaster card",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209906883473900,
+      "type": "action_end",
+      "action": {
+        "kind": "add",
+        "object": "olive green coaster card",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209906884473900,
+      "type": "action_start",
+      "action": {
+        "kind": "add",
+        "object": "green knife",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209906885473900,
+      "type": "action_end",
+      "action": {
+        "kind": "add",
+        "object": "green knife",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}

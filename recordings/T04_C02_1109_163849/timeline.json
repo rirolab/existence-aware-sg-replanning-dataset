@@ -1,0 +1,71 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T04_C02_1109_163849",
+  "first_frame_ns": 1794209940293770837,
+  "last_frame_ns": 1794209967994714652,
+  "bag_start_ns": 1794209940293770837,
+  "bag_end_ns": 1794209967994714652,
+  "events_source": "recordings/T04_C02_1109_163849/events.json",
+  "events": [
+    {
+      "t": 1794209952097173945,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209965012286234,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209965013286234,
+      "type": "action_start",
+      "action": {
+        "kind": "add",
+        "object": "white coaster card",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209965014286234,
+      "type": "action_end",
+      "action": {
+        "kind": "add",
+        "object": "white coaster card",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209965015286234,
+      "type": "action_start",
+      "action": {
+        "kind": "add",
+        "object": "orange spoon",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794209965016286234,
+      "type": "action_end",
+      "action": {
+        "kind": "add",
+        "object": "orange spoon",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}

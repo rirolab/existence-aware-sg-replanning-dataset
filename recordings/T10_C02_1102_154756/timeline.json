@@ -1,0 +1,131 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T10_C02_1102_154756",
+  "first_frame_ns": 1793602086160778674,
+  "last_frame_ns": 1793602170433084372,
+  "bag_start_ns": 1793602086160778674,
+  "bag_end_ns": 1793602170433084372,
+  "events_source": "recordings/T10_C02_1102_154756/events.json",
+  "events": [
+    {
+      "t": 1793602101900987534,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793602110980705546,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793602116988974835,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793602125813304688,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793602131245664799,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793602141934506207,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793602149733505699,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793602167452543123,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793602167453543123,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793602167454543123,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793602167455543123,
+      "type": "action_start",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793602167456543123,
+      "type": "action_end",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

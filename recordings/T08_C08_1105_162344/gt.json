@@ -1,0 +1,412 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T08_C08",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1793863447.1005814,
+      "nodes": [
+        "red cutting board",
+        "pink plate",
+        "whole purple onion",
+        "tomato with stem",
+        "blue bowl",
+        "orange carrot",
+        "yellow potato",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "pink plate",
+          "on",
+          "countertop"
+        ],
+        [
+          "whole purple onion",
+          "on",
+          "black shelf"
+        ],
+        [
+          "tomato with stem",
+          "on",
+          "black shelf"
+        ],
+        [
+          "blue bowl",
+          "on",
+          "black shelf"
+        ],
+        [
+          "orange carrot",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "yellow potato",
+          "in",
+          "compact refrigerator"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "closed"
+      }
+    },
+    {
+      "step": 1,
+      "time": 1793863453.6402593,
+      "nodes": [
+        "red cutting board",
+        "pink plate",
+        "whole purple onion",
+        "tomato with stem",
+        "blue bowl",
+        "orange carrot",
+        "yellow potato",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "whole purple onion",
+          "on",
+          "black shelf"
+        ],
+        [
+          "tomato with stem",
+          "on",
+          "black shelf"
+        ],
+        [
+          "blue bowl",
+          "on",
+          "black shelf"
+        ],
+        [
+          "orange carrot",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "yellow potato",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "pink plate",
+          "in",
+          "silver sink"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "closed"
+      }
+    },
+    {
+      "step": 2,
+      "time": 1793863464.3743713,
+      "nodes": [
+        "red cutting board",
+        "pink plate",
+        "whole purple onion",
+        "tomato with stem",
+        "blue bowl",
+        "orange carrot",
+        "yellow potato",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "whole purple onion",
+          "on",
+          "black shelf"
+        ],
+        [
+          "tomato with stem",
+          "on",
+          "black shelf"
+        ],
+        [
+          "orange carrot",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "yellow potato",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "pink plate",
+          "in",
+          "silver sink"
+        ],
+        [
+          "blue bowl",
+          "in",
+          "silver sink"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "closed"
+      }
+    },
+    {
+      "step": 3,
+      "time": 1793863474.583997,
+      "nodes": [
+        "red cutting board",
+        "pink plate",
+        "whole purple onion",
+        "tomato with stem",
+        "blue bowl",
+        "orange carrot",
+        "yellow potato",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "whole purple onion",
+          "on",
+          "black shelf"
+        ],
+        [
+          "tomato with stem",
+          "on",
+          "black shelf"
+        ],
+        [
+          "orange carrot",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "yellow potato",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "pink plate",
+          "in",
+          "silver sink"
+        ],
+        [
+          "blue bowl",
+          "in",
+          "silver sink"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "open"
+      }
+    },
+    {
+      "step": 4,
+      "time": 1793863486.3055236,
+      "nodes": [
+        "red cutting board",
+        "pink plate",
+        "whole purple onion",
+        "tomato with stem",
+        "blue bowl",
+        "orange carrot",
+        "yellow potato",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "tomato with stem",
+          "on",
+          "black shelf"
+        ],
+        [
+          "orange carrot",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "yellow potato",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "pink plate",
+          "in",
+          "silver sink"
+        ],
+        [
+          "blue bowl",
+          "in",
+          "silver sink"
+        ],
+        [
+          "whole purple onion",
+          "in",
+          "compact refrigerator"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "open"
+      }
+    },
+    {
+      "step": 5,
+      "time": 1793863498.6060216,
+      "nodes": [
+        "red cutting board",
+        "pink plate",
+        "whole purple onion",
+        "tomato with stem",
+        "blue bowl",
+        "orange carrot",
+        "yellow potato",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "orange carrot",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "yellow potato",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "pink plate",
+          "in",
+          "silver sink"
+        ],
+        [
+          "blue bowl",
+          "in",
+          "silver sink"
+        ],
+        [
+          "whole purple onion",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "tomato with stem",
+          "in",
+          "compact refrigerator"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "open"
+      }
+    },
+    {
+      "step": 6,
+      "time": 1793863522.4174118,
+      "nodes": [
+        "red cutting board",
+        "pink plate",
+        "whole purple onion",
+        "tomato with stem",
+        "blue bowl",
+        "orange carrot",
+        "yellow potato",
+        "countertop",
+        "black shelf",
+        "silver sink",
+        "compact refrigerator"
+      ],
+      "relations": [
+        [
+          "red cutting board",
+          "on",
+          "countertop"
+        ],
+        [
+          "yellow potato",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "pink plate",
+          "in",
+          "silver sink"
+        ],
+        [
+          "blue bowl",
+          "in",
+          "silver sink"
+        ],
+        [
+          "whole purple onion",
+          "in",
+          "compact refrigerator"
+        ],
+        [
+          "orange carrot",
+          "on",
+          "red cutting board"
+        ],
+        [
+          "tomato with stem",
+          "on",
+          "black shelf"
+        ]
+      ],
+      "states": {
+        "compact refrigerator": "closed"
+      }
+    }
+  ]
+}

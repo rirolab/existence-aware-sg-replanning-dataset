@@ -1,0 +1,66 @@
+{
+  "model": "dino_mask_gaussian_common_uniform_v1",
+  "measurement": {
+    "side": 448,
+    "padding": 0.25,
+    "patch_size": 16,
+    "patch_coverage": 0.5,
+    "normalization": "cosine_distance/2",
+    "model": "vit_small_patch16_dinov3_qkvb"
+  },
+  "parameters": {
+    "depth": {
+      "mu": -2.0723114359564114e-05,
+      "variance": 4.618719570737081e-06,
+      "sd": 0.0021491206505771334,
+      "N": 193,
+      "ddof": 0
+    },
+    "appearance": {
+      "mu": 0.012665072870995714,
+      "variance": 9.373115660603546e-05,
+      "sd": 0.009681485247937709,
+      "N": 193,
+      "ddof": 0
+    }
+  },
+  "removed_support": {
+    "depth": [
+      -2.5,
+      0.071
+    ],
+    "appearance": [
+      0.0,
+      1.0
+    ]
+  },
+  "policy": {
+    "initial_log_odds": 4.0,
+    "maximum_absolute_log_odds": 4.0,
+    "deletion_log_odds": -2.2,
+    "minimum_combined_evidence_nats": -2.0,
+    "floor_enabled": false,
+    "time_discount": false
+  },
+  "training_trials": [
+    "trial_20260911T131739Z_d0853c1045",
+    "trial_20260911T132701Z_7ebab00dd9",
+    "trial_20260911T132929Z_5c50c3de40",
+    "trial_20260911T133121Z_8ca27d260f",
+    "trial_20260911T133344Z_53bb30af30",
+    "trial_20260911T133524Z_95eb698c91",
+    "trial_20260911T133701Z_1c81d27912",
+    "trial_20260911T133851Z_145e0b42cf",
+    "trial_20260911T134049Z_d9797f2d90",
+    "trial_20260911T134232Z_cc1c4be944",
+    "trial_20260911T134408Z_6d142b7591",
+    "trial_20260911T134557Z_5134e994d8",
+    "trial_20260911T134829Z_72c19fcf51",
+    "trial_20260911T135006Z_ab5cd9652c",
+    "trial_20260919T125945Z_0fbb88a187",
+    "trial_20260919T130239Z_99330b0e1f"
+  ],
+  "fit_formula": "mu=sum(x)/N; variance=sum((x-mu)^2)/N; pooled normal frame residuals, frame-weighted",
+  "parameter_source": "pooled_training_mle",
+  "object_calibration": false
+}

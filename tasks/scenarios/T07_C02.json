@@ -1,0 +1,93 @@
+{
+  "schema": "eval2.task.v1",
+  "task": "T07_C02",
+  "objects": [
+    "white square tray",
+    "green apple",
+    "banana",
+    "orange plate",
+    "pink cloth",
+    "blue cup",
+    "purple bowl"
+  ],
+  "places": [
+    "countertop",
+    "black shelf",
+    "silver sink",
+    "compact refrigerator"
+  ],
+  "containers": [
+    "compact refrigerator"
+  ],
+  "initial_graph": {
+    "nodes": [
+      "white square tray",
+      "green apple",
+      "banana",
+      "orange plate",
+      "pink cloth",
+      "blue cup",
+      "purple bowl",
+      "countertop",
+      "black shelf",
+      "silver sink",
+      "compact refrigerator"
+    ],
+    "relations": [
+      [
+        "white square tray",
+        "on",
+        "countertop"
+      ],
+      [
+        "green apple",
+        "in",
+        "compact refrigerator"
+      ],
+      [
+        "banana",
+        "in",
+        "compact refrigerator"
+      ],
+      [
+        "orange plate",
+        "on",
+        "black shelf"
+      ],
+      [
+        "pink cloth",
+        "on",
+        "black shelf"
+      ],
+      [
+        "blue cup",
+        "on",
+        "black shelf"
+      ],
+      [
+        "purple bowl",
+        "in",
+        "silver sink"
+      ]
+    ],
+    "states": {
+      "compact refrigerator": "closed"
+    }
+  },
+  "steps": [
+    {
+      "source": "task",
+      "kind": "open",
+      "object": "compact refrigerator",
+      "to": null,
+      "relation": null
+    },
+    {
+      "source": "env",
+      "kind": "remove",
+      "object": "orange plate",
+      "to": null,
+      "relation": null
+    }
+  ]
+}

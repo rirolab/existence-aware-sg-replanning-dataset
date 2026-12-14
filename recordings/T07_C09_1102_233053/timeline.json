@@ -1,0 +1,151 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T07_C09_1102_233053",
+  "first_frame_ns": 1793629863552321328,
+  "last_frame_ns": 1793629941084167501,
+  "bag_start_ns": 1793629863552321328,
+  "bag_end_ns": 1793629941084167501,
+  "events_source": "recordings/T07_C09_1102_233053/events.json",
+  "events": [
+    {
+      "t": 1793629877144924680,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629883191577250,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629887714185406,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629894647603889,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629898364421436,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629905274484525,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow banana",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629909808121596,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange plate",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629916932030207,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange plate",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629921896183182,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629938205377925,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793629938206377925,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange plate",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793629938207377925,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange plate",
+        "to": "compact refrigerator",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793629938208377925,
+      "type": "action_start",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793629938209377925,
+      "type": "action_end",
+      "action": {
+        "kind": "close",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

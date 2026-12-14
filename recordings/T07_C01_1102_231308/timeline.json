@@ -1,0 +1,51 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T07_C01_1102_231308",
+  "first_frame_ns": 1793628797291792727,
+  "last_frame_ns": 1793628825763879586,
+  "bag_start_ns": 1793628797291792727,
+  "bag_end_ns": 1793628825763879586,
+  "events_source": "recordings/T07_C01_1102_231308/events.json",
+  "events": [
+    {
+      "t": 1793628810271490901,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793628822777788508,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793628822778788508,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "pink cloth",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793628822779788508,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "pink cloth",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

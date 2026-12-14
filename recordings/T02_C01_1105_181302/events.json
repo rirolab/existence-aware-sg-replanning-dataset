@@ -1,0 +1,44 @@
+{
+  "events": [
+    {
+      "t": 1793870008201446188,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793870019239397256,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793870019240397256,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "red cutting board",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793870019241397256,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "red cutting board",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T05_C09_1109_161753",
+  "first_frame_ns": 1794208684498447378,
+  "last_frame_ns": 1794208759805462711,
+  "bag_start_ns": 1794208684498447378,
+  "bag_end_ns": 1794208759805462711,
+  "events_source": "recordings/T05_C09_1109_161753/events.json",
+  "events": [
+    {
+      "t": 1794208704121186341,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208710754553326,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208714831355200,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208722872701521,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208726980822126,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple spoon",
+        "to": "blue coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208737612724150,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple spoon",
+        "to": "blue coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208744057690416,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "red coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208756822556397,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "red coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208756823556397,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple spoon",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794208756824556397,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple spoon",
+        "to": "countertop",
+        "relation": "on"
+      }
+    }
+  ]
+}

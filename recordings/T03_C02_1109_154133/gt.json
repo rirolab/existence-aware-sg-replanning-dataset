@@ -1,0 +1,97 @@
+{
+  "schema": "eval2.snapshot.v1",
+  "method": "gt_fixture",
+  "task": "T03_C02",
+  "condition": "B",
+  "run_config": {
+    "source": "task initial graph + bag action events",
+    "margin_s": 0.5,
+    "query": "at_end"
+  },
+  "snapshots": [
+    {
+      "step": 0,
+      "time": 1794206518.2772076,
+      "nodes": [
+        "olive green coaster card",
+        "pink cup",
+        "white coaster card",
+        "light blue cup",
+        "countertop",
+        "black shelf",
+        "wood board shelf"
+      ],
+      "relations": [
+        [
+          "olive green coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "pink cup",
+          "on",
+          "black shelf"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "light blue cup",
+          "on",
+          "wood board shelf"
+        ]
+      ],
+      "states": {}
+    },
+    {
+      "step": 1,
+      "time": 1794206534.6488774,
+      "nodes": [
+        "olive green coaster card",
+        "pink cup",
+        "white coaster card",
+        "light blue cup",
+        "countertop",
+        "black shelf",
+        "wood board shelf",
+        "red coaster card",
+        "dark green cup"
+      ],
+      "relations": [
+        [
+          "olive green coaster card",
+          "on",
+          "countertop"
+        ],
+        [
+          "white coaster card",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "light blue cup",
+          "on",
+          "wood board shelf"
+        ],
+        [
+          "pink cup",
+          "on",
+          "olive green coaster card"
+        ],
+        [
+          "red coaster card",
+          "on",
+          "black shelf"
+        ],
+        [
+          "dark green cup",
+          "on",
+          "wood board shelf"
+        ]
+      ],
+      "states": {}
+    }
+  ]
+}

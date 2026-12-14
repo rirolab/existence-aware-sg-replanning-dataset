@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evaluation 2 task",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "task",
+    "objects",
+    "places",
+    "containers",
+    "initial_graph",
+    "steps"
+  ],
+  "properties": {
+    "schema": {
+      "const": "eval2.task.v1"
+    },
+    "task": {
+      "type": "string",
+      "minLength": 1
+    },
+    "objects": {
+      "$ref": "#/$defs/names"
+    },
+    "places": {
+      "$ref": "#/$defs/names"
+    },
+    "containers": {
+      "$ref": "#/$defs/names"
+    },
+    "initial_graph": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nodes",
+        "relations",
+        "states"
+      ],
+      "properties": {
+        "nodes": {
+          "$ref": "#/$defs/names"
+        },
+        "relations": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "string"
+              },
+              {
+                "enum": [
+                  "on",
+                  "in"
+                ]
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "minItems": 3,
+            "maxItems": 3
+          }
+        },
+        "states": {
+          "type": "object",
+          "additionalProperties": {
+            "enum": [
+              "open",
+              "closed"
+            ]
+          }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source",
+          "kind",
+          "object",
+          "to",
+          "relation"
+        ],
+        "properties": {
+          "source": {
+            "enum": [
+              "task",
+              "env"
+            ]
+          },
+          "kind": {
+            "enum": [
+              "add",
+              "remove",
+              "move",
+              "open",
+              "close"
+            ]
+          },
+          "object": {
+            "type": "string",
+            "minLength": 1
+          },
+          "to": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "relation": {
+            "enum": [
+              "on",
+              "in",
+              null
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "names": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

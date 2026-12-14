@@ -1,0 +1,91 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T08_C03_1105_153737",
+  "first_frame_ns": 1793860667523346675,
+  "last_frame_ns": 1793860716233877265,
+  "bag_start_ns": 1793860667523346675,
+  "bag_end_ns": 1793860716233877265,
+  "events_source": "recordings/T08_C03_1105_153737/events.json",
+  "events": [
+    {
+      "t": 1793860679635090227,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860685984731394,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink plate",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860690381099077,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue bowl",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860698266369396,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue bowl",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793860703448280282,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793860713253212104,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793860713254212104,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "red cutting board",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793860713255212104,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "red cutting board",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

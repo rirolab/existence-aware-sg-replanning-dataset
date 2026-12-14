@@ -1,0 +1,51 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T07_C02_1102_231401",
+  "first_frame_ns": 1793628850456819424,
+  "last_frame_ns": 1793628883131064151,
+  "bag_start_ns": 1793628850456819424,
+  "bag_end_ns": 1793628883131064151,
+  "events_source": "recordings/T07_C02_1102_231401/events.json",
+  "events": [
+    {
+      "t": 1793628867634140881,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793628880150665480,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793628880151665480,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "orange plate",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793628880152665480,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "orange plate",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

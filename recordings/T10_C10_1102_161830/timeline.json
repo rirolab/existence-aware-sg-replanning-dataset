@@ -1,0 +1,191 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T10_C10_1102_161830",
+  "first_frame_ns": 1793603921683826229,
+  "last_frame_ns": 1793604053919302560,
+  "bag_start_ns": 1793603921683826229,
+  "bag_end_ns": 1793604053919302560,
+  "events_source": "recordings/T10_C10_1102_161830/events.json",
+  "events": [
+    {
+      "t": 1793603941156897129,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603947498885753,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pot",
+        "to": "black tabletop gas stove",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603952028083828,
+      "type": "action_start",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793603959675951502,
+      "type": "action_end",
+      "action": {
+        "kind": "open",
+        "object": "compact refrigerator",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1793603964871570287,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793603973304794644,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange carrot",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793603978276848267,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793603986187901945,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "yellow potato",
+        "to": "pot",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793603991157976876,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793603998083576545,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "green apple",
+        "to": "white tray",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793604002871513554,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793604014035051148,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793604018844709427,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "blue cloth",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793604029384273665,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "blue cloth",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793604034694765463,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple bowl",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793604050925138641,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple bowl",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793604050926138641,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "big wooden shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793604050927138641,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "big wooden shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}

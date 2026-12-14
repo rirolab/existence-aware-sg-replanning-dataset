@@ -1,0 +1,71 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T02_C03_1105_181452",
+  "first_frame_ns": 1793870101185664261,
+  "last_frame_ns": 1793870145057163402,
+  "bag_start_ns": 1793870101185664261,
+  "bag_end_ns": 1793870145057163402,
+  "events_source": "recordings/T02_C03_1105_181452/events.json",
+  "events": [
+    {
+      "t": 1793870113109784443,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793870119816959671,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "silver sink",
+        "relation": "in"
+      }
+    },
+    {
+      "t": 1793870125859353073,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870142071970007,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "blue cloth",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870142072970007,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1793870142073970007,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "black shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}

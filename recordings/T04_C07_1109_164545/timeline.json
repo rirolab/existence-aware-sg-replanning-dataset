@@ -1,0 +1,91 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T04_C07_1109_164545",
+  "first_frame_ns": 1794210357040695545,
+  "last_frame_ns": 1794210406456741160,
+  "bag_start_ns": 1794210357040695545,
+  "bag_end_ns": 1794210406456741160,
+  "events_source": "recordings/T04_C07_1109_164545/events.json",
+  "events": [
+    {
+      "t": 1794210369383691939,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210375803338106,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "purple fork",
+        "to": "pink coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210380480961133,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "white coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210387033259778,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "white coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210392089238238,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "orange spoon",
+        "to": "white coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210403476060018,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "orange spoon",
+        "to": "white coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794210403477060018,
+      "type": "action_start",
+      "action": {
+        "kind": "remove",
+        "object": "olive green coaster card",
+        "to": null,
+        "relation": null
+      }
+    },
+    {
+      "t": 1794210403478060018,
+      "type": "action_end",
+      "action": {
+        "kind": "remove",
+        "object": "olive green coaster card",
+        "to": null,
+        "relation": null
+      }
+    }
+  ]
+}

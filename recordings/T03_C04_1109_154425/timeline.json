@@ -1,0 +1,71 @@
+{
+  "schema": "eval2.timeline.v1",
+  "bag": "bags/T03_C04_1109_154425",
+  "first_frame_ns": 1794206677333197525,
+  "last_frame_ns": 1794206720356819731,
+  "bag_start_ns": 1794206677333197525,
+  "bag_end_ns": 1794206720356819731,
+  "events_source": "recordings/T03_C04_1109_154425/events.json",
+  "events": [
+    {
+      "t": 1794206691893186858,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206698031648793,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "pink cup",
+        "to": "olive green coaster card",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206703622636551,
+      "type": "action_start",
+      "action": {
+        "kind": "move",
+        "object": "red coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206717381899034,
+      "type": "action_end",
+      "action": {
+        "kind": "move",
+        "object": "red coaster card",
+        "to": "countertop",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206717382899034,
+      "type": "action_start",
+      "action": {
+        "kind": "add",
+        "object": "white coaster card",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    },
+    {
+      "t": 1794206717383899034,
+      "type": "action_end",
+      "action": {
+        "kind": "add",
+        "object": "white coaster card",
+        "to": "wood board shelf",
+        "relation": "on"
+      }
+    }
+  ]
+}
